@@ -5,7 +5,7 @@ tmdb_id: 437342
 tmdb_type: movie
 rating: 7
 tmdb_score: 6.8
-genre: "Phim Kinh Dị"
+genre: "Phim Kinh Dị, Phim Bí Ẩn"
 year: 2024
 director: "Arkasha Stevenson"
 status: watched

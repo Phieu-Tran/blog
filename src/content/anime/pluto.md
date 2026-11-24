@@ -2,7 +2,7 @@
 title: "Pluto"
 mal_id: 35737
 rating: 9
-mal_score: 8.44
+mal_score: 8.43
 genre: "Action, Mystery, Sci-Fi, Suspense, Seinen"
 year: 2023
 studio: "Studio M2"

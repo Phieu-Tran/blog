@@ -11,7 +11,7 @@ year: 1997
 director: "David Fincher"
 status: watched
 date: 2026-01-14
-cover: "https://image.tmdb.org/t/p/w500/4UOa079915QjiTA2u5hT2yKVgUu.jpg"
+cover: "https://image.tmdb.org/t/p/w500/eRInC7NTiDkt6dnm7Ryzu4hQZEs.jpg"
 original_title: "The Game"
 ---
 

@@ -2,7 +2,7 @@
 title: "Wallpaper Engine"
 year: 2018
 studio: "Wallpaper Engine Team"
-genre: "Simulator"
+genre: Simulator
 steam_appid: 431960
 rating: 0
 status: completed

@@ -4,7 +4,7 @@ year: 2017
 studio: "Monolith Productions"
 publisher: "Warner Bros. Games"
 genre: "Role-playing (RPG), Adventure"
-platform: "Multi-platform"
+platform: Multi-platform
 cover: "https://cdn.cloudflare.steamstatic.com/steam/apps/356190/library_600x900.jpg"
 steam_appid: 356190
 rating: 0

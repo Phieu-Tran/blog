@@ -1,5 +1,5 @@
 ---
-title: "余命一年、男をかう"
+title: "Còn sống được một năm, hãy mua một anh chàng"
 imdb_id: tt39400541
 tmdb_id: 1654940
 tmdb_type: movie
@@ -12,5 +12,6 @@ status: watched
 date: 2026-11-19
 cover: "https://image.tmdb.org/t/p/w500/lkEQXQ1YpMCzCrLOBxHLGdCHLVb.jpg"
 en_title: "One Year to Live, Buy a Man"
+original_title: 余命一年、男をかう
 ---
 

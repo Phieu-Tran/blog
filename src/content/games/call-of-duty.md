@@ -2,7 +2,7 @@
 title: "Call of Duty®"
 year: 2022
 studio: "Infinity Ward, Treyarch, Sledgehammer Games"
-genre: "Shooter"
+genre: Shooter
 steam_appid: 1938090
 rating: 0
 status: completed

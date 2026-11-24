@@ -1,7 +1,7 @@
 ---
 title: "Secret Neighbor Beta"
 year: 2019
-studio: "Hologryph"
+studio: Hologryph
 genre: "Adventure, Indie"
 steam_appid: 999730
 rating: 0

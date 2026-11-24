@@ -5,7 +5,7 @@ tmdb_id: 92321
 tmdb_type: movie
 rating: 7
 imdb_score: 7.8
-tmdb_score: 8.3
+tmdb_score: 8.2
 genre: "Phim Lãng Mạn, Phim Hoạt Hình, Phim Giả Tượng"
 year: 2011
 director: 大森貴弘

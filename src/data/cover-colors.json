@@ -1579,6 +1579,10 @@
   "cover": "https://cdn.myanimelist.net/images/anime/13/33465.jpg",
   "color": "#81c0da"
  },
+ "anime/the-garden-of-sinners-chapter-1-overlooking-view": {
+  "cover": "https://cdn.myanimelist.net/images/anime/12/21741.jpg",
+  "color": "#81bbda"
+ },
  "anime/the-garden-of-sinners-future-gospel": {
   "cover": "https://cdn.myanimelist.net/images/anime/6/56621.jpg",
   "color": "#8197da"
@@ -2067,6 +2071,10 @@
   "cover": "https://image.tmdb.org/t/p/w500/laUmjb39U6glMrOKyaco4QPeGaC.jpg",
   "color": "#8781da"
  },
+ "films/bc-ph": {
+  "cover": "https://image.tmdb.org/t/p/w500/xEoq2WmDzpzxhkHEsmOYOg6BPg6.jpg",
+  "color": "#dabf81"
+ },
  "films/bch-x-2-thanh-x-kip-khi": {
   "cover": "https://image.tmdb.org/t/p/w500/g1d3uFf3eGvVJQ5Coh793Zi1ASq.jpg",
   "color": "#e27989"
@@ -2219,6 +2227,10 @@
   "cover": "https://image.tmdb.org/t/p/w500/ezIOA7SqfxoMSOUsnLtArWd6JPv.jpg",
   "color": "#da9381"
  },
+ "films/cu-chuyn-hai-ch-em": {
+  "cover": "https://image.tmdb.org/t/p/w500/xsbh58JyVh7jTuSgFRiHMjVfiVy.jpg",
+  "color": "#da9e81"
+ },
  "films/cuc-sng-nhim-mu": {
   "cover": "https://image.tmdb.org/t/p/w500/7UZo67RI5hINBk6UfZoBZZRsDIa.jpg",
   "color": "#7896e3"
@@ -2259,6 +2271,10 @@
   "cover": "https://image.tmdb.org/t/p/w500/j2AtZFsflxiluaNtajMTI0Avm8C.jpg",
   "color": "#81b6da"
  },
+ "films/du-hnh-qu-kh": {
+  "cover": "https://image.tmdb.org/t/p/w500/ho4633h751rx57fgbJ3iwDuTRD0.jpg",
+  "color": "#81bcda"
+ },
  "films/dune-part-one": {
   "cover": "https://image.tmdb.org/t/p/w500/kZpP3t5wxOlHscZiDP3LuhuvkiI.jpg",
   "color": "#81dad6"
@@ -2279,13 +2295,17 @@
   "cover": "https://image.tmdb.org/t/p/w500/p7fgHiFZJaJkbWeQ73rmjDfQfU4.jpg",
   "color": "#e57683"
  },
+ "films/exhuma-qut-m-trng-ma": {
+  "cover": "https://image.tmdb.org/t/p/w500/enAODUiL6eMpKaYPH2BEStVafQ2.jpg",
+  "color": "#81cada"
+ },
  "films/exit-8": {
   "cover": "https://image.tmdb.org/t/p/w500/hq1rqaKBjG6VCMOgYxkI3zXoZhQ.jpg",
   "color": "#81c0da"
  },
- "films/one-year-to-live-buy-a-man": {
-  "cover": "https://image.tmdb.org/t/p/w500/lkEQXQ1YpMCzCrLOBxHLGdCHLVb.jpg",
-  "color": "#ee6d7e"
+ "films/film-movie-21506": {
+  "cover": "https://image.tmdb.org/t/p/w500/7u7ajjFOCtbCDb6PEcEakve9hdH.jpg",
+  "color": "#da9181"
  },
  "films/film-movie-226208": {
   "cover": "https://image.tmdb.org/t/p/w500/wopzq3yzvnjpLwARk9ADCaLEfd9.jpg",
@@ -2366,6 +2386,10 @@
  "films/heretic": {
   "cover": "https://image.tmdb.org/t/p/w500/fr96XzlzsONrQrGfdLMiwtQjott.jpg",
   "color": "#daa381"
+ },
+ "films/hin-tng-siu-nhin": {
+  "cover": "https://image.tmdb.org/t/p/w500/ezUtb9m5DeLwL2gxi4gktzNCvQv.jpg",
+  "color": "#da8f81"
  },
  "films/hnh-nhn-liu-gai": {
   "cover": "https://image.tmdb.org/t/p/w500/wwtrXRL8SiOWxhwLEvw7iBgYh0g.jpg",
@@ -2571,6 +2595,10 @@
   "cover": "https://image.tmdb.org/t/p/w500/fAEmGO4A08LUms2ji0uphpu5DDN.jpg",
   "color": "#da9681"
  },
+ "films/m-hn-nhp-xc": {
+  "cover": "https://image.tmdb.org/t/p/w500/3ahofMlHzldzZEimg8hb6W5qMbk.jpg",
+  "color": null
+ },
  "films/m-nh": {
   "cover": "https://image.tmdb.org/t/p/w500/15qLAM3QM8DoPL9Fps4JOTdqWqt.jpg",
   "color": "#da9a81"
@@ -2699,6 +2727,10 @@
   "cover": "https://image.tmdb.org/t/p/w500/7axhsbEzFan6HQQ1aMOy7w3CFRx.jpg",
   "color": "#e1a07a"
  },
+ "films/ni-m-nh-tm-linh": {
+  "cover": "https://image.tmdb.org/t/p/w500/talt2heBA5jty9jfcMvuQcOEsEC.jpg",
+  "color": "#75e6ce"
+ },
  "films/nightcrawler": {
   "cover": "https://image.tmdb.org/t/p/w500/wg6ezwmodC9EovaKE0yvWdEgiH5.jpg",
   "color": "#81dacb"
@@ -2738,6 +2770,10 @@
  "films/one-flew-over-the-cuckoos-nest": {
   "cover": "https://image.tmdb.org/t/p/w500/kjWsMh72V6d8KRLV4EOoSJLT1H7.jpg",
   "color": "#da818c"
+ },
+ "films/one-year-to-live-buy-a-man": {
+  "cover": "https://image.tmdb.org/t/p/w500/lkEQXQ1YpMCzCrLOBxHLGdCHLVb.jpg",
+  "color": "#ee6d7e"
  },
  "films/oppenheimer": {
   "cover": "https://image.tmdb.org/t/p/w500/ixLH2iM9at8BbuLr5wQWnCfwhJO.jpg",
@@ -2842,6 +2878,10 @@
  "films/saving-private-ryan": {
   "cover": "https://image.tmdb.org/t/p/w500/wz11UlVEmJjmNnRnrWH8MqItj5A.jpg",
   "color": "#daa881"
+ },
+ "films/sc-mnh-v-hnh": {
+  "cover": "https://image.tmdb.org/t/p/w500/ynhoTf9QWZjth1wqPenxzqYuZlb.jpg",
+  "color": "#da9b81"
  },
  "films/send-help": {
   "cover": "https://image.tmdb.org/t/p/w500/hu5J1hJYToOxjceeqyXogq5nRwt.jpg",
@@ -2956,8 +2996,8 @@
   "color": "#da9d81"
  },
  "films/the-body": {
-  "cover": "https://image.tmdb.org/t/p/w500/195kCuy2RqGaEAZDDpGTx7gBUBZ.jpg",
-  "color": "#da9b80"
+  "cover": "https://image.tmdb.org/t/p/w500/nORvwviQYqjJUJ9ENHtwQiY0Hit.jpg",
+  "color": "#da9681"
  },
  "films/the-boys": {
   "cover": "https://image.tmdb.org/t/p/w500/dm6oT645GGrcMogTWDUYFxsZQHV.jpg",
@@ -2988,8 +3028,8 @@
   "color": null
  },
  "films/the-game": {
-  "cover": "https://image.tmdb.org/t/p/w500/4UOa079915QjiTA2u5hT2yKVgUu.jpg",
-  "color": "#dd9e7e"
+  "cover": "https://image.tmdb.org/t/p/w500/eRInC7NTiDkt6dnm7Ryzu4hQZEs.jpg",
+  "color": "#ecc46f"
  },
  "films/the-godfather": {
   "cover": "https://image.tmdb.org/t/p/w500/84MHN3JvOV4ORHgELrQM6SBlhdB.jpg",
@@ -3246,6 +3286,10 @@
  "films/vng-quc-xe-hi-3": {
   "cover": "https://image.tmdb.org/t/p/w500/iZihPx7x4T0rV6kISvQcD6YN5md.jpg",
   "color": "#81c2da"
+ },
+ "films/vng-t-qu-d": {
+  "cover": "https://image.tmdb.org/t/p/w500/jlFMvLuzjwt7aI1QVtiNVnFHNBe.jpg",
+  "color": "#da8e81"
  },
  "films/vng-t-thy-ma": {
   "cover": "https://image.tmdb.org/t/p/w500/yRWpmwV02VbA6KbFeXIdOMYFlPm.jpg",
@@ -3528,8 +3572,8 @@
   "color": "#81c6da"
  },
  "games/dispatch": {
-  "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7kwr.jpg",
-  "color": null
+  "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob5ql.jpg",
+  "color": "#e9d972"
  },
  "games/divinity-original-sin-ii": {
   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1y5v.jpg",
@@ -3596,8 +3640,8 @@
   "color": "#df9b7c"
  },
  "games/grand-theft-auto-v": {
-  "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9751.jpg",
-  "color": "#da9d81"
+  "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lbd.jpg",
+  "color": "#da9e81"
  },
  "games/green-hell": {
   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9d3h.jpg",
@@ -3664,8 +3708,8 @@
   "color": "#81bada"
  },
  "games/mafia": {
-  "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co958d.jpg",
-  "color": "#e07b84"
+  "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1qrt.jpg",
+  "color": "#ee786d"
  },
  "games/mega-man-x4": {
   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coar91.jpg",
@@ -3692,8 +3736,8 @@
   "color": "#dac081"
  },
  "games/middle-earth-shadow-of-war": {
-  "cover": "https://steamcdn-a.akamaihd.net/steam/apps/356190/header.jpg",
-  "color": null
+  "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/356190/library_600x900.jpg",
+  "color": "#da9281"
  },
  "games/monster-hunter-rise": {
   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3uzk.jpg",
@@ -3760,8 +3804,8 @@
   "color": "#7dc2de"
  },
  "games/party-animals": {
-  "cover": "https://steamcdn-a.akamaihd.net/steam/apps/1260320/header.jpg",
-  "color": "#dfba7c"
+  "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6ljw.jpg",
+  "color": "#ddb97e"
  },
  "games/path-of-exile-2": {
   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8ae0.jpg",
@@ -3815,9 +3859,17 @@
   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2vz0.jpg",
   "color": "#da8b81"
  },
+ "games/resident-evil-2-remake": {
+  "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/883710/library_600x900.jpg",
+  "color": "#81bfda"
+ },
  "games/resident-evil-4": {
   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobsxl.jpg",
   "color": "#81b7da"
+ },
+ "games/resident-evil-4-remake": {
+  "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/2050650/library_600x900.jpg",
+  "color": "#81b6da"
  },
  "games/resident-evil-7-biohazard-gold-edition": {
   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9fad.jpg",
@@ -3896,7 +3948,7 @@
   "color": "#81c8da"
  },
  "games/the-bridge": {
-  "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa2ub.jpg",
+  "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co23bo.jpg",
   "color": null
  },
  "games/the-death-thn-trng": {
@@ -3912,12 +3964,12 @@
   "color": null
  },
  "games/the-finals": {
-  "cover": "https://steamcdn-a.akamaihd.net/steam/apps/2073850/header.jpg",
-  "color": "#ea7182"
+  "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/2073850/library_600x900.jpg",
+  "color": "#e67587"
  },
  "games/the-forest": {
-  "cover": "https://steamcdn-a.akamaihd.net/steam/apps/242760/header.jpg",
-  "color": "#f3dc68"
+  "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/242760/library_600x900.jpg",
+  "color": "#f3dd68"
  },
  "games/the-isle": {
   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaat6.jpg",
@@ -3940,8 +3992,8 @@
   "color": "#e4c077"
  },
  "games/the-lord-of-the-rings-online": {
-  "cover": "https://steamcdn-a.akamaihd.net/steam/apps/212500/header.jpg",
-  "color": "#dabd81"
+  "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/212500/library_600x900.jpg",
+  "color": "#ddbe7d"
  },
  "games/the-wild-eight": {
   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1qhc.jpg",
@@ -4000,7 +4052,7 @@
   "color": "#81b7da"
  },
  "music/a-love-for-taylor-swift": {
-  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8433d4c4ea9cf43b21107fc49e",
+  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8433d4c4ea9cf43b21107fc49e",
   "color": "#eb8370"
  },
  "music/bai-hat-da-thich": {
@@ -4040,7 +4092,7 @@
   "color": "#da818f"
  },
  "music/hen-hat-cung": {
-  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da840f345aeb29164e279f8b1c40",
+  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da840f345aeb29164e279f8b1c40",
   "color": "#7fbadc"
  },
  "music/indie": {
@@ -4088,7 +4140,7 @@
   "color": "#81c1da"
  },
  "music/playlist-for-the-future-cua-toi-nam-2024": {
-  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da845445a7b04a84bfdccc27cf9f",
+  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da845445a7b04a84bfdccc27cf9f",
   "color": "#7969f2"
  },
  "music/rap-v": {
@@ -4096,7 +4148,7 @@
   "color": "#e69275"
  },
  "music/suy-rap": {
-  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84db519b28e81e279390533b46",
+  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84db519b28e81e279390533b46",
   "color": "#daa081"
  },
  "music/suy-xiu-luon": {

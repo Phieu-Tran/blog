@@ -3,8 +3,8 @@ title: "THE FINALS"
 year: 2023
 studio: "Embark Studios"
 publisher: "Embark Studios"
-genre: "Shooter"
-platform: "Multi-platform"
+genre: Shooter
+platform: Multi-platform
 cover: "https://cdn.cloudflare.steamstatic.com/steam/apps/2073850/library_600x900.jpg"
 steam_appid: 2073850
 rating: 0

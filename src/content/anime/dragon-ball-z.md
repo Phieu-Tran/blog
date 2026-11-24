@@ -9,7 +9,7 @@ status: completed
 episodes: 291
 cover: "https://cdn.myanimelist.net/images/anime/1277/142022.jpg"
 date: 2026-03-30
-mal_score: 8.21
+mal_score: 8.22
 episodes_watched: 291
 episodes_total: 291
 updated_at: 2021-08-26
