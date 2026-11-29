@@ -420,6 +420,7 @@ const buildTime = new Date().toISOString().replace('T', ' ').slice(0, 16);
       // Cover crowd scatter — driven by scroll position
       const crowdItems = document.querySelectorAll('.crowd-item');
       const crowdWrapper = document.querySelector('.crowd-wrapper');
+      const crowdLanes = document.querySelector<HTMLElement>('.crowd-lanes');
       if (crowdItems.length && crowdWrapper) {
         const onScroll = () => {
           const rect = crowdWrapper.getBoundingClientRect();
@@ -436,6 +437,7 @@ const buildTime = new Date().toISOString().replace('T', ' ').slice(0, 16);
             el.style.transform = `translateX(${dir * distance}px) translateY(${el.style.getPropertyValue('--crowd-y') || '0px'})`;
             el.style.opacity = String(fade);
           });
+          if (crowdLanes) crowdLanes.style.opacity = String(Math.max(0, 1 - progress * 1.8));
         };
         window.addEventListener('scroll', onScroll, { passive: true });
         onScroll(); // initial position

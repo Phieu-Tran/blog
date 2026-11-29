@@ -340,3 +340,247 @@
 
 /* Music shelf: album art is square */
 .shelf-card[data-collection="music"] .shelf-cover { aspect-ratio: 1; }
+
+/* ─── 10/10 halo: perfect-score covers floating beside the hero ───
+   Sits in the empty margins outside the 920px column, so it only shows on wide screens.
+   Layers: .perfect-card (position, JS parallax via `translate`, hover `scale`/`rotate`)
+   → .perfect-card-inner (CSS float loop via `transform`), so the effects never fight. */
+.perfect-halo {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  pointer-events: none;
+  display: none;
+}
+.perfect-card {
+  position: absolute;
+  top: var(--top);
+  width: var(--w);
+  aspect-ratio: 2 / 3;
+  pointer-events: auto;
+  rotate: var(--rot);
+  z-index: calc(var(--depth) * 10);
+  transition: translate 0.35s ease-out, opacity 0.35s ease, scale 0.35s cubic-bezier(.2,.9,.3,1.3), rotate 0.35s ease;
+  /* Depth of field: near cards (depth 1) stay sharp, far ones sit out of focus.
+     --blur feeds the cover image only, so badge and border keep their edges. */
+  --blur: calc((1 - var(--depth)) * 3.2px);
+  opacity: calc((0.84 + var(--depth) * 0.16) * var(--fade, 1));
+  animation: haloIn 0.9s cubic-bezier(.2,.8,.2,1) var(--enter) backwards;
+}
+.perfect-card.is-left { right: calc(100% + var(--off)); }
+.perfect-card.is-right { left: calc(100% + var(--off)); }
+.perfect-card[hidden] { display: none; }
+
+.perfect-card-inner {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--bg-card, #15151d);
+  border: 1px solid color-mix(in srgb, var(--glow) 22%, rgba(255,255,255,0.06));
+  box-shadow:
+    0 14px 30px -16px color-mix(in srgb, var(--glow) 45%, transparent),
+    0 0 18px -10px color-mix(in srgb, var(--glow) 30%, transparent);
+  animation: haloFloat var(--dur) ease-in-out var(--delay) infinite;
+}
+.perfect-card-inner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  filter: blur(var(--blur)) saturate(calc(0.75 + var(--depth) * 0.25));
+  transform: scale(1.04); /* hide the blur's soft edge */
+  /* Rack focus: out-of-focus cards slowly pull into focus and drift back out */
+  animation: haloFocus calc(var(--dur) * 1.6) ease-in-out var(--delay) infinite;
+  transition: filter 0.4s ease;
+}
+/* Cinematic vignette inside the frame */
+.perfect-card-inner::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: radial-gradient(120% 90% at 50% 35%, transparent 55%, rgba(5,5,12,0.45));
+  pointer-events: none;
+}
+/* Bloom: the cover itself, heavily blurred, glowing behind the card */
+.perfect-bloom {
+  position: absolute;
+  left: -6%; top: 6%;
+  width: 112%; height: 104%;
+  object-fit: cover;
+  border-radius: 30%;
+  filter: blur(22px) saturate(1.5);
+  opacity: 0.3;
+  z-index: -1;
+  pointer-events: none;
+  animation: haloAura var(--dur) ease-in-out var(--delay) infinite;
+}
+/* Light sweep that crosses each cover now and then, staggered per card */
+.perfect-card-inner::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(115deg, transparent 38%, rgba(255,255,255,0.18) 50%, transparent 62%);
+  background-size: 260% 100%;
+  background-position: 160% 0;
+  mix-blend-mode: overlay;
+  animation: haloShine 9s ease-in-out var(--delay) infinite;
+  pointer-events: none;
+}
+/* Soft colored aura behind the card, breathing slowly */
+
+.perfect-badge {
+  position: absolute;
+  z-index: 2;
+  top: 5px; right: 5px;
+  padding: 1px 5px;
+  border-radius: 999px;
+  font-family: 'Space Mono', monospace;
+  font-size: 9px; font-weight: 700; line-height: 1.5;
+  color: #241703;
+  background: linear-gradient(135deg, #FEF3C7, #FBBF24 55%, #D97706);
+  box-shadow: 0 0 6px rgba(251,191,36,0.3), inset 0 1px 0 rgba(255,255,255,0.5);
+  opacity: 0.9;
+}
+
+.perfect-tip {
+  position: absolute;
+  top: calc(100% + 10px); left: 50%;
+  translate: -50% 4px;
+  rotate: calc(var(--rot) * -1);
+  display: flex; flex-direction: column; align-items: center; gap: 1px;
+  max-width: 170px;
+  padding: 5px 9px;
+  border-radius: 8px;
+  background: rgba(12,12,18,0.92);
+  border: 1px solid color-mix(in srgb, var(--glow) 50%, transparent);
+  color: var(--text-primary, #eee);
+  font-size: 11px; line-height: 1.3; text-align: center;
+  white-space: normal; width: max-content;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s, translate 0.25s;
+}
+.perfect-tip b {
+  font-family: 'Space Mono', monospace;
+  font-size: 10px;
+  color: #FBBF24;
+}
+
+.perfect-card:hover,
+.perfect-card:focus-visible {
+  scale: 1.16;
+  rotate: 0deg;
+  z-index: 20;
+  opacity: var(--fade, 1);
+  outline: none;
+}
+.perfect-card:focus-visible .perfect-card-inner { outline: 2px solid var(--glow); outline-offset: 3px; }
+.perfect-card:hover .perfect-card-inner,
+.perfect-card:focus-visible .perfect-card-inner { animation-play-state: paused; }
+.perfect-card:hover .perfect-card-inner img,
+.perfect-card:focus-visible .perfect-card-inner img { animation: none; filter: none; }
+.perfect-card:hover .perfect-tip,
+.perfect-card:focus-visible .perfect-tip { opacity: 1; translate: -50% 0; }
+
+@keyframes haloIn {
+  from { opacity: 0; scale: 0.55; filter: blur(8px); }
+}
+@keyframes haloFloat {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-10px) rotate(1.6deg); }
+}
+@keyframes haloShine {
+  0%, 72% { background-position: 160% 0; }
+  88%, 100% { background-position: -60% 0; }
+}
+@keyframes haloAura {
+  0%, 100% { opacity: 0.22; scale: 0.96; }
+  50% { opacity: 0.38; scale: 1.04; }
+}
+@keyframes haloFocus {
+  0%, 30%, 100% { filter: blur(var(--blur)) saturate(calc(0.75 + var(--depth) * 0.25)); }
+  55%, 70% { filter: blur(calc(var(--blur) * 0.15)) saturate(1); }
+}
+
+/* Show only where the side margins can hold the covers; outer slots join as width grows. */
+@media (min-width: 1320px) {
+  .perfect-halo { display: block; }
+  .perfect-card.tier-2, .perfect-card.tier-3 { display: none; }
+}
+@media (min-width: 1480px) { .perfect-card.tier-2 { display: block; } }
+@media (min-width: 1580px) { .perfect-card.tier-3 { display: block; } }
+@media (min-width: 1480px) { .perfect-card.tier-2[hidden] { display: none; } }
+@media (min-width: 1580px) { .perfect-card.tier-3[hidden] { display: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .perfect-card, .perfect-card-inner, .perfect-card-inner::after, .perfect-card-inner img, .perfect-bloom { animation: none; }
+  .perfect-card { transition: none; }
+}
+
+/* ─── Crowd lanes: two endless strips of 9+/10 covers behind the front row ───
+   Each track holds the lane 3×, and slides by one copy (-33.333%) so the loop is seamless
+   on screens up to ~2560px. Edges dissolve via a horizontal mask. */
+.crowd-lanes {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+.crowd-lane {
+  position: absolute;
+  left: 0; right: 0;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent);
+}
+.crowd-lane-track {
+  display: flex;
+  gap: 8px;
+  width: max-content;
+  animation: crowdLane var(--lane-dur, 90s) linear infinite;
+}
+.crowd-tile {
+  flex-shrink: 0;
+  width: var(--tile-w);
+  aspect-ratio: 5 / 7;
+  border-radius: 7px;
+  overflow: hidden;
+  background: rgba(255,255,255,0.03);
+}
+.crowd-tile[hidden] { display: none; }
+.crowd-tile img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  display: block;
+}
+/* Far lane: higher, smaller, softer, drifting left */
+.crowd-lane.lane-1 {
+  bottom: 74px;
+  --tile-w: 46px;
+  --lane-dur: 110s;
+  opacity: 0.2;
+  filter: blur(2.2px) saturate(0.8);
+}
+/* Near lane: lower, a touch larger and clearer, drifting right */
+.crowd-lane.lane-2 {
+  bottom: 22px;
+  --tile-w: 58px;
+  --lane-dur: 85s;
+  opacity: 0.32;
+  filter: blur(1.3px) saturate(0.85);
+}
+.crowd-lane.lane-2 .crowd-lane-track { animation-direction: reverse; }
+@keyframes crowdLane {
+  to { transform: translateX(-33.3333%); }
+}
+@media (max-width: 600px) {
+  .crowd-lane.lane-1 { --tile-w: 32px; bottom: 60px; }
+  .crowd-lane.lane-2 { --tile-w: 40px; bottom: 18px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .crowd-lane-track { animation: none; }
+}

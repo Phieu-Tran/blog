@@ -720,16 +720,6 @@ body.search-open { overflow: hidden; }
   gap: 6px;
   padding: 0 20px;
 }
-/* Back row: smaller, blurred, semi-transparent */
-.crowd-back {
-  bottom: 40px;
-  z-index: 1;
-}
-.crowd-back .crowd-item {
-  width: 52px; height: 72px;
-  filter: blur(1.5px);
-  opacity: 0.25;
-}
 /* Front row: larger, sharp */
 .crowd-front {
   bottom: 0;
@@ -796,9 +786,7 @@ body.search-open { overflow: hidden; }
 
 @media (max-width: 600px) {
   .crowd-wrapper { height: 180px; }
-  .crowd-back .crowd-item { width: 36px; height: 50px; }
   .crowd-front .crowd-item { width: 48px; height: 68px; }
-  .crowd-back { bottom: 28px; }
 }
 
 /* Section divider */

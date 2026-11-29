@@ -4,6 +4,7 @@ import ShelfCard from '../components/ShelfCard.astro';
 import { getCollection } from 'astro:content';
 import { firstMarkdownImage } from '../lib/mediaRelations';
 import { songStats } from '../lib/spotifyTracks';
+import coverColors from '../data/cover-colors.json';
 import '../styles/home.css';
 
 const allAnime = await getCollection('anime');
@@ -106,22 +107,6 @@ const shelves = [
 ] as const;
 
 // ─── Handpicked crowd covers ───
-// Back row: remaining covers (smaller, blurred)
-const crowdBack = [
-  { cover: 'https://cdn.myanimelist.net/images/anime/2/73862.jpg', label: 'Mushi-Shi' },
-  { cover: 'https://cdn.myanimelist.net/images/anime/1208/94745.jpg', label: 'FMA:B' },
-  { cover: 'https://cdn.myanimelist.net/images/anime/4/19644.jpg', label: 'Cowboy Bebop' },
-  { cover: 'https://cdn.myanimelist.net/images/anime/1314/108941.jpg', label: 'Evangelion' },
-  { cover: 'https://cdn.myanimelist.net/images/anime/4/75509.jpg', label: 'Another' },
-  { cover: 'https://image.tmdb.org/t/p/w500/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg', label: 'Interstellar' },
-  { cover: 'https://image.tmdb.org/t/p/w500/gDzOcq0pfeCeqMBwKIJlSmQpjkZ.jpg', label: 'Dune' },
-  { cover: 'https://image.tmdb.org/t/p/w500/191nKfP0ehp3uIvWqgPbFmI4lv9.jpg', label: 'Se7en' },
-  { cover: 'https://images.igdb.com/igdb/image/upload/t_cover_big/co95gk.jpg', label: 'Elden Ring' },
-  { cover: 'https://images.igdb.com/igdb/image/upload/t_cover_big/co2wn5.jpg', label: 'RE4' },
-  { cover: 'https://steamcdn-a.akamaihd.net/steam/apps/632470/header.jpg', label: 'Disco Elysium' },
-  { cover: 'https://images.igdb.com/igdb/image/upload/t_cover_big/cob9k6.jpg', label: 'FF7 Rebirth' },
-];
-
 // Front row: Akira + Sekiro + characters (sharp, larger, prominent)
 const crowdFront = [
   { cover: `${import.meta.env.BASE_URL}crowd/akira.webp`, label: 'Akira' },
@@ -132,6 +117,107 @@ const crowdFront = [
   { cover: `${import.meta.env.BASE_URL}crowd/knight.webp`, label: 'The Knight' },
   { cover: `${import.meta.env.BASE_URL}crowd/hornet.webp`, label: 'Hornet' },
 ];
+
+// ─── 10/10 halo: perfect-score covers floating beside the hero ───
+// Picked automatically from every rating-10 entry; the selection rotates weekly (seeded by build week).
+type HaloCollection = 'anime' | 'films' | 'games' | 'books';
+const haloSectionColor: Record<HaloCollection, string> = {
+  anime: 'var(--anime-color)', films: 'var(--film-color)', games: 'var(--game-color)', books: 'var(--book-color)',
+};
+const coverColorTable = coverColors as Record<string, { cover: string; color: string | null }>;
+// One cover per franchise: "Mushi-Shi: Next Passage" and "Mushi-Shi" share a key.
+const franchiseKey = (title: string) =>
+  title.toLowerCase().split(':')[0].replace(/[^\p{L}\p{N} ]/gu, ' ').trim().split(/\s+/).slice(0, 3).join(' ');
+let haloSeed = Math.floor(Date.now() / (7 * 864e5)) >>> 0;
+const nextRandom = () => { // mulberry32: small deterministic PRNG
+  haloSeed = (haloSeed + 0x6d2b79f5) >>> 0;
+  let t = haloSeed;
+  t = Math.imul(t ^ (t >>> 15), t | 1);
+  t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+  return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+};
+const seededShuffle = <T,>(list: T[]) => {
+  const out = [...list];
+  for (let i = out.length - 1; i > 0; i--) {
+    const j = Math.floor(nextRandom() * (i + 1));
+    [out[i], out[j]] = [out[j], out[i]];
+  }
+  return out;
+};
+const perfectOf = (collection: HaloCollection, list: { id: string; data: { title: string; rating: number; cover?: string } }[]) =>
+  seededShuffle(list.filter(e => e.data.rating === 10 && e.data.cover)).map(e => {
+    const stored = coverColorTable[`${collection}/${e.id}`];
+    return {
+      collection, slug: e.id, title: e.data.title, cover: e.data.cover as string,
+      glow: stored?.color && stored.cover === e.data.cover ? stored.color : haloSectionColor[collection],
+    };
+  });
+const perfectPools = [
+  perfectOf('anime', allAnime), perfectOf('films', allFilms), perfectOf('games', allGames), perfectOf('books', allBooks),
+];
+const HALO_SIZE = 12;
+const haloPicks: ReturnType<typeof perfectOf> = [];
+const seenFranchise = new Set<string>();
+// Round-robin across collections so one side is never all anime.
+for (let round = 0; haloPicks.length < HALO_SIZE && perfectPools.some(p => p.length > round); round++) {
+  for (const pool of perfectPools) {
+    const item = pool[round];
+    if (!item || haloPicks.length >= HALO_SIZE) continue;
+    const key = franchiseKey(item.title);
+    if (seenFranchise.has(key)) continue;
+    seenFranchise.add(key);
+    haloPicks.push(item);
+  }
+}
+// Slot layout for one side (mirrored on the other). off = gap from the content edge,
+// depth drives size, blur and parallax strength; tier hides the outer slots on narrower screens.
+const haloSlots = [
+  { off: 28, top: 18, w: 86, rot: -6, depth: 1, tier: 1 },
+  { off: 64, top: 196, w: 98, rot: 5, depth: 1, tier: 1 },
+  { off: 122, top: 96, w: 70, rot: -3, depth: 0.75, tier: 1 },
+  { off: 30, top: 352, w: 72, rot: -8, depth: 0.8, tier: 2 },
+  { off: 196, top: 282, w: 76, rot: 7, depth: 0.6, tier: 2 },
+  { off: 262, top: 34, w: 62, rot: -4, depth: 0.5, tier: 3 },
+];
+const haloCards = haloPicks.map((item, i) => {
+  const side = i % 2 === 0 ? 'left' : 'right';
+  const slot = haloSlots[Math.floor(i / 2) % haloSlots.length];
+  return {
+    ...item, side, tier: slot.tier, depth: slot.depth,
+    style: [
+      `--off: ${slot.off}px`, `--top: ${slot.top}px`, `--w: ${slot.w}px`,
+      `--rot: ${side === 'left' ? slot.rot : -slot.rot}deg`, `--depth: ${slot.depth}`,
+      `--glow: ${item.glow}`, `--dur: ${7 + (i % 5) * 1.3}s`, `--delay: ${-(i * 1.7) % 9}s`,
+      `--enter: ${120 + i * 70}ms`,
+    ].join('; '),
+  };
+});
+
+// ─── Crowd lanes: every 9+/10 cover, scrolling endlessly behind the handpicked front row ───
+const haloSlugs = new Set(haloPicks.map(p => `${p.collection}/${p.slug}`));
+// Small variants keep ~44 tiny tiles light: TMDB w185, IGDB small@2x, Open Library M.
+const crowdThumb = (url: string) => url
+  .replace('image.tmdb.org/t/p/w500/', 'image.tmdb.org/t/p/w185/')
+  .replace('/t_cover_big/', '/t_cover_small_2x/')
+  .replace(/-L\.jpg$/, '-M.jpg');
+const highOf = (collection: HaloCollection, list: { id: string; data: { title: string; rating: number; cover?: string } }[]) =>
+  seededShuffle(list.filter(e => e.data.rating >= 9 && e.data.cover && !haloSlugs.has(`${collection}/${e.id}`)))
+    .map(e => ({ collection, title: e.data.title, cover: crowdThumb(e.data.cover as string) }));
+const highPools = [highOf('anime', allAnime), highOf('films', allFilms), highOf('games', allGames), highOf('books', allBooks)];
+const LANE_SIZE = 22;
+const lanePicks: ReturnType<typeof highOf> = [];
+const laneSeen = new Set(seenFranchise);
+for (let round = 0; lanePicks.length < LANE_SIZE * 2 && highPools.some(p => p.length > round); round++) {
+  for (const pool of highPools) {
+    const item = pool[round];
+    if (!item || lanePicks.length >= LANE_SIZE * 2) continue;
+    const key = franchiseKey(item.title);
+    if (laneSeen.has(key)) continue;
+    laneSeen.add(key);
+    lanePicks.push(item);
+  }
+}
+const crowdLanes = [lanePicks.filter((_, i) => i % 2 === 0), lanePicks.filter((_, i) => i % 2 === 1)];
 
 const projects = [
   { name: 'Phieu.work', desc: 'Personal media hub — anime, games, films, sách, nhạc', url: 'https://github.com/Phieu-Tran', badge: 'Live', badgeClass: 'badge-game' },
@@ -149,6 +235,25 @@ const socials = [
 <BaseLayout activeNav="home">
   {/* Hero */}
   <section class="hero">
+    {haloCards.length > 0 && (
+      <div class="perfect-halo" data-perfect-halo>
+        {haloCards.map(card => (
+          <a href={`${base}${card.collection}/${card.slug}/`}
+            class={`perfect-card is-${card.side} tier-${card.tier}`}
+            data-depth={card.depth}
+            data-collection={card.collection}
+            style={card.style}
+            aria-label={`${card.title} — 10/10`}>
+            <img class="perfect-bloom" src={card.cover} alt="" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="perfect-card-inner">
+              <img src={card.cover} alt="" loading="lazy" decoding="async" onerror="this.closest('.perfect-card').hidden=true" />
+              <span class="perfect-badge" aria-hidden="true">10</span>
+            </span>
+            <span class="perfect-tip" aria-hidden="true">{card.title}<b>10/10</b></span>
+          </a>
+        ))}
+      </div>
+    )}
     <h1 class="hero-title">Phieu.work</h1>
     <p class="hero-tagline">Anime, games, films, sách, nhạc — all in one place.</p>
     <div class="stats-grid-hero">
@@ -189,13 +294,17 @@ const socials = [
   {/* Cover crowd — handpicked, scatters on scroll */}
   <div class="crowd-wrapper" aria-hidden="true">
     <div class="crowd-band">
-      <div class="crowd-row crowd-back">
-        {crowdBack.map((item, i) => (
-          <div class="crowd-item"
-            data-speed={0.3 + (i % 4) * 0.12}
-            data-dir={i < Math.ceil(crowdBack.length / 2) ? 'left' : 'right'}
-            style={`--crowd-y: ${-8 + (i % 4) * 5}px;`}>
-            <img src={item.cover} alt={item.label} loading="lazy" decoding="async" />
+      {/* Back: two endless lanes of 9+/10 covers drifting in opposite directions */}
+      <div class="crowd-lanes">
+        {crowdLanes.map((lane, li) => (
+          <div class={`crowd-lane lane-${li + 1}`}>
+            <div class="crowd-lane-track">
+              {[0, 1, 2].map(copy => lane.map(item => (
+                <span class="crowd-tile" data-collection={item.collection}>
+                  <img src={item.cover} alt="" loading={copy === 0 ? 'eager' : 'lazy'} decoding="async" fetchpriority="low" onerror="this.parentElement.hidden=true" />
+                </span>
+              )))}
+            </div>
           </div>
         ))}
       </div>
@@ -417,10 +526,54 @@ const socials = [
         window.addEventListener('resize', syncArrows, { passive: true });
       });
     }
+    // 10/10 halo: depth parallax that follows the pointer, and the covers drift apart on scroll.
+    let haloCleanup: (() => void) | undefined;
+    function initPerfectHalo() {
+      haloCleanup?.();
+      haloCleanup = undefined;
+      const halo = document.querySelector<HTMLElement>('[data-perfect-halo]');
+      if (!halo || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const cards = [...halo.querySelectorAll<HTMLElement>('.perfect-card')];
+      let mx = 0, my = 0, raf = 0;
+      const apply = () => {
+        raf = 0;
+        if (halo.offsetParent === null) return; // hidden on narrow screens
+        const rect = halo.getBoundingClientRect();
+        const progress = Math.max(0, Math.min(1, -rect.top / (rect.height + 160)));
+        cards.forEach(card => {
+          const depth = Number(card.dataset.depth || 1);
+          const dir = card.classList.contains('is-left') ? -1 : 1;
+          const x = -mx * depth * 18 + dir * progress * depth * 280;
+          const y = -my * depth * 12 - progress * depth * 40;
+          card.style.translate = `${x.toFixed(1)}px ${y.toFixed(1)}px`;
+          card.style.setProperty('--fade', Math.max(0, 1 - progress * 1.6).toFixed(3));
+        });
+      };
+      const schedule = () => { if (!raf) raf = requestAnimationFrame(apply); };
+      const onMove = (e: PointerEvent) => {
+        if (e.pointerType !== 'mouse') return;
+        mx = e.clientX / innerWidth - 0.5;
+        my = e.clientY / innerHeight - 0.5;
+        schedule();
+      };
+      addEventListener('pointermove', onMove, { passive: true });
+      addEventListener('scroll', schedule, { passive: true });
+      addEventListener('resize', schedule, { passive: true });
+      apply();
+      haloCleanup = () => {
+        removeEventListener('pointermove', onMove);
+        removeEventListener('scroll', schedule);
+        removeEventListener('resize', schedule);
+        if (raf) cancelAnimationFrame(raf);
+      };
+    }
+
     initShelves();
+    initPerfectHalo();
     if (document.documentElement.dataset.shelvesEventsBound !== 'true') {
       document.documentElement.dataset.shelvesEventsBound = 'true';
-      document.addEventListener('astro:page-load', initShelves);
+      document.addEventListener('astro:page-load', () => { initShelves(); initPerfectHalo(); });
+      document.addEventListener('astro:before-swap', () => { haloCleanup?.(); haloCleanup = undefined; });
     }
   </script>
 </BaseLayout>
