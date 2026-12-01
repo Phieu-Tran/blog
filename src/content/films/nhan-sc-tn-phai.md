@@ -4,7 +4,7 @@ imdb_id: tt2147319
 tmdb_id: 104524
 tmdb_type: movie
 rating: 8
-tmdb_score: 6.7
+tmdb_score: 6.8
 genre: "Phim Chính Kịch, Phim Kinh Dị"
 year: 2012
 director: 蜷川実花

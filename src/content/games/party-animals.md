@@ -19,6 +19,6 @@ igdb_id: 137989
 igdb_slug: party-animals
 igdb_url: "https://www.igdb.com/games/party-animals"
 igdb_score: 6.8
-igdb_updated_at: 2026-11-24
+igdb_updated_at: 2026-12-01
 ---
 

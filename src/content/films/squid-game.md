@@ -5,7 +5,7 @@ tmdb_id: 93405
 tmdb_type: tv
 rating: 5
 imdb_score: 7.9
-tmdb_score: 7.9
+tmdb_score: 7.8
 genre: "Action & Adventure, Phim Bí Ẩn, Phim Chính Kịch"
 year: 2021
 director: 황동혁

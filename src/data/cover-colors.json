@@ -3,6 +3,10 @@
   "cover": "https://cdn.myanimelist.net/images/anime/1410/112994.jpg",
   "color": "#8195da"
  },
+ "anime/86-eighty-six-part-2": {
+  "cover": "https://cdn.myanimelist.net/images/anime/1321/117508.jpg",
+  "color": "#de8f7c"
+ },
  "anime/91-days": {
   "cover": "https://cdn.myanimelist.net/images/anime/13/80515.jpg",
   "color": "#e4d077"
@@ -215,6 +219,10 @@
   "cover": "https://cdn.myanimelist.net/images/anime/6/88286.jpg",
   "color": "#ed6e87"
  },
+ "anime/blood-c": {
+  "cover": "https://cdn.myanimelist.net/images/anime/1691/140716.jpg",
+  "color": "#df7c84"
+ },
  "anime/blood-lad": {
   "cover": "https://cdn.myanimelist.net/images/anime/11/47677.jpg",
   "color": "#e6dd75"
@@ -291,9 +299,37 @@
   "cover": "https://cdn.myanimelist.net/images/anime/1733/90336.jpg",
   "color": "#dc9e7f"
  },
+ "anime/case-closed-movie-01-the-time-bombed-skyscraper": {
+  "cover": "https://cdn.myanimelist.net/images/anime/3/77131.jpg",
+  "color": "#da9a81"
+ },
+ "anime/case-closed-movie-02-the-fourteenth-target": {
+  "cover": "https://cdn.myanimelist.net/images/anime/1900/94316.jpg",
+  "color": "#daa181"
+ },
+ "anime/case-closed-movie-03-the-last-wizard-of-the-century": {
+  "cover": "https://cdn.myanimelist.net/images/anime/1831/94317.jpg",
+  "color": "#769fe5"
+ },
+ "anime/case-closed-movie-04-captured-in-her-eyes": {
+  "cover": "https://cdn.myanimelist.net/images/anime/1196/94319.jpg",
+  "color": "#df9b7c"
+ },
+ "anime/case-closed-movie-05-countdown-to-heaven": {
+  "cover": "https://cdn.myanimelist.net/images/anime/1144/92654.jpg",
+  "color": "#e39278"
+ },
+ "anime/case-closed-movie-06-the-phantom-of-baker-street": {
+  "cover": "https://cdn.myanimelist.net/images/anime/1400/94320.jpg",
+  "color": "#e1997a"
+ },
  "anime/case-closed-movie-22-zero-the-enforcer": {
   "cover": "https://cdn.myanimelist.net/images/anime/12/90104.jpg",
   "color": "#7abce1"
+ },
+ "anime/case-closed-movie-23-the-fist-of-blue-sapphire": {
+  "cover": "https://cdn.myanimelist.net/images/anime/1010/98309.jpg",
+  "color": "#dab781"
  },
  "anime/cautious-hero-the-hero-is-overpowered-but-overly-cautious": {
   "cover": "https://cdn.myanimelist.net/images/anime/1715/103419.jpg",
@@ -302,6 +338,10 @@
  "anime/cencoroll": {
   "cover": "https://cdn.myanimelist.net/images/anime/1732/96096.jpg",
   "color": null
+ },
+ "anime/chainsaw-man-the-movie-reze-arc": {
+  "cover": "https://cdn.myanimelist.net/images/anime/1763/150638.jpg",
+  "color": "#eb707b"
  },
  "anime/charlotte": {
   "cover": "https://cdn.myanimelist.net/images/anime/1826/147276.jpg",
@@ -331,6 +371,10 @@
   "cover": "https://cdn.myanimelist.net/images/anime/5/86830.jpg",
   "color": "#da8196"
  },
+ "anime/claymore": {
+  "cover": "https://cdn.myanimelist.net/images/anime/3/21834.jpg",
+  "color": "#81b9da"
+ },
  "anime/clean-freak-aoyama-kun": {
   "cover": "https://cdn.myanimelist.net/images/anime/9/86644.jpg",
   "color": "#81b4da"
@@ -342,6 +386,10 @@
  "anime/convenience-store-boy-friends": {
   "cover": "https://cdn.myanimelist.net/images/anime/4/86243.jpg",
   "color": "#e5bb76"
+ },
+ "anime/corpse-party-tortured-souls": {
+  "cover": "https://cdn.myanimelist.net/images/anime/10/78811.jpg",
+  "color": "#da8881"
  },
  "anime/cowboy-bebop": {
   "cover": "https://cdn.myanimelist.net/images/anime/4/19644.jpg",
@@ -419,6 +467,38 @@
   "cover": "https://cdn.myanimelist.net/images/anime/1286/99889.jpg",
   "color": "#81a3da"
  },
+ "anime/detective-conan-movie-07-crossroad-in-the-ancient-capital": {
+  "cover": "https://cdn.myanimelist.net/images/anime/10/20984.jpg",
+  "color": "#e79174"
+ },
+ "anime/detective-conan-movie-08-magician-of-the-silver-sky": {
+  "cover": "https://cdn.myanimelist.net/images/anime/2/20982.jpg",
+  "color": "#e59976"
+ },
+ "anime/detective-conan-movie-09-strategy-above-the-depths": {
+  "cover": "https://cdn.myanimelist.net/images/anime/8/20983.jpg",
+  "color": "#da9e81"
+ },
+ "anime/detective-conan-movie-10-the-private-eyes-requiem": {
+  "cover": "https://cdn.myanimelist.net/images/anime/1919/94322.jpg",
+  "color": "#e79874"
+ },
+ "anime/detective-conan-movie-11-jolly-roger-in-the-deep-azure": {
+  "cover": "https://cdn.myanimelist.net/images/anime/1765/94323.jpg",
+  "color": "#da9c81"
+ },
+ "anime/detective-conan-movie-12-full-score-of-fear": {
+  "cover": "https://cdn.myanimelist.net/images/anime/6/22766.jpg",
+  "color": "#dd957e"
+ },
+ "anime/detective-conan-movie-13-the-raven-chaser": {
+  "cover": "https://cdn.myanimelist.net/images/anime/2/22558.jpg",
+  "color": "#e0967b"
+ },
+ "anime/detective-conan-movie-14-the-lost-ship-in-the-sky": {
+  "cover": "https://cdn.myanimelist.net/images/anime/7/22312.jpg",
+  "color": "#daa181"
+ },
  "anime/detective-conan-movie-15-quarter-of-silence": {
   "cover": "https://cdn.myanimelist.net/images/anime/9/32035.jpg",
   "color": "#e39378"
@@ -447,9 +527,25 @@
   "cover": "https://cdn.myanimelist.net/images/anime/2/83919.jpg",
   "color": "#dc957f"
  },
+ "anime/detective-conan-movie-24-the-scarlet-bullet": {
+  "cover": "https://cdn.myanimelist.net/images/anime/1306/112616.jpg",
+  "color": "#dc987f"
+ },
+ "anime/detective-conan-movie-25-the-bride-of-halloween": {
+  "cover": "https://cdn.myanimelist.net/images/anime/1744/120789.jpg",
+  "color": "#e1b779"
+ },
+ "anime/detective-conan-movie-26-black-iron-submarine": {
+  "cover": "https://cdn.myanimelist.net/images/anime/1138/133101.jpg",
+  "color": "#da9881"
+ },
  "anime/detective-conan-movie-28-one-eyed-flashback": {
   "cover": "https://cdn.myanimelist.net/images/anime/1036/148145.jpg",
   "color": "#dc997e"
+ },
+ "anime/detective-conan-the-counterfeit-case-of-ultra-30": {
+  "cover": "https://cdn.myanimelist.net/images/anime/1008/160011.jpg",
+  "color": "#e97276"
  },
  "anime/devilman-crybaby": {
   "cover": "https://cdn.myanimelist.net/images/anime/2/89973.jpg",
@@ -535,6 +631,10 @@
   "cover": "https://cdn.myanimelist.net/images/anime/4/86334.jpg",
   "color": "#da9881"
  },
+ "anime/fighting-spirit-new-challenger": {
+  "cover": "https://cdn.myanimelist.net/images/anime/8/56617.jpg",
+  "color": "#daa181"
+ },
  "anime/fire-force": {
   "cover": "https://cdn.myanimelist.net/images/anime/1664/103275.jpg",
   "color": "#e7cf74"
@@ -558,6 +658,10 @@
  "anime/food-wars-the-third-plate": {
   "cover": "https://cdn.myanimelist.net/images/anime/3/88434.jpg",
   "color": "#de967d"
+ },
+ "anime/fool-night": {
+  "cover": "https://cdn.myanimelist.net/images/anime/1565/160885.jpg",
+  "color": "#dab781"
  },
  "anime/free-dive-to-the-future": {
   "cover": "https://cdn.myanimelist.net/images/anime/1243/95025.jpg",
@@ -623,6 +727,10 @@
   "cover": "https://cdn.myanimelist.net/images/anime/4/86828.jpg",
   "color": "#e3cb78"
  },
+ "anime/gantz": {
+  "cover": "https://cdn.myanimelist.net/images/anime/13/5998.jpg",
+  "color": "#e2798a"
+ },
  "anime/ghost-hound": {
   "cover": "https://cdn.myanimelist.net/images/anime/2/80967.jpg",
   "color": "#81dac7"
@@ -639,9 +747,17 @@
   "cover": "https://cdn.myanimelist.net/images/anime/12/64265.jpg",
   "color": "#daa481"
  },
+ "anime/gleipnir": {
+  "cover": "https://cdn.myanimelist.net/images/anime/1808/111697.jpg",
+  "color": "#e79e74"
+ },
  "anime/goblin-slayer": {
   "cover": "https://cdn.myanimelist.net/images/anime/1719/95621.jpg",
   "color": "#dab981"
+ },
+ "anime/golden-boy": {
+  "cover": "https://cdn.myanimelist.net/images/anime/3/62867.jpg",
+  "color": "#dbbc80"
  },
  "anime/golden-time": {
   "cover": "https://cdn.myanimelist.net/images/anime/12/52091.jpg",
@@ -907,6 +1023,10 @@
   "cover": "https://cdn.myanimelist.net/images/anime/4/81953.jpg",
   "color": "#e39b78"
  },
+ "anime/kiss-x-sis-tv": {
+  "cover": "https://cdn.myanimelist.net/images/anime/1660/121553.jpg",
+  "color": "#e1957a"
+ },
  "anime/kiznaiver": {
   "cover": "https://cdn.myanimelist.net/images/anime/1085/147246.jpg",
   "color": "#81beda"
@@ -918,6 +1038,10 @@
  "anime/kizumonogatari-part-2-hot-blooded": {
   "cover": "https://cdn.myanimelist.net/images/anime/1981/112812.jpg",
   "color": "#6ebbed"
+ },
+ "anime/kizumonogatari-part-3-cold-blooded": {
+  "cover": "https://cdn.myanimelist.net/images/anime/1084/112813.jpg",
+  "color": "#dac481"
  },
  "anime/kokoro-connect": {
   "cover": "https://cdn.myanimelist.net/images/anime/2/39665.jpg",
@@ -1079,6 +1203,14 @@
   "cover": "https://cdn.myanimelist.net/images/anime/1028/117777.jpg",
   "color": "#daa481"
  },
+ "anime/mushoku-tensei-jobless-reincarnation-season-3": {
+  "cover": "https://cdn.myanimelist.net/images/anime/1527/158340.jpg",
+  "color": "#80bfdb"
+ },
+ "anime/my-first-girlfriend-is-a-gal": {
+  "cover": "https://cdn.myanimelist.net/images/anime/9/86826.jpg",
+  "color": "#81b9da"
+ },
  "anime/my-hero-academia": {
   "cover": "https://cdn.myanimelist.net/images/anime/10/78745.jpg",
   "color": "#dec97c"
@@ -1126,6 +1258,10 @@
  "anime/my-teen-romantic-comedy-snafu-too": {
   "cover": "https://cdn.myanimelist.net/images/anime/11/75376.jpg",
   "color": "#dac981"
+ },
+ "anime/my-wife-is-the-student-council-president": {
+  "cover": "https://cdn.myanimelist.net/images/anime/12/75012.jpg",
+  "color": "#819eda"
  },
  "anime/mysterious-girlfriend-x": {
   "cover": "https://cdn.myanimelist.net/images/anime/3/75205.jpg",
@@ -1227,6 +1363,10 @@
   "cover": "https://cdn.myanimelist.net/images/anime/6/42111.jpg",
   "color": "#dfb77b"
  },
+ "anime/orb-on-the-movements-of-the-earth": {
+  "cover": "https://cdn.myanimelist.net/images/anime/1749/145922.jpg",
+  "color": "#81b0da"
+ },
  "anime/oreshura": {
   "cover": "https://cdn.myanimelist.net/images/anime/13/44187.jpg",
   "color": "#db9d80"
@@ -1242,6 +1382,14 @@
  "anime/overlord-ii": {
   "cover": "https://cdn.myanimelist.net/images/anime/1212/113415.jpg",
   "color": "#da9e81"
+ },
+ "anime/overlord-iii": {
+  "cover": "https://cdn.myanimelist.net/images/anime/1511/93473.jpg",
+  "color": "#81bbda"
+ },
+ "anime/overlord-iv": {
+  "cover": "https://cdn.myanimelist.net/images/anime/1530/120110.jpg",
+  "color": "#dac281"
  },
  "anime/owarimonogatari": {
   "cover": "https://cdn.myanimelist.net/images/anime/8/76479.jpg",
@@ -1419,6 +1567,10 @@
   "cover": "https://cdn.myanimelist.net/images/anime/1531/119165.jpg",
   "color": "#c1da81"
  },
+ "anime/shimoneta-a-boring-world-where-the-concept-of-dirty-jokes-doesnt-exist": {
+  "cover": "https://cdn.myanimelist.net/images/anime/6/75106.jpg",
+  "color": "#daa181"
+ },
  "anime/slam-dunk": {
   "cover": "https://cdn.myanimelist.net/images/anime/12/86890.jpg",
   "color": "#e1957a"
@@ -1498,6 +1650,10 @@
  "anime/take-my-brother-away-2": {
   "cover": "https://cdn.myanimelist.net/images/anime/1797/129201.jpg",
   "color": "#77bfe4"
+ },
+ "anime/takopis-original-sin": {
+  "cover": "https://cdn.myanimelist.net/images/anime/1182/149879.jpg",
+  "color": "#81dac1"
  },
  "anime/tamako-love-story": {
   "cover": "https://cdn.myanimelist.net/images/anime/1417/91333.jpg",
@@ -1830,6 +1986,10 @@
  "anime/yamada-kun-and-the-seven-witches": {
   "cover": "https://cdn.myanimelist.net/images/anime/2/73700.jpg",
   "color": "#dab981"
+ },
+ "anime/yosuga-no-sora-in-solitude-where-we-are-least-alone": {
+  "cover": "https://cdn.myanimelist.net/images/anime/5/76216.jpg",
+  "color": "#7fb8dc"
  },
  "anime/young-black-jack": {
   "cover": "https://cdn.myanimelist.net/images/anime/3/76125.jpg",
@@ -2171,6 +2331,10 @@
   "cover": "https://image.tmdb.org/t/p/w500/4R5OLtmnaZxUGz8AEYTAVGmcwuZ.jpg",
   "color": "#da9d81"
  },
+ "films/chuyn-ma-m-trang-vin-bly": {
+  "cover": "https://image.tmdb.org/t/p/w500/vIXQ8UymmQ7zJEPrKJP3s3fSbhR.jpg",
+  "color": "#e0be7b"
+ },
  "films/chuyn-tnh-sau-ni": {
   "cover": "https://image.tmdb.org/t/p/w500/aByfQOQBNa4CMFwIgq3QrqY2ZHh.jpg",
   "color": "#da9b81"
@@ -2347,6 +2511,14 @@
   "cover": "https://image.tmdb.org/t/p/w500/usBP3JEXW7iyDfpSfgYFCncg1NA.jpg",
   "color": "#dcc47f"
  },
+ "films/godzilla-minus-one": {
+  "cover": "https://image.tmdb.org/t/p/w500/9TxEMYb893YGcTPDSkFdtdqzhcn.jpg",
+  "color": "#da9481"
+ },
+ "films/godzilla-tr-khng": {
+  "cover": "https://image.tmdb.org/t/p/w500/oISOIs13TZhHg0XcbgFn8KNIlSE.jpg",
+  "color": "#81b9da"
+ },
  "films/gone-baby-gone": {
   "cover": "https://image.tmdb.org/t/p/w500/w98tAPUjNPxGAMCipNDWDt8PJo.jpg",
   "color": "#de9f7d"
@@ -2462,6 +2634,14 @@
  "films/joker": {
   "cover": "https://image.tmdb.org/t/p/w500/7DIrtrRgZWWO8jXklLXkkivqpBG.jpg",
   "color": "#da8193"
+ },
+ "films/jumanji-tr-chi-k-o": {
+  "cover": "https://image.tmdb.org/t/p/w500/8Q1RGtyx0fjyAkhlCF1oRpnwQxG.jpg",
+  "color": "#dab881"
+ },
+ "films/jumanji-tr-chi-k-o-thng-cp": {
+  "cover": "https://image.tmdb.org/t/p/w500/oPYKgKhVIZWr1p1Em8FMtRB8QxI.jpg",
+  "color": "#daa181"
  },
  "films/k-hy-dit-2-ngy-phn-xt": {
   "cover": "https://image.tmdb.org/t/p/w500/hTNJIoXwU6hQgmOoqc7jfLH1EBj.jpg",
@@ -2666,6 +2846,10 @@
  "films/ng-b-smith": {
   "cover": "https://image.tmdb.org/t/p/w500/Ajl61uUCsxVoWy0al1CaKSr71m.jpg",
   "color": "#da9981"
+ },
+ "films/ng-siu-trn": {
+  "cover": "https://image.tmdb.org/t/p/w500/4N2cVrDQ0T8LIvA5rjPefBTxqcL.jpg",
+  "color": "#c4db80"
  },
  "films/ngi-hng-khng-sng": {
   "cover": "https://image.tmdb.org/t/p/w500/fnOMP6mjmOmZwmlC1n0K7ivrzt1.jpg",
@@ -3028,8 +3212,8 @@
   "color": null
  },
  "films/the-game": {
-  "cover": "https://image.tmdb.org/t/p/w500/eRInC7NTiDkt6dnm7Ryzu4hQZEs.jpg",
-  "color": "#ecc46f"
+  "cover": "https://image.tmdb.org/t/p/w500/4UOa079915QjiTA2u5hT2yKVgUu.jpg",
+  "color": "#dd9e7e"
  },
  "films/the-godfather": {
   "cover": "https://image.tmdb.org/t/p/w500/84MHN3JvOV4ORHgELrQM6SBlhdB.jpg",
@@ -3312,8 +3496,8 @@
   "color": null
  },
  "films/walle": {
-  "cover": "https://image.tmdb.org/t/p/w500/jNPu8FFumN2gTdUn4Np4kFVobtU.jpg",
-  "color": "#8191da"
+  "cover": "https://image.tmdb.org/t/p/w500/aGpsl6znAeRgiYS01JCzBxJ1Egc.jpg",
+  "color": "#da9381"
  },
  "films/weapons": {
   "cover": "https://image.tmdb.org/t/p/w500/lVY3xYt7ai6ahduq3D7F2z5wwin.jpg",
@@ -3528,8 +3712,8 @@
   "color": "#ddcb7e"
  },
  "games/darwin-project": {
-  "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1wv8.jpg",
-  "color": "#da9a81"
+  "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coctr8.jpg",
+  "color": "#81beda"
  },
  "games/dead-island-2": {
   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5469.jpg",
@@ -3899,6 +4083,10 @@
   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2a23.jpg",
   "color": "#81a3da"
  },
+ "games/shadowverse-worlds-beyond": {
+  "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9s57.jpg",
+  "color": "#819dda"
+ },
  "games/silent-hill-f": {
   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9wy4.jpg",
   "color": "#da8188"
@@ -4044,7 +4232,7 @@
   "color": "#81a8da"
  },
  "games/woodlands": {
-  "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/hus58zhou40eyi4dxlsb.jpg",
+  "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codh2d.jpg",
   "color": "#daa681"
  },
  "games/xenoblade-chronicles-3": {
@@ -4072,7 +4260,7 @@
   "color": "#927cdf"
  },
  "music/ckam-kam": {
-  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da848f87ee5428a4a9d78c23ec31",
+  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da848f87ee5428a4a9d78c23ec31",
   "color": null
  },
  "music/ckam-kam-playlist": {
@@ -4092,7 +4280,7 @@
   "color": "#da818f"
  },
  "music/hen-hat-cung": {
-  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da840f345aeb29164e279f8b1c40",
+  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da840f345aeb29164e279f8b1c40",
   "color": "#7fbadc"
  },
  "music/indie": {
@@ -4147,12 +4335,16 @@
   "cover": "https://mosaic.scdn.co/640/ab67616d00001e0234b72328780d96858ed2cc70ab67616d00001e02634964842309e8b33caa2b05ab67616d00001e02df6ca08cb377126021b0aea1ab67616d00001e02f3ba65a5defc3ef10b0f7af2",
   "color": "#e69275"
  },
+ "music/remix": {
+  "cover": "https://i.scdn.co/image/ab67616d00001e02a81eab735d1652209504dfea",
+  "color": "#daa081"
+ },
  "music/suy-rap": {
-  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84db519b28e81e279390533b46",
+  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84db519b28e81e279390533b46",
   "color": "#daa081"
  },
  "music/suy-xiu-luon": {
-  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da842718e8720adcd3ef2628c91c",
+  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da842718e8720adcd3ef2628c91c",
   "color": "#8198da"
  },
  "music/viet-king": {

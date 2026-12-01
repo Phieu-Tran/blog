@@ -19,6 +19,6 @@ igdb_id: 39
 igdb_slug: mafia
 igdb_url: "https://www.igdb.com/games/mafia"
 igdb_score: 7.4
-igdb_updated_at: 2026-11-24
+igdb_updated_at: 2026-12-01
 ---
 

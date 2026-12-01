@@ -15,8 +15,8 @@ igdb_personal: true
 igdb_id: 115289
 igdb_slug: hollow-knight-silksong
 igdb_url: "https://www.igdb.com/games/hollow-knight-silksong"
-steam_url: "https://store.steampowered.com/app/1030300/Hollow_Knight_Silksong/"
+steam_url: "https://store.steampowered.com/app/1030300"
 igdb_score: 9.1
-igdb_updated_at: 2026-11-24
+igdb_updated_at: 2026-12-01
 ---
 

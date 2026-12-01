@@ -19,6 +19,6 @@ igdb_id: 8440
 igdb_slug: the-bridge
 igdb_url: "https://www.igdb.com/games/the-bridge"
 igdb_score: 7
-igdb_updated_at: 2026-11-24
+igdb_updated_at: 2026-12-01
 ---
 

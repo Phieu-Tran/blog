@@ -17,6 +17,6 @@ igdb_slug: hades--1
 igdb_url: "https://www.igdb.com/games/hades--1"
 steam_url: "https://store.steampowered.com/app/1145360"
 igdb_score: 9.1
-igdb_updated_at: 2026-11-24
+igdb_updated_at: 2026-12-01
 ---
 

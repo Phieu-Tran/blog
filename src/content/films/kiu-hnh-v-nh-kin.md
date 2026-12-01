@@ -4,7 +4,7 @@ imdb_id: tt0414387
 tmdb_id: 4348
 tmdb_type: movie
 rating: 7
-tmdb_score: 8.1
+tmdb_score: 8
 genre: "Phim Chính Kịch, Phim Lãng Mạn"
 year: 2005
 director: "Joe Wright"

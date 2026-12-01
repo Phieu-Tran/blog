@@ -16,5 +16,5 @@ igdb_id: 288741
 igdb_slug: 9-kings
 igdb_url: "https://www.igdb.com/games/9-kings"
 igdb_score: 6.7
-igdb_updated_at: 2026-11-24
+igdb_updated_at: 2026-12-01
 ---

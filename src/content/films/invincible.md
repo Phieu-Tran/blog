@@ -6,7 +6,7 @@ tmdb_type: tv
 rating: 8
 imdb_score: 8.7
 tmdb_score: 8.6
-genre: "Phim Hoạt Hình, Phim Chính Kịch, Sci-Fi & Fantasy, Action & Adventure"
+genre: "Phim Hoạt Hình, Sci-Fi & Fantasy, Action & Adventure"
 year: 2021
 director: N/A
 status: watched

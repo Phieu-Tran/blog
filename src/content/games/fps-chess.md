@@ -19,6 +19,6 @@ igdb_id: 207383
 igdb_slug: fps-chess
 igdb_url: "https://www.igdb.com/games/fps-chess"
 igdb_score: 5.6
-igdb_updated_at: 2026-11-24
+igdb_updated_at: 2026-12-01
 ---
 

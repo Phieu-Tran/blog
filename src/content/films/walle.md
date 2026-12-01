@@ -11,7 +11,7 @@ year: 2008
 director: "Andrew Stanton"
 status: watched
 date: 2025-10-15
-cover: "https://image.tmdb.org/t/p/w500/jNPu8FFumN2gTdUn4Np4kFVobtU.jpg"
+cover: "https://image.tmdb.org/t/p/w500/aGpsl6znAeRgiYS01JCzBxJ1Egc.jpg"
 original_title: WALL·E
 ---
 
