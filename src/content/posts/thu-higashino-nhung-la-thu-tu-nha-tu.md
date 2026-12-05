@@ -1,7 +1,7 @@
 ---
 title: "Thư | 手紙 | Những Lá Thư Từ Nhà Tù"
 description: "Phân tích sách — Higashino Keigo, 2003, IPM"
-tags: ["Review", "Sách", "Tiểu thuyết"]
+tags: ["Analysis", "Sách", "Tiểu thuyết"]
 related_media: ["books:thu"]
 date: 2026-11-18
 ---
@@ -110,9 +110,9 @@ Naoki đưa ra một quyết định. Anh viết lá thư cuối cùng cho Tsuyo
 
 Mình sẽ không kể những gì xảy ra sau đó, ở nhà của con trai bà cụ bị giết, và ở nhà tù, trong những trang cuối. Chỉ nói rằng có những lá thư khác mà Tsuyoshi đã viết suốt những năm ấy, không phải cho Naoki. Và chúng thay đổi mọi thứ mà Naoki nghĩ mình biết về anh trai mình.
 
-## Lời kết
+## Những người không làm gì sai
 
-Chín điểm. *Thư* không phải cuốn sách dễ chịu. YBOX nhận xét rằng đây là một trong những tác phẩm tâm lý xuất sắc của Higashino, nhưng không phải ai cũng hợp gu. Một số độc giả trên Goodreads thấy văn phong nhàm, cốt truyện dễ đoán. Mình hiểu. Không có cú lật nào để chờ đợi. Chỉ có một người đàn ông bị cuộc đời dồn vào góc hết lần này đến lần khác.
+*Thư* không phải cuốn sách dễ chịu. YBOX nhận xét rằng đây là một trong những tác phẩm tâm lý xuất sắc của Higashino, nhưng không phải ai cũng hợp gu. Một số độc giả trên Goodreads thấy văn phong nhàm, cốt truyện dễ đoán. Mình hiểu. Không có cú lật nào để chờ đợi. Chỉ có một người đàn ông bị cuộc đời dồn vào góc hết lần này đến lần khác.
 
 Nhưng mình nghĩ ít cuốn sách nào khiến mình nghĩ lâu đến vậy về một câu hỏi mà mình chưa bao giờ đặt ra. Khi đọc tin về một vụ án, ta nghĩ đến nạn nhân, nghĩ đến kẻ phạm tội. Ta hiếm khi nghĩ đến người em trai, người mẹ, đứa con của kẻ phạm tội. Những người không làm gì sai, và sẽ trả giá suốt đời.
 

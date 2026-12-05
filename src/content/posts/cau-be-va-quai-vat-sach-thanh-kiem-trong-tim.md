@@ -1,7 +1,7 @@
 ---
 title: "Cậu Bé Và Quái Vật (Tiểu Thuyết) | バケモノの子 | Thanh Kiếm Trong Tim"
 description: "Phân tích sách — Mamoru Hosoda, 2015, IPM"
-tags: ["Review", "Sách", "Kỳ ảo"]
+tags: ["Analysis", "Sách", "Kỳ ảo"]
 related_media: ["books:cau-be-va-quai-vat", "books:ame-va-yuki", "anime:the-boy-and-the-beast"]
 date: 2026-11-18
 ---
@@ -16,7 +16,7 @@ Ba năm sau *Ame và Yuki*, Mamoru Hosoda làm một bộ phim khác về việc
 
 Nếu *Ame và Yuki* là câu chuyện về một người mẹ, thì *Cậu Bé Và Quái Vật* là câu chuyện về một người cha. Hay đúng hơn, về **những người cha**. Bởi vì cậu bé trong câu chuyện có nhiều hơn một người cha, và không ai trong số họ là người cha hoàn hảo.
 
-Mình chấm cả phim lẫn sách tám điểm. Bài này là về những người cha ấy.
+Bài này là về những người cha ấy.
 
 ## Một đứa trẻ chín tuổi ở Shibuya
 
@@ -130,9 +130,9 @@ Một độc giả trên StoryGraph có những cảm xúc lẫn lộn, cho rằ
 
 Về nguồn tham khảo: mình đã tìm nhưng chưa thấy bài review tiếng Việt nào về bản tiểu thuyết.
 
-## Lời kết
+## Thanh kiếm trong tim
 
-Tám điểm. *Cậu Bé Và Quái Vật* không cảm động bằng *Ame và Yuki*. Nó ồn ào hơn, rối hơn, ít tinh tế hơn. Nhưng mình nghĩ nó ồn ào vì chính nhân vật trung tâm của nó ồn ào. Kumatetsu không phải người cha biết nói những lời dịu dàng. Hắn hét, hắn đánh nhau, hắn đặt cho con mình một cái tên chỉ vì nó chín tuổi.
+*Cậu Bé Và Quái Vật* không lặng lẽ như *Ame và Yuki*. Nó ồn ào hơn, rối hơn, ít tinh tế hơn. Nhưng nó ồn ào vì chính nhân vật trung tâm của nó ồn ào. Kumatetsu không phải người cha biết nói những lời dịu dàng. Hắn hét, hắn đánh nhau, hắn đặt cho con mình một cái tên chỉ vì nó chín tuổi.
 
 Và ở cuối, hắn trở thành một thanh kiếm trong tim con. Không cần nói gì nữa.
 

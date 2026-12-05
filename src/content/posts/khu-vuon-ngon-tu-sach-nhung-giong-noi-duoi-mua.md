@@ -1,7 +1,7 @@
 ---
 title: "Khu Vườn Ngôn Từ (Tiểu Thuyết) | 小説 言の葉の庭 | Những Giọng Nói Dưới Mưa"
 description: "Phân tích sách — Makoto Shinkai, 2014, IPM"
-tags: ["Review", "Sách", "Romance"]
+tags: ["Analysis", "Sách", "Romance"]
 related_media: ["books:khu-vuon-ngon-tu", "anime:the-garden-of-words"]
 date: 2026-11-18
 ---
@@ -118,9 +118,9 @@ Với nhiều người, đó là điểm mạnh. Đọc sách mà như xem lại
 
 Mình đồng ý một phần với lời chê ấy. Nhưng mình nghĩ những chương đầu, đặc biệt là những chương từ góc nhìn của những người ngoài cuộc, đủ để biến cuốn sách thành một tác phẩm đứng riêng, chứ không chỉ là một bản chép lại của bộ phim.
 
-## Lời kết
+## Không ai một mình dưới mưa
 
-Mười điểm. Mình đã chấm bộ phim chín điểm, và chấm cuốn sách mười. Không phải vì sách hay hơn phim theo mọi nghĩa. Bộ phim có những thứ mà sách không thể có: tiếng mưa, những giọt nước trên mặt hồ, cảnh cầu thang. Nhưng sách có một thứ mà phim không thể có: thời gian để lắng nghe tất cả mọi người.
+Sách không hay hơn phim theo mọi nghĩa. Bộ phim có những thứ mà sách không thể có: tiếng mưa, những giọt nước trên mặt hồ, cảnh cầu thang. Nhưng sách có một thứ mà phim không thể có: thời gian để lắng nghe tất cả mọi người.
 
 Một khu vườn trú mưa ở Shinjuku. Một cậu bé làm giày, một cô giáo tập đi. Và xung quanh họ, một người mẹ, một người anh, một cô nữ sinh, một người đàn ông cũ, mỗi người đứng dưới cơn mưa của riêng mình. Bộ phim cho ta thấy hai người gặp nhau. Cuốn sách cho ta thấy rằng không ai trong khu vườn ấy thật sự một mình, dù tất cả đều nghĩ vậy.
 

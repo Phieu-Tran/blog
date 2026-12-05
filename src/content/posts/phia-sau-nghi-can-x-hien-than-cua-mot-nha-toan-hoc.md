@@ -1,7 +1,7 @@
 ---
 title: "Phía Sau Nghi Can X | 容疑者Xの献身 | Sự Hiến Thân Của Một Nhà Toán Học"
 description: "Phân tích sách — Higashino Keigo, 2005, bản dịch Trương Thùy Lan (Nhã Nam)"
-tags: ["Review", "Sách", "Trinh thám"]
+tags: ["Analysis", "Sách", "Trinh thám"]
 related_media: ["books:phia-sau-nghi-can-x"]
 date: 2026-11-18
 ---
@@ -112,7 +112,7 @@ Nhưng đến cuối cuốn sách, ta hiểu rằng những lá thư ấy cũng 
 
 Mình nghĩ đây là phần "hiến thân" sâu nhất của Ishigami. Ông không chỉ hy sinh tự do của mình. Ông hy sinh cả **hình ảnh** của mình trong mắt người phụ nữ ông yêu. Ông chấp nhận để Yasuko sợ hãi ông, ghê tởm ông, nghĩ rằng ông là một kẻ biến thái, miễn là bà được an toàn.
 
-Đặt cạnh *Ác Ý*, cuốn sách cũng của Higashino mà mình chấm chín điểm, mình thấy một sự đối xứng kỳ lạ. Ở *Ác Ý*, kẻ sát nhân dựng nên những bằng chứng giả để phá hủy hình ảnh của **người khác** sau khi chết. Ở *Phía Sau Nghi Can X*, kẻ sát nhân dựng nên những bằng chứng giả để phá hủy hình ảnh của **chính mình**. Cùng một thủ pháp. Một bên vì ác ý. Một bên vì tình yêu.
+Đặt cạnh *Ác Ý*, một cuốn khác của Higashino, mình thấy một sự đối xứng kỳ lạ. Ở *Ác Ý*, kẻ sát nhân dựng nên những bằng chứng giả để phá hủy hình ảnh của **người khác** sau khi chết. Ở *Phía Sau Nghi Can X*, kẻ sát nhân dựng nên những bằng chứng giả để phá hủy hình ảnh của **chính mình**. Cùng một thủ pháp. Một bên vì ác ý. Một bên vì tình yêu.
 
 ## Tiếng thét
 
@@ -128,9 +128,9 @@ Yukawa giải được bài toán. Nhưng ông không vui. Ông biết rằng gi
 
 Higashino đặt hai thiên tài cạnh nhau không phải để xem ai giỏi hơn. Mà để cho thấy rằng trí tuệ, dù ở đỉnh cao, cũng không bảo vệ được con người khỏi cô đơn. Một người dùng trí tuệ để che giấu. Một người dùng trí tuệ để tìm ra. Và cả hai đều thua.
 
-## Lời kết
+## Điều không được nói ra
 
-Mười điểm. *Phía Sau Nghi Can X* đã giành giải Naoki, một trong những giải thưởng văn học danh giá nhất Nhật Bản, và bản tiếng Anh được đề cử giải Edgar. Nó đã được chuyển thể thành phim ở Nhật, Hàn, Trung, Ấn. Nhưng mình nghĩ không bản chuyển thể nào có được sức nặng của trang giấy, vì sức nặng ấy nằm ở những gì Ishigami không nói ra.
+*Phía Sau Nghi Can X* đã giành giải Naoki, một trong những giải thưởng văn học danh giá nhất Nhật Bản, và bản tiếng Anh được đề cử giải Edgar. Nó đã được chuyển thể thành phim ở Nhật, Hàn, Trung, Ấn. Nhưng mình nghĩ không bản chuyển thể nào có được sức nặng của trang giấy, vì sức nặng ấy nằm ở những gì Ishigami không nói ra.
 
 Cuốn sách có những chỗ chưa hoàn hảo. Một số tình tiết điều tra của cảnh sát hơi tiện lợi. Một số độc giả thấy phần sau cú lật làm giảm dư âm. Nhưng mình nghĩ ít có cuốn trinh thám nào mà sau khi gấp sách lại, điều người ta nghĩ đến không phải là trò ảo thuật của tác giả, mà là một người đàn ông béo, ít nói, sáng nào cũng mua một hộp cơm, chỉ để được nhìn thấy một nụ cười.
 

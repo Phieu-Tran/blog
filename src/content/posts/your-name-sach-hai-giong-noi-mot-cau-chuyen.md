@@ -1,7 +1,7 @@
 ---
 title: "Your Name. (Tiểu Thuyết) | 君の名は。 | Hai Giọng Nói, Một Câu Chuyện"
 description: "Phân tích sách — Makoto Shinkai, 2016, IPM"
-tags: ["Review", "Sách", "Romance"]
+tags: ["Analysis", "Sách", "Romance"]
 related_media: ["books:your-name", "books:your-name-another-side-earthbound", "anime:your-name"]
 date: 2026-11-18
 ---
@@ -16,7 +16,7 @@ Trong lời bạt của *Your Name.*, Makoto Shinkai thừa nhận một điều
 
 Anime News Network, trong bài review bản tiếng Anh, ghi lại rằng Shinkai coi cuốn sách như một **người bạn đồng hành** của bộ phim. Không phải phiên bản thay thế. Không phải phiên bản đầy đủ hơn. Một thứ đi bên cạnh.
 
-Mình đã có một bài về bộ phim, viết về sợi dây tết, về Musubi, về khoảnh khắc chạng vạng và cầu thang ở cuối phim. Mình chấm phim chín điểm, và sách tám. Bài này không kể lại những điều ấy. Bài này về điều duy nhất mà cuốn sách có, còn bộ phim thì không: **hai giọng nói**.
+Mình đã có một bài về bộ phim, viết về sợi dây tết, về Musubi, về khoảnh khắc chạng vạng và cầu thang ở cuối phim. Bài này không kể lại những điều ấy. Bài này về điều duy nhất mà cuốn sách có, còn bộ phim thì không: **hai giọng nói**.
 
 ## Ngôi thứ nhất, hai lần
 
@@ -106,17 +106,15 @@ Shinkai đã nói nhiều lần rằng trận động đất và sóng thần n�
 
 Nhưng *Your Name.* là một câu chuyện tưởng tượng rằng thảm họa có thể được ngăn chặn. Rằng nếu ta nhớ đủ lâu, đủ sâu, một người có thể quay ngược thời gian và cảnh báo những người sắp chết. Mình nghĩ đó là lý do câu chuyện chạm đến nhiều người Nhật đến vậy. Nó không phải một lời an ủi rằng mọi thứ sẽ ổn. Nó là một mong ước: ước gì ta đã có thể làm gì đó.
 
-## Sách hay phim?
-
-Mình chấm phim cao hơn sách, và mình nghĩ Shinkai cũng sẽ đồng ý.
+## Thứ chữ không làm được
 
 Anime News Network nhận xét rằng việc thiếu hình ảnh và âm nhạc, những thứ rất quan trọng để tạo nên không khí trong các tác phẩm của Shinkai, làm giảm sức nặng của câu chuyện. Đúng vậy. Khoảnh khắc chạng vạng trên miệng núi lửa, khi Taki và Mitsuha cuối cùng nhìn thấy nhau, là một khoảnh khắc được tạo ra từ ánh sáng và âm nhạc. Chữ không thể tái tạo được. Và cuốn sách bám sát bộ phim gần như từng cảnh, nên người đã xem phim sẽ không tìm thấy nhiều điều mới.
 
 Nhưng có một bài review tiếng Việt trên iReviewSach mà mình rất thích. Người viết xem phim trước, và đã nghi ngờ rằng cuốn sách không thể sánh bằng. Rồi họ đọc, và nhận ra rằng bộ phim kể bằng hình ảnh và âm thanh, còn cuốn sách kể bằng ngôn từ và cảm xúc của nhân vật. Hai thứ khác nhau. Không thứ nào thay thế được thứ nào.
 
-## Lời kết
+## Hai đoàn tàu song song
 
-Tám điểm. *Your Name.* không phải cuốn sách mà mình sẽ giới thiệu cho người chưa xem phim. Nó được viết như một người bạn đồng hành, và nó hay nhất khi ta đã biết câu chuyện, đã khóc ở rạp, và muốn ở lại thêm một chút trong đầu Taki và Mitsuha.
+Cuốn sách *Your Name.* không được viết cho người chưa xem phim. Nó được viết như một người bạn đồng hành, và nó hay nhất khi ta đã biết câu chuyện, đã khóc ở rạp, và muốn ở lại thêm một chút trong đầu Taki và Mitsuha.
 
 Hai giọng nói, luân phiên nhau, trong hai cơ thể không phải của mình. Và ở cuối cuốn sách, nhiều năm sau, trên hai đoàn tàu chạy song song, hai người nhìn thấy nhau qua cửa sổ, và không biết tại sao mình lại khóc.
 

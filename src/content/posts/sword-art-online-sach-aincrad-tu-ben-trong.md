@@ -1,7 +1,7 @@
 ---
 title: "Sword Art Online (Light Novel) | ソードアート・オンライン | Aincrad Từ Bên Trong"
 description: "Phân tích sách — Reki Kawahara, 2009, IPM"
-tags: ["Review", "Sách", "Light Novel"]
+tags: ["Analysis", "Sách", "Light Novel"]
 related_media: ["books:sword-art-online", "anime:sword-art-online"]
 date: 2026-11-18
 ---
@@ -18,7 +18,7 @@ Reki Kawahara viết nó cho một cuộc thi light novel của Dengeki. Bản t
 
 Một câu chuyện bị từ chối vì quá dài. Và mười mấy năm sau, nó trở thành một trong những loạt light novel bán chạy nhất mọi thời đại.
 
-Mình chấm anime tám điểm, và tập sách đầu tiên chín. Bài này là về sự khác biệt ấy, và về lý do mình nghĩ Aincrad, nơi mà anime phải kể vội trong mười bốn tập, có lẽ chỉ thật sự sống được trên trang giấy.
+Bài này là về khoảng cách giữa tập sách đầu tiên và bản anime, và về lý do mình nghĩ Aincrad, nơi mà anime phải kể vội trong mười bốn tập, có lẽ chỉ thật sự sống được trên trang giấy.
 
 ## Hai năm bị bỏ qua
 
@@ -112,9 +112,9 @@ Và lời chê lớn nhất của cả loạt, rằng Kirito quá mạnh, các n
 
 Về nguồn tham khảo: mình đã tìm nhưng chưa thấy bài review tiếng Việt nào viết riêng về bản light novel. Hầu hết các bài viết tiếng Việt về *Sword Art Online* đều về anime. Nên những nhận xét mình dẫn ở đây đều từ nguồn tiếng Anh.
 
-## Lời kết
+## Một nhà tù gọi là nhà
 
-Chín điểm. *Sword Art Online* tập một không phải cuốn sách hay nhất mà mình từng đọc. Nhưng nó là một cuốn sách hiểu rõ điều mà nhiều người, kể cả anime, bỏ qua: Aincrad không chỉ là một đấu trường. Nó là một thế giới. Một thế giới mà người ta bị giam vào, và rồi, dần dần, bắt đầu gọi là nhà.
+*Sword Art Online* tập một không phải một cuốn sách lớn về văn chương. Nhưng nó là một cuốn sách hiểu rõ điều mà nhiều người, kể cả anime, bỏ qua: Aincrad không chỉ là một đấu trường. Nó là một thế giới. Một thế giới mà người ta bị giam vào, và rồi, dần dần, bắt đầu gọi là nhà.
 
 Một bản thảo quá dài để nộp dự thi. Một tòa lâu đài bay một trăm tầng. Và ở cuối, hai người đứng trên bầu trời hoàng hôn, nhìn nơi đã giam giữ họ suốt hai năm biến mất. Không biết nên vui hay buồn.
 

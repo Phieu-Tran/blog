@@ -1,7 +1,7 @@
 ---
 title: "Rừng Na Uy | ノルウェイの森 | Giữa Người Chết Và Người Sống"
 description: "Phân tích sách — Haruki Murakami, 1987, bản dịch Trịnh Lữ (Nhã Nam)"
-tags: ["Review", "Sách", "Văn học"]
+tags: ["Analysis", "Sách", "Văn học"]
 related_media: ["books:rung-na-uy"]
 date: 2026-11-18
 ---
@@ -130,9 +130,9 @@ Toru nhìn quanh. Và anh không biết mình đang ở đâu.
 
 Mình nghĩ đó là một trong những cái kết hay nhất mà mình từng đọc. Toru đã chọn Midori, chọn sự sống. Nhưng anh không biết mình đang đứng ở đâu. Hai mươi năm sau, trên chiếc máy bay hạ cánh xuống Hamburg, anh vẫn đang cố nhớ lại gương mặt của Naoko. Có lẽ anh chưa bao giờ hoàn toàn rời khỏi ranh giới ấy.
 
-## Lời kết
+## Một phần của sự sống
 
-Chín điểm. *Rừng Na Uy* có những điểm mà nhiều người không thích. Những cảnh tình dục được viết thẳng thắn, đôi khi khó chịu. Toru đôi khi thụ động đến mức gây bực mình. Và những nhân vật nữ đôi khi tồn tại để giúp Toru hiểu ra điều gì đó, hơn là vì chính họ.
+*Rừng Na Uy* có những điểm mà nhiều người không thích. Những cảnh tình dục được viết thẳng thắn, đôi khi khó chịu. Toru đôi khi thụ động đến mức gây bực mình. Và những nhân vật nữ đôi khi tồn tại để giúp Toru hiểu ra điều gì đó, hơn là vì chính họ.
 
 Nhưng mình nghĩ không cuốn sách nào nói về nỗi mất mát tuổi trẻ chính xác như *Rừng Na Uy*. Về cảm giác của người ở lại khi một người bạn ra đi không lý do. Về việc yêu một người đang chìm dần, và không thể kéo họ lên. Về việc chọn sống tiếp, và không bao giờ chắc chắn mình đã chọn đúng.
 

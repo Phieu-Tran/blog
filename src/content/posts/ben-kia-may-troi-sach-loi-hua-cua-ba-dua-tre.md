@@ -1,7 +1,7 @@
 ---
 title: "Bên Kia Mây Trời Là Nơi Hẹn Ước (Tiểu Thuyết) | 雲のむこう、約束の場所 | Lời Hứa Của Ba Đứa Trẻ"
 description: "Phân tích sách — Kanoh Arata, từ phim của Makoto Shinkai, IPM"
-tags: ["Review", "Sách", "Khoa học viễn tưởng"]
+tags: ["Analysis", "Sách", "Khoa học viễn tưởng"]
 related_media: ["books:ben-kia-may-troi-la-noi-hen-uoc", "anime:the-place-promised-in-our-early-days"]
 date: 2026-11-18
 ---
@@ -12,11 +12,11 @@ date: 2026-11-18
 
 ## Người viết lại Shinkai
 
-Kanoh Arata là một cái tên mà mình đã gặp một lần trước đó, ở *5 Centimet Trên Giây — One More Side*, cuốn sách mà mình chấm mười điểm. Ông có một công việc kỳ lạ: viết lại những bộ phim của Makoto Shinkai thành tiểu thuyết, không phải bằng cách chép lại, mà bằng cách lấp đầy những khoảng trống mà phim để lại.
+Kanoh Arata là một cái tên mà mình đã gặp một lần trước đó, ở *5 Centimet Trên Giây — One More Side*. Ông có một công việc kỳ lạ: viết lại những bộ phim của Makoto Shinkai thành tiểu thuyết, không phải bằng cách chép lại, mà bằng cách lấp đầy những khoảng trống mà phim để lại.
 
 *Bên Kia Mây Trời Là Nơi Hẹn Ước* là bộ phim dài đầu tiên của Shinkai, ra mắt năm 2004. Một bộ phim đẹp, tham vọng, và theo nhiều người, hơi rối. Và cuốn sách của Kanoh, đến lượt nó, là một nỗ lực để kể lại câu chuyện ấy cho rõ ràng hơn.
 
-Mình chấm phim tám điểm, và sách cũng tám. Nhưng hai điểm tám ấy đến từ những lý do khác nhau.
+Phim và sách mạnh ở hai chỗ khác nhau, và yếu ở hai chỗ khác nhau. Đặt chúng cạnh nhau cho thấy rõ điều mỗi loại hình làm được với cùng một câu chuyện.
 
 ## Một nước Nhật bị chia đôi
 
@@ -120,9 +120,9 @@ Năm 2002, trước bộ phim này, Shinkai làm *Tiếng Gọi Từ Vì Sao Xa*
 
 Mình đã tìm nhưng chưa thấy bài review tiếng Việt nào về bản tiểu thuyết. Trên Goodreads có vài độc giả Việt ghi lại việc đang đọc, nhưng không để lại nhận xét. Nên những đánh giá mình dẫn ở đây đều từ nguồn tiếng Anh.
 
-## Lời kết
+## Một lời hứa được giữ
 
-Tám điểm. *Bên Kia Mây Trời Là Nơi Hẹn Ước* không phải cuốn sách hay nhất của Kanoh Arata. *One More Side* hay hơn nhiều. Phần khoa học viễn tưởng vẫn rối, những giấc mơ của Sayuri vẫn lặp lại, và giọng văn đôi khi cố gắng quá mức để nghe sâu sắc.
+*Bên Kia Mây Trời Là Nơi Hẹn Ước* không phải cuốn sách thành công nhất của Kanoh Arata; *One More Side* tinh tế hơn. Phần khoa học viễn tưởng vẫn rối, những giấc mơ của Sayuri vẫn lặp lại, và giọng văn đôi khi cố gắng quá mức để nghe sâu sắc.
 
 Nhưng nó làm được điều mà bộ phim chưa làm được: cho ba đứa trẻ một câu chuyện trọn vẹn. Hai cậu bé lắp ráp một chiếc máy bay trong một nhà ga bỏ hoang. Một cô gái chơi violin, mơ thấy mình ở một nơi trống rỗng. Và một lời hứa, được giữ sau ba năm, với cái giá là chính điều đã khiến lời hứa ấy có ý nghĩa.
 

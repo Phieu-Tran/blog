@@ -1,7 +1,7 @@
 ---
 title: "Khóa Chặt Cửa Nào Suzume (Tiểu Thuyết) | すずめの戸締まり | Những Cánh Cửa Bị Bỏ Quên"
 description: "Phân tích sách — Makoto Shinkai, 2022, IPM"
-tags: ["Review", "Sách", "Kỳ ảo"]
+tags: ["Analysis", "Sách", "Kỳ ảo"]
 related_media: ["books:khoa-chat-cua-nao-suzume", "anime:suzume"]
 date: 2026-11-18
 ---
@@ -16,7 +16,7 @@ Có một chi tiết nhỏ về *Khóa Chặt Cửa Nào Suzume* mà mình nghĩ
 
 Điều đó có nghĩa là có những người Nhật đã biết Suzume trước khi nhìn thấy cô. Họ đã đi cùng cô qua Kyushu, Shikoku, Kobe, Tokyo, rồi về vùng Tohoku, chỉ bằng chữ. Và mình nghĩ đó là cách đọc mà cuốn sách được viết ra để phục vụ: không phải phần phụ của một bộ phim, mà là một phiên bản khác, kể cùng câu chuyện từ **bên trong**.
 
-Mình chấm bộ phim tám điểm, và cuốn sách chín. Bài này là về một điểm chênh lệch ấy.
+Bài này là về những gì chỉ có thể kể được từ bên trong ấy.
 
 ## Một cô gái và một cánh cửa
 
@@ -120,9 +120,9 @@ Như bài review trên Hướng Kể Chuyện, không phải ai cũng thích cu�
 
 Nhưng *Suzume* không phải câu chuyện về những cảnh hành động. Nó là câu chuyện về một cô gái đi qua những nơi bị bỏ quên, để cuối cùng trở về nơi mà chính cô đã bị bỏ quên. Và hành trình ấy là hành trình bên trong. Cuốn sách cho ta ở bên trong.
 
-## Lời kết
+## Ittekimasu
 
-Chín điểm. *Khóa Chặt Cửa Nào Suzume* không phải cuốn sách hay nhất của Shinkai về văn chương. Nhưng mình nghĩ nó là cuốn **trưởng thành** nhất. Không còn là những mối tình xa cách của tuổi trẻ. Mà là một câu chuyện về mất mát, về những người ở lại, và về việc nói *Ittekimasu* mỗi sáng mà không biết chắc mình có trở về hay không.
+*Khóa Chặt Cửa Nào Suzume* không phải cuốn sách hay nhất của Shinkai về văn chương. Nhưng nó là cuốn **trưởng thành** nhất. Không còn là những mối tình xa cách của tuổi trẻ. Mà là một câu chuyện về mất mát, về những người ở lại, và về việc nói *Ittekimasu* mỗi sáng mà không biết chắc mình có trở về hay không.
 
 Một cô gái mười bảy tuổi khóa lại những cánh cửa của những nơi bị bỏ hoang. Và ở cánh cửa cuối cùng, cô mở nó ra, để gặp lại đứa bé bốn tuổi mà cô đã bỏ lại ở đó.
 
