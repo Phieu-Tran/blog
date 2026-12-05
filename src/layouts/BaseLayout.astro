@@ -10,7 +10,7 @@ interface Props {
 }
 const {
   title = 'Phieu.work',
-  description = 'Anime, games, films — all in one place',
+  description = 'Anime, games, films, sách, nhạc — all in one place',
   image,
   ogType = 'website',
   activeNav = 'home'
@@ -128,10 +128,10 @@ const buildTime = new Date().toISOString().replace('T', ' ').slice(0, 16);
         id="global-search-input"
         class="global-search-input"
         type="search"
-        placeholder="Anime, games, films, sách..."
+        placeholder="Anime, games, films, sách, nhạc..."
         autocomplete="off"
       />
-      <p class="global-search-meta" id="global-search-meta">Anime / Games / Films</p>
+      <p class="global-search-meta" id="global-search-meta">Anime / Games / Films / Sách / Nhạc</p>
       <div class="global-search-results" id="global-search-results"></div>
     </section>
   </div>

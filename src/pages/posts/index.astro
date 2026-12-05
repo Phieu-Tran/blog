@@ -8,17 +8,19 @@ const rawPosts = (await getCollection('posts'))
   .filter(post => !post.data.draft)
   .sort((a, b) => new Date(b.data.date).getTime() - new Date(a.data.date).getTime());
 
-const [anime, games, films] = await Promise.all([
+const [anime, games, films, books, music] = await Promise.all([
   getCollection('anime'),
   getCollection('games'),
   getCollection('films'),
+  getCollection('books'),
+  getCollection('music'),
 ]);
 
 type MediaPreview = {
   href: string;
   label: string;
   title: string;
-  type: 'anime' | 'game' | 'film';
+  type: 'anime' | 'game' | 'film' | 'book' | 'music';
 };
 
 const mediaByKey = new Map<string, MediaPreview>();
@@ -44,6 +46,20 @@ films.forEach(item => mediaByKey.set(mediaRelationKey('films', item.id), {
   type: 'film',
 }));
 
+books.forEach(item => mediaByKey.set(mediaRelationKey('books', item.id), {
+  href: `${base}books/${item.id}/`,
+  label: 'Book',
+  title: item.data.title,
+  type: 'book',
+}));
+
+music.forEach(item => mediaByKey.set(mediaRelationKey('music', item.id), {
+  href: `${base}music/${item.id}/`,
+  label: 'Music',
+  title: item.data.title,
+  type: 'music',
+}));
+
 function relatedMediaFor(post: typeof rawPosts[number]) {
   return (post.data.related_media || [])
     .map(parseMediaRelation)
@@ -66,12 +82,18 @@ const posts = rawPosts.map(post => ({
 
 const tags = [...new Set(rawPosts.flatMap(post => post.data.tags || []))].sort((a, b) => a.localeCompare(b));
 const linkedCount = posts.filter(post => post.relatedMedia.length > 0).length;
-const mediaCounts = {
-  anime: posts.filter(post => post.relatedMedia.some(media => media.type === 'anime')).length,
-  game: posts.filter(post => post.relatedMedia.some(media => media.type === 'game')).length,
-  film: posts.filter(post => post.relatedMedia.some(media => media.type === 'film')).length,
-  unlinked: posts.filter(post => post.relatedMedia.length === 0).length,
-};
+const countLinked = (type: MediaPreview['type']) =>
+  posts.filter(post => post.relatedMedia.some(media => media.type === type)).length;
+
+// One shortcut + filter option per linked collection; a collection no post links to yet stays hidden.
+const mediaLanes = [
+  { key: 'anime', lane: 'Anime notes', option: 'Anime linked', count: countLinked('anime') },
+  { key: 'game', lane: 'Game notes', option: 'Game linked', count: countLinked('game') },
+  { key: 'film', lane: 'Film notes', option: 'Film linked', count: countLinked('film') },
+  { key: 'book', lane: 'Book notes', option: 'Book linked', count: countLinked('book') },
+  { key: 'music', lane: 'Music notes', option: 'Music linked', count: countLinked('music') },
+].filter(lane => lane.count > 0);
+const unlinkedCount = posts.filter(post => post.relatedMedia.length === 0).length;
 ---
 
 <BaseLayout title="Posts" activeNav="posts">
@@ -80,7 +102,7 @@ const mediaCounts = {
       <p class="section-label">Blog posts - {posts.length} articles</p>
       <h1>Media notebook</h1>
       <p class="posts-hero-copy">
-        Reviews, essays, character notes, and long-form thoughts tied back to the anime, games, and films in the vault.
+        Reviews, essays, character notes, and long-form thoughts tied back to the anime, games, films, books, and music in the vault.
       </p>
     </div>
     <div class="posts-stats" aria-label="Post stats">
@@ -100,21 +122,15 @@ const mediaCounts = {
   </section>
 
   <section class="posts-lanes" aria-label="Related media shortcuts">
-    <button type="button" data-post-jump="anime" class="posts-lane anime">
-      <span>Anime notes</span>
-      <strong>{mediaCounts.anime}</strong>
-    </button>
-    <button type="button" data-post-jump="game" class="posts-lane game">
-      <span>Game notes</span>
-      <strong>{mediaCounts.game}</strong>
-    </button>
-    <button type="button" data-post-jump="film" class="posts-lane film">
-      <span>Film notes</span>
-      <strong>{mediaCounts.film}</strong>
-    </button>
+    {mediaLanes.map(lane => (
+      <button type="button" data-post-jump={lane.key} class={`posts-lane ${lane.key}`}>
+        <span>{lane.lane}</span>
+        <strong>{lane.count}</strong>
+      </button>
+    ))}
     <button type="button" data-post-jump="unlinked" class="posts-lane post">
       <span>Loose notes</span>
-      <strong>{mediaCounts.unlinked}</strong>
+      <strong>{unlinkedCount}</strong>
     </button>
   </section>
 
@@ -122,9 +138,7 @@ const mediaCounts = {
     <input id="post-search" class="filter-input" type="text" placeholder="Tìm bài viết..." autocomplete="off" />
     <select id="media-filter" class="filter-select">
       <option value="">Tất cả media</option>
-      <option value="anime">Anime linked</option>
-      <option value="game">Game linked</option>
-      <option value="film">Film linked</option>
+      {mediaLanes.map(lane => <option value={lane.key}>{lane.option}</option>)}
       <option value="unlinked">Unlinked</option>
     </select>
     <select id="tag-filter" class="filter-select">
@@ -302,7 +316,7 @@ const mediaCounts = {
   .posts-lanes {
     display: grid;
     gap: 10px;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
     margin-bottom: 18px;
   }
 
@@ -341,10 +355,14 @@ const mediaCounts = {
   .posts-lane.anime { border-color: var(--anime-border); }
   .posts-lane.game { border-color: var(--game-border); }
   .posts-lane.film { border-color: var(--film-border); }
+  .posts-lane.book { border-color: var(--book-border); }
+  .posts-lane.music { border-color: var(--music-border); }
   .posts-lane.post { border-color: var(--post-border); }
   .posts-lane.anime strong { color: var(--anime-color); }
   .posts-lane.game strong { color: var(--game-color); }
   .posts-lane.film strong { color: var(--film-color); }
+  .posts-lane.book strong { color: var(--book-color); }
+  .posts-lane.music strong { color: var(--music-color); }
   .posts-lane.post strong { color: var(--post-color); }
 
   .posts-toolbar {
@@ -534,6 +552,8 @@ const mediaCounts = {
   .linked-media-chip.anime { border-color: var(--anime-border); }
   .linked-media-chip.game { border-color: var(--game-border); }
   .linked-media-chip.film { border-color: var(--film-border); }
+  .linked-media-chip.book { border-color: var(--book-border); }
+  .linked-media-chip.music { border-color: var(--music-border); }
 
   @media (max-width: 760px) {
     .posts-hero,

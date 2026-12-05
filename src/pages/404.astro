@@ -3,65 +3,47 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
 
 const base = import.meta.env.BASE_URL;
-const [anime, games, films, posts] = await Promise.all([
-  getCollection('anime'),
-  getCollection('games'),
-  getCollection('films'),
-  getCollection('posts'),
-]);
+// Media (anime, games, films, sách, nhạc) comes from the shared /search-index.json at
+// runtime, so this page only embeds the posts, which that index does not carry.
+const posts = (await getCollection('posts')).filter(item => !item.data.draft);
 
-const searchItems = [
-  ...anime.map(item => ({
-    title: item.data.title,
-    type: 'anime',
-    href: `${base}anime/${item.id}/`,
-    meta: `${item.data.genre?.split(',')[0] || 'Anime'} - ${item.data.year}`,
-    search: `${item.data.title} ${item.data.genre} ${item.data.studio} anime`.toLowerCase(),
-  })),
-  ...games.map(item => ({
-    title: item.data.title,
-    type: 'game',
-    href: `${base}games/${item.id}/`,
-    meta: `${item.data.genre?.split(',')[0] || 'Game'} - ${item.data.year}`,
-    search: `${item.data.title} ${item.data.genre} ${item.data.studio} ${item.data.publisher || ''} game`.toLowerCase(),
-  })),
-  ...films.map(item => ({
-    title: item.data.title,
-    type: 'film',
-    href: `${base}films/${item.id}/`,
-    meta: `${item.data.genre?.split(',')[0] || 'Film'} - ${item.data.year}`,
-    search: `${item.data.title} ${item.data.genre} ${item.data.director} film`.toLowerCase(),
-  })),
-  ...posts.filter(item => !item.data.draft).map(item => ({
-    title: item.data.title,
-    type: 'post',
-    href: `${base}posts/${item.id}/`,
-    meta: `${new Date(item.data.date).toLocaleDateString('vi-VN')} - ${(item.data.tags || []).slice(0, 2).join(', ') || 'Post'}`,
-    search: `${item.data.title} ${item.data.description || ''} ${(item.data.tags || []).join(' ')} post`.toLowerCase(),
-  })),
-].sort((a, b) => a.title.localeCompare(b.title));
+const postItems = posts.map(item => ({
+  title: item.data.title,
+  type: 'post',
+  href: `${base}posts/${item.id}/`,
+  meta: `${new Date(item.data.date).toLocaleDateString('vi-VN')} - ${(item.data.tags || []).slice(0, 2).join(', ') || 'Post'}`,
+  search: `${item.data.title} ${item.data.description || ''} ${(item.data.tags || []).join(' ')} post`,
+}));
 
-const searchJson = JSON.stringify(searchItems).replace(/</g, '\\u003c');
+const searchJson = JSON.stringify(postItems).replace(/</g, '\\u003c');
 ---
 
-<BaseLayout title="404 - Khong tim thay" activeNav="">
+<BaseLayout title="404 - Không tìm thấy" activeNav="">
   <section class="not-found">
     <p class="not-found-code">404</p>
-    <h1>Khong tim thay trang nay</h1>
+    <h1>Không tìm thấy trang này</h1>
     <p class="not-found-copy">
-      Link co the da doi sau khi sync, hoac slug cu khong con ton tai. Tim nhanh trong vault ben duoi nhe.
+      Link có thể đã đổi sau khi sync, hoặc slug cũ không còn tồn tại. Tìm nhanh trong vault bên dưới nhé.
     </p>
 
     <div class="not-found-search">
-      <input id="not-found-search" type="search" placeholder="Tim anime, game, film, post..." autocomplete="off" />
+      <input
+        id="not-found-search"
+        type="search"
+        placeholder="Tìm anime, game, film, sách, nhạc, bài viết..."
+        autocomplete="off"
+        data-search-index-url={`${base}search-index.json`}
+      />
       <div id="not-found-results" class="not-found-results" hidden></div>
     </div>
 
     <nav class="not-found-links" aria-label="Main sections">
-      <a href={base}>Trang chu</a>
+      <a href={base}>Trang chủ</a>
       <a href={`${base}anime/`}>Anime</a>
       <a href={`${base}games/`}>Games</a>
       <a href={`${base}films/`}>Films</a>
+      <a href={`${base}books/`}>Sách</a>
+      <a href={`${base}music/`}>Nhạc</a>
       <a href={`${base}posts/`}>Posts</a>
     </nav>
   </section>
@@ -76,16 +58,47 @@ const searchJson = JSON.stringify(searchItems).replace(/</g, '\\u003c');
       if (input.dataset.bound === 'true') return;
       input.dataset.bound = 'true';
 
-      const items = JSON.parse(dataNode.textContent || '[]') as Array<{
-        title: string;
-        type: string;
-        href: string;
-        meta: string;
-        search: string;
-      }>;
+      type Item = { title: string; type: string; href: string; meta: string; search: string };
+      type IndexItem = { title: string; alt?: string[]; type: string; url: string; year: number; genre: string };
+
+      // Diacritic-insensitive, so "khong" still finds "không".
+      const normalize = (value: string) => value
+        .normalize('NFKD')
+        .replace(/[̀-ͯ]/g, '')
+        .replace(/đ/gi, 'd')
+        .toLowerCase()
+        .trim();
+
+      const typeLabels: Record<string, string> = {
+        anime: 'Anime', game: 'Game', film: 'Film', book: 'Sách', music: 'Nhạc', post: 'Post',
+      };
+
+      let items = (JSON.parse(dataNode.textContent || '[]') as Item[])
+        .map(item => ({ ...item, search: normalize(item.search) }));
+
+      // Media entries (with their alternate titles) load once, on first use.
+      let mediaRequested = false;
+      function loadMedia() {
+        if (mediaRequested) return;
+        mediaRequested = true;
+        fetch(input!.dataset.searchIndexUrl || '/search-index.json', { headers: { Accept: 'application/json' } })
+          .then(response => (response.ok ? response.json() : { items: [] }))
+          .then(data => {
+            const media = ((data.items || []) as IndexItem[]).map(item => ({
+              title: item.title,
+              type: item.type,
+              href: item.url,
+              meta: `${String(item.genre || '').split(',')[0] || typeLabels[item.type] || ''} - ${item.year || 'N/A'}`,
+              search: normalize(`${item.title} ${(item.alt || []).join(' ')} ${item.genre || ''} ${item.type}`),
+            }));
+            items = [...items, ...media].sort((a, b) => a.title.localeCompare(b.title));
+            apply();
+          })
+          .catch(() => { /* posts stay searchable even if the index fails to load */ });
+      }
 
       function apply() {
-        const query = input!.value.trim().toLowerCase();
+        const query = normalize(input!.value);
         results!.replaceChildren();
         if (query.length < 2) {
           results!.setAttribute('hidden', '');
@@ -96,7 +109,7 @@ const searchJson = JSON.stringify(searchItems).replace(/</g, '\\u003c');
         if (!matches.length) {
           const empty = document.createElement('p');
           empty.className = 'not-found-empty';
-          empty.textContent = 'Khong co ket qua phu hop.';
+          empty.textContent = 'Không có kết quả phù hợp.';
           results!.appendChild(empty);
         } else {
           matches.forEach(item => {
@@ -105,7 +118,7 @@ const searchJson = JSON.stringify(searchItems).replace(/</g, '\\u003c');
             link.className = `not-found-result ${item.type}`;
             const badge = document.createElement('span');
             badge.className = `badge badge-${item.type}`;
-            badge.textContent = item.type;
+            badge.textContent = typeLabels[item.type] || item.type;
             const body = document.createElement('span');
             const title = document.createElement('strong');
             title.textContent = item.title;
@@ -120,7 +133,11 @@ const searchJson = JSON.stringify(searchItems).replace(/</g, '\\u003c');
         results!.removeAttribute('hidden');
       }
 
-      input.addEventListener('input', apply);
+      input.addEventListener('focus', loadMedia);
+      input.addEventListener('input', () => {
+        loadMedia();
+        apply();
+      });
     }
 
     initNotFoundSearch();
@@ -205,7 +222,8 @@ const searchJson = JSON.stringify(searchItems).replace(/</g, '\\u003c');
     display: none;
   }
 
-  .not-found-result {
+  /* Result rows are built in JS and carry no scoped attribute, hence :global. */
+  .not-found-results :global(.not-found-result) {
     align-items: center;
     border: 1px solid transparent;
     border-radius: 10px;
@@ -216,29 +234,29 @@ const searchJson = JSON.stringify(searchItems).replace(/</g, '\\u003c');
     padding: 9px;
   }
 
-  .not-found-result:hover {
+  .not-found-results :global(.not-found-result:hover) {
     background: rgba(255,255,255,0.055);
     border-color: var(--glass-border-hover);
   }
 
-  .not-found-result span:last-child {
+  .not-found-results :global(.not-found-result span:last-child) {
     display: grid;
     min-width: 0;
   }
 
-  .not-found-result strong,
-  .not-found-result small {
+  .not-found-results :global(.not-found-result strong),
+  .not-found-results :global(.not-found-result small) {
     overflow: hidden;
     text-overflow: ellipsis;
     white-space: nowrap;
   }
 
-  .not-found-result small,
-  .not-found-empty {
+  .not-found-results :global(.not-found-result small),
+  .not-found-results :global(.not-found-empty) {
     color: var(--text-muted);
   }
 
-  .not-found-empty {
+  .not-found-results :global(.not-found-empty) {
     font-size: 13px;
     padding: 12px;
   }

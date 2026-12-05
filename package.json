@@ -6,7 +6,6 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "fetch-data": "node src/scripts/fetch-media-data.mjs",
     "sync-mal": "node src/scripts/sync-mal.mjs",
     "sync-imdb": "node src/scripts/sync-imdb.mjs",
     "sync-imdb-to-tmdb": "node src/scripts/sync-imdb-to-tmdb.mjs",

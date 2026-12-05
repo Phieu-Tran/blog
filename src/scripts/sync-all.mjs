@@ -501,7 +501,10 @@ async function syncAnime() {
       status: statusMap[item.status] || 'plan',
       episodes_watched: item.num_watched_episodes || 0,
       episodes_total: item.anime_num_episodes || 0,
-      cover, date: new Date().toISOString().split('T')[0],
+      cover,
+      // MAL's own "last updated" for this list entry; drives the homepage "Đang theo dõi" order.
+      updated_at: item.updated_at ? new Date(item.updated_at * 1000).toISOString().split('T')[0] : undefined,
+      date: new Date().toISOString().split('T')[0],
     };
 
     const result = saveEntry(ANIME_DIR, slug, data, 'mal_id', malId);

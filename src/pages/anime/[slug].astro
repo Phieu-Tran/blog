@@ -47,10 +47,10 @@ const progress = totalEps > 0 ? Math.round((watchedEps / totalEps) * 100) : 0;
 const malUrl = mal_id ? `https://myanimelist.net/anime/${mal_id}` : null;
 
 const statusLabels: Record<string, string> = {
-  watching: 'Watching', completed: 'Completed', plan: 'Plan to Watch', dropped: 'Dropped',
+  watching: 'Watching', completed: 'Completed', on_hold: 'On Hold', plan: 'Plan to Watch', dropped: 'Dropped',
 };
 const statusColors: Record<string, string> = {
-  watching: 'var(--game-color)', completed: 'var(--anime-color)', plan: 'var(--text-muted)', dropped: '#EF4444',
+  watching: 'var(--game-color)', completed: 'var(--anime-color)', on_hold: 'var(--film-color)', plan: 'var(--text-muted)', dropped: '#EF4444',
 };
 
 const akaNames = altNames(entry.data);

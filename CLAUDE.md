@@ -4,7 +4,7 @@ Personal media hub blog by **Phieu-Tran** (GitHub: [Phieu-Tran](https://github.c
 
 ## Project overview
 
-A static blog built with **Astro** that aggregates media tracking (anime, games, films) and personal blog posts. Auto-syncs from MAL, TMDB, Steam, and IGDB weekly; IMDb CSV imports are supported manually for bulk film updates.
+A static blog built with **Astro** that aggregates media tracking (anime, games, films, books, music) and personal blog posts. Auto-syncs from MAL, TMDB, Steam, IGDB, Spotify, and Last.fm weekly; IMDb CSV imports are supported manually for bulk film updates, and books are added by hand.
 
 - **Live site**: https://blog.workspacesbeat.io.vn
 - **Repo**: https://github.com/Phieu-Tran/blog
@@ -18,7 +18,7 @@ A static blog built with **Astro** that aggregates media tracking (anime, games,
 - TypeScript content collections
 - `@astrojs/sitemap` + `@astrojs/rss`
 
-## 5 sections + Steam page
+## 6 sections + Steam page
 
 | Section | Directory | Source | Color | Layout |
 |---------|-----------|--------|-------|--------|
@@ -74,7 +74,6 @@ A static blog built with **Astro** that aggregates media tracking (anime, games,
 | `npm run sync-igdb` | `sync-igdb.mjs` | Enrich games from IGDB metadata |
 | `npm run import-igdb-gdpr -- path/to/index.html` | `import-igdb-gdpr.mjs` | Import personal IGDB GDPR ratings/played export; `--delete-missing` prunes only IGDB-personal non-Steam games absent from the export |
 | `npm run normalize-games` | `normalize-game-frontmatter.mjs` | Normalize game `source`/`platform` frontmatter |
-| `npm run fetch-data` | `fetch-media-data.mjs` | Fetch missing covers |
 | `npm run spotify-auth` | `spotify-auth.mjs` | One-time Spotify login; writes `SPOTIFY_REFRESH_TOKEN` to `.env` (never printed) |
 | `npm run sync-spotify` | `sync-spotify.mjs` | Spotify saved albums, own playlists and Liked Songs → `src/content/music/` (`-- --dry` to preview); also step 4b of `sync-all` |
 | `npm run import-youtube-history -- <nhật ký xem.html>` | `import-youtube-history.mjs` | Import YouTube Music plays (header "YouTube Âm nhạc"/"YouTube Music") from a Google Takeout watch history into the listening log (`source: youtube`); safe to re-run, skips plays already scrobbled to Last.fm |
@@ -83,18 +82,22 @@ A static blog built with **Astro** that aggregates media tracking (anime, games,
 ### sync-all.mjs flow
 
 ```
-1. Anime (MAL)     — scrape animelist page
-2. Films/TV (TMDB) — fetch rated movies and rated TV from TMDB account
-3. Games (Steam)   — fetch owned games + playtime
-4. Games (IGDB)    — map Steam AppIDs through IGDB and refresh game metadata
-5. Guarded deletes — remove missing MAL/TMDB-managed files only when upstream is non-empty and the count is safe
-6. Missing covers  — scan files → fetch from TMDB
-7. Build check     — run astro build → pass/fail
-8. Summary         — print all results + total time
-9. Sync report     — write `.sync/sync-report.md` and `.sync/sync-report.json`
+1.  Anime (MAL)       — scrape animelist page (writes MAL's `updated_at` per entry)
+2.  Films/TV (TMDB)   — fetch rated movies and rated TV from TMDB account
+    (steps 1–2 each end with guarded deletes: remove missing MAL/TMDB-managed files
+     only when upstream is non-empty and the count is safe)
+3.  Games (Steam)     — fetch owned games + playtime
+4.  Games (IGDB)      — map Steam AppIDs through IGDB and refresh game metadata
+4b. Music (Spotify)   — saved albums, playlists, Liked Songs, top lists (skipped without secrets)
+4c. Listening (Last.fm) — scrobbles → src/data/listening/<year>.jsonl (skipped without secrets)
+5.  Missing covers    — scan film files without a cover → fetch poster from TMDB
+6.  Build check       — run astro build → pass/fail
+7.  Summary           — print all results + total time
+8.  Sync report       — write `.sync/sync-report.md` and `.sync/sync-report.json`
 
-The GitHub workflow then runs `sync-imdb --enrich-existing` and a final `npm run build`
-before committing changes.
+The GitHub workflows (`sync.yml` weekly, and `sync-imdb-to-tmdb.yml` after an applied
+manual run) then run `sync-imdb --enrich-existing`, `extract-cover-colors` and a final
+`npm run build`, and commit `src/content/` + `src/data/`.
 ```
 
 ## Key decisions
@@ -147,7 +150,9 @@ before committing changes.
 - **Frontmatter title always quoted** — prevents YAML numeric title parsing.
 - **sync-all includes build check** — exits with error code if build fails.
 - **on_hold status** separated from watching for anime.
-- **updated_at** field for anime — Now Active sorted by most recent update.
+- **updated_at** field for anime — MAL's own last-updated date for the list entry, written by both `sync-mal` and the weekly `sync-all`. The homepage "Đang theo dõi" strip sorts by `updated_at || date`.
+- **Posts list links**: `/posts/` resolves `related_media` for all five collections (anime, games, films, books, music). A shortcut lane and filter option only render for a collection that at least one post links to; "Loose notes" means no resolvable link at all.
+- **404 search**: the 404 page embeds only posts and lazy-loads the shared `/search-index.json` for media, so it covers the same collections and alternate titles as the global search (diacritic-insensitive).
 - **Obsidian posts** imported from the local Obsidian media vault — Obsidian links cleaned.
 
 ## File structure
@@ -155,31 +160,43 @@ before committing changes.
 ```
 src/
 ├── content/
-│   ├── anime/          ← 444+ files (MAL sync)
-│   ├── games/          ← Steam library + IGDB metadata + manual ratings
-│   ├── films/          ← 240+ files (IMDb CSV import + TMDB account/enrich + 3 scores)
-│   └── posts/          ← 23 files (Obsidian import)
+│   ├── anime/          ← 460+ files (MAL sync)
+│   ├── games/          ← 160+ files (Steam library + IGDB metadata + manual ratings)
+│   ├── films/          ← 360 files (IMDb CSV import + TMDB account/enrich + 3 scores)
+│   ├── books/          ← 25 files (manual)
+│   ├── music/          ← Spotify albums/playlists + manual YouTube Music albums
+│   └── posts/          ← 130+ files (Obsidian import)
+├── content.config.ts   ← collection schemas (glob loader, ids without .md)
+├── data/               ← cover-colors.json, spotify-tracks.json, spotify-top.json,
+│                         artist-tags.json, listening/<year>.jsonl
 ├── components/
-│   └── MediaCard.astro
+│   ├── MediaCard.astro
+│   ├── ShelfCard.astro       ← homepage shelf card with cover-accent glow
+│   └── SoundtrackLinks.astro ← "Nhạc phim" block on anime/game/film/book detail
 ├── layouts/
-│   └── BaseLayout.astro  ← SEO, OG tags, hamburger nav, 6 nav items
+│   └── BaseLayout.astro  ← SEO, OG tags, nav (9 items), global search, back buttons, cover morph
+├── lib/                  ← altTitles, coverColors, listening, mediaRelations, musicIndex,
+│                           og, spotifyTracks, remarkCallouts, rehypeLazyImages
 ├── pages/
-│   ├── index.astro       ← home (active, stats, posts, recent media)
-│   ├── 404.astro
+│   ├── index.astro       ← home (hero + halo + crowd, active strip, posts, shelves)
+│   ├── 404.astro         ← search over posts + shared search index
+│   ├── stats.astro       ← CSS-only personal stats
 │   ├── steam.astro       ← Steam-style profile page
+│   ├── search-index.json.ts, rss.xml.ts, robots.txt.ts, og/
 │   ├── anime/            ← list + detail (dual score, progress, MAL link)
 │   ├── games/            ← list + detail (IGN-style, playtime, Steam link)
 │   ├── films/            ← list + detail (3 scores, IMDB+TMDB links)
-│   └── posts/            ← list + detail (tags, prose)
+│   ├── books/            ← list + detail (My Score + Goodreads score)
+│   ├── music/            ← list + detail, bai-hat (all songs), top (play counts + Spotify top)
+│   └── posts/            ← list + detail (tags, prose, TOC)
 ├── scripts/
-│   ├── sync-all.mjs      ← main sync (MAL + TMDB + Steam + IGDB + covers + build)
-│   ├── sync-mal.mjs
-│   ├── sync-imdb.mjs
-│   ├── sync-tmdb.mjs
-│   ├── sync-steam.mjs
-│   ├── sync-igdb.mjs
-│   ├── import-igdb-gdpr.mjs
-│   └── fetch-media-data.mjs
+│   ├── sync-all.mjs      ← main sync (MAL + TMDB + Steam + IGDB + Spotify + Last.fm + covers + build)
+│   ├── sync-mal.mjs, sync-imdb.mjs, sync-tmdb.mjs, sync-imdb-to-tmdb.mjs
+│   ├── sync-steam.mjs, sync-igdb.mjs, import-igdb-gdpr.mjs, normalize-game-frontmatter.mjs
+│   ├── sync-spotify.mjs, spotify-auth.mjs, sync-lastfm.mjs, import-youtube-history.mjs
+│   ├── extract-cover-colors.mjs, cache-remote-images.mjs, alt-titles.mjs
+│   └── check-site-guards.mjs
 └── styles/
-    └── global.css
+    ├── global.css
+    └── home.css          ← homepage-only styles
 ```

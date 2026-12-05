@@ -98,7 +98,7 @@ export function renderOgImage(item: OgImageItem, site?: URL | string | null) {
       ? `<rect x="86" y="461" width="112" height="72" rx="18" fill="${escapeXml(item.accent)}"/>
   <text x="142" y="509" text-anchor="middle" class="metric">${escapeXml(item.metric)}</text>
   <text x="222" y="493" class="metricLabel">SCORE</text>`
-      : `<text x="86" y="504" class="small">Anime, games, films, and notes</text>`
+      : `<text x="86" y="504" class="small">Anime, games, films, books, music, and notes</text>`
   }
   ${
     hasCover

@@ -5,7 +5,7 @@ export const GET: APIRoute = ({ site }) => {
   const svg = renderOgImage({
     title: 'Phieu.work',
     eyebrow: 'Personal Media Hub',
-    subtitle: 'Anime, games, films, posts - all in one place.',
+    subtitle: 'Anime, games, films, books, music - all in one place.',
     accent: '#34D399',
   }, site);
 

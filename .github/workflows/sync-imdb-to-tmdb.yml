@@ -72,11 +72,23 @@ jobs:
           TMDB_ACCOUNT_ID: ${{ vars.TMDB_ACCOUNT_ID }}
           STEAM_API_KEY: ${{ secrets.STEAM_API_KEY }}
           STEAM_ID: ${{ vars.STEAM_ID }}
+          IGDB_CLIENT_ID: ${{ secrets.IGDB_CLIENT_ID }}
+          IGDB_CLIENT_SECRET: ${{ secrets.IGDB_CLIENT_SECRET }}
+          TWITCH_CLIENT_ID: ${{ secrets.TWITCH_CLIENT_ID }}
+          TWITCH_CLIENT_SECRET: ${{ secrets.TWITCH_CLIENT_SECRET }}
+          SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
+          SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
+          SPOTIFY_REFRESH_TOKEN: ${{ secrets.SPOTIFY_REFRESH_TOKEN }}
+          LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
+          LASTFM_USERNAME: ${{ vars.LASTFM_USERNAME }}
           SYNC_DELETE_MISSING: "true"
           SYNC_MAX_AUTO_DELETE: "20"
+        # Same steps and env as the weekly sync (sync.yml), so a manual run cannot
+        # leave games, music or cover colours half-updated.
         run: |
           node src/scripts/sync-all.mjs
           node src/scripts/sync-imdb.mjs --enrich-existing
+          node src/scripts/extract-cover-colors.mjs
           npm run build
 
       - name: Commit and push content changes
@@ -84,7 +96,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add src/content/
+          git add src/content/ src/data/
           if git diff --staged --quiet; then
             echo "No changes."
           else
