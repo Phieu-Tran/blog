@@ -1,102 +1,79 @@
 ---
 title: "Chernobyl | Thảm Họa Hạt Nhân | Món Nợ Mà Sự Thật Luôn Đòi Lại"
 description: "Phân tích — Craig Mazin, Johan Renck, HBO, 2019"
-tags: ["Review", "TV Series", "History"]
+tags: ["Analysis", "TV Series", "History"]
 related_media: ["films:chernobyl"]
 date: 2026-11-17
 ---
 ![Poster Chernobyl](https://image.tmdb.org/t/p/w500/hlLXt2tOPT6RRnjiUmoxyG1LTFi.jpg)
 *Chernobyl (2019) — biên kịch Craig Mazin, đạo diễn Johan Renck, HBO và Sky, năm tập.*
 
-## Cái giá của lời nói dối
+> [!warning] Spoilers
+> Bài viết bàn về toàn bộ năm tập, kể cả phiên tòa ở tập cuối.
 
-*Chernobyl* mở đầu bằng một câu hỏi.
+*Chernobyl* mở đầu bằng một câu hỏi, đọc vào một chiếc máy ghi âm trong căn hộ tối ở Moskva: cái giá của những lời nói dối là gì? Người đọc là Valery Legasov, nhà hóa học hàng đầu Liên Xô. Ngày 26 tháng 4 năm 1988, đúng hai năm sau thảm họa, ông thu băng xong, giấu băng đi, cho mèo ăn, châm thuốc, rồi treo cổ. Màn hình đen, và bộ phim quay về 1 giờ 23 phút 45 giây sáng 26 tháng 4 năm 1986, ở Pripyat.
 
-*"Cái giá của những lời nói dối là gì?"*
+Nhiều bài phân tích tiếng Anh đã chỉ ra rằng bộ phim mở và đóng bằng cùng câu hỏi ấy. Mình muốn đọc nó qua một chi tiết hẹp hơn, xuất hiện ngay trong giờ đầu tiên: một chiếc máy đo phóng xạ chỉ đo được tối đa 3,6 roentgen. *Chernobyl*, theo mình, là một bộ phim về **dụng cụ đo**: về những thứ con người dùng để biết sự thật, và về việc một hệ thống có thể bị xây sao cho mọi dụng cụ đều chỉ báo được điều nó muốn nghe.
 
-Một người đàn ông trung niên, trong một căn hộ tối ở Moskva, đang thu âm giọng nói của mình vào những cuộn băng cát-sét. Ông là Valery Legasov (Jared Harris), nhà hóa học hàng đầu của Liên Xô. Ngày hôm ấy là 26 tháng 4 năm 1988. Đúng hai năm sau thảm họa Chernobyl. Ông thu âm xong, giấu những cuộn băng ở một nơi bí mật, cho mèo ăn, châm một điếu thuốc. Rồi ông treo cổ tự tử.
+## Ba phẩy sáu
 
-Và rồi màn hình đen. Quay lại hai năm trước, lúc 1 giờ 23 phút 45 giây sáng ngày 26 tháng 4 năm 1986, ở thị trấn Pripyat, Ukraine. Một người phụ nữ đứng bên cửa sổ, nhìn ra xa. Một ánh sáng lóe lên ở phía nhà máy điện hạt nhân. Một tiếng nổ trầm, đến chậm.
+Trong phòng điều khiển lò phản ứng số 4, những kỹ sư trẻ đứng ngơ ngác sau một cuộc thử nghiệm an toàn vừa đi sai. Phó kỹ sư trưởng Anatoly Dyatlov quát tháo, không chịu tin: lò RBMK không thể nổ. Một người báo cáo chỉ số trên máy đo: 3,6 roentgen. Dyatlov gật đầu. Không tệ, nhưng cũng không khủng khiếp. Như chụp X-quang ngực.
 
-Đó là năm tập phim kể lại thảm họa hạt nhân tồi tệ nhất lịch sử loài người. Và nhiều bài phân tích tiếng Anh đều chỉ ra một điều: bộ phim mở đầu và kết thúc bằng cùng một câu hỏi của Legasov. Không phải câu hỏi "chuyện gì đã xảy ra". Mà là "cái giá của lời nói dối là gì".
+Nhưng 3,6 là giới hạn trên của chiếc máy. Mức phóng xạ thật cao hơn hàng nghìn lần.
 
-## Không tệ, không khủng khiếp
+Cảnh này chứa toàn bộ luận đề của bộ phim. Con số 3,6 không phải một lời nói dối. Nó là một sự thật bị cắt cụt bởi giới hạn của dụng cụ. Và Dyatlov không cần nói dối; ông chỉ cần chấp nhận dụng cụ thay vì đặt câu hỏi về nó. Một bài phân tích tiếng Anh nhận xét rằng những lời nói dối trong phim mang tính hệ thống, ăn sâu vào văn hóa thể chế đến mức vận hành như phản xạ hơn là sự lừa dối có chủ đích. Dyatlov là sản phẩm của một hệ thống mà ở đó, máy đo nào báo con số lớn hơn mức được phép thì máy đo ấy hẳn đã hỏng.
 
-Tập một của *Chernobyl* là một trong những giờ truyền hình đáng sợ nhất mà mình từng xem, và nó gần như không có hình ảnh nào của vụ nổ.
+Đó là cách một xã hội sống với những lời nói dối: không ai phải bịa ra điều gì. Người ta chỉ cần trang bị cho mình những dụng cụ có giới hạn đúng chỗ.
 
-Trong phòng điều khiển của lò phản ứng số 4, những kỹ sư trẻ đứng ngơ ngác. Họ vừa làm một cuộc thử nghiệm an toàn, và có gì đó đã đi rất sai. Phó kỹ sư trưởng Anatoly Dyatlov (Paul Ritter), một người đàn ông hống hách, quát tháo, không chịu tin. Lò phản ứng RBMK không thể nổ, ông nói. Những người báo cáo rằng lõi lò đã nổ tung đang hoảng loạn, đang tưởng tượng.
+## Cơ thể như một máy đo
 
-Một người cầm máy đo phóng xạ báo cáo: ba phẩy sáu roentgen. Dyatlov gật đầu. Ba phẩy sáu. Không tệ, nhưng cũng không khủng khiếp. Như chụp một lần X-quang ngực.
+Nếu máy đo nói dối, thì thứ gì nói thật? Bộ phim trả lời bằng những cơ thể.
 
-Nhưng ba phẩy sáu là con số tối đa mà chiếc máy đo ấy có thể đo được. Mức phóng xạ thật cao hơn hàng nghìn lần.
+Những người lính cứu hỏa Pripyat được gọi đến, tưởng là cháy mái nhà. Không ai nói cho họ biết. Một người nhặt mảnh than chì đen trên mặt đất, bàn tay bỏng rộp trong vài giây. Mảnh than chì ấy đến từ lõi lò. Họ chết trong vài tuần. Lyudmila Ignatenko, vợ một người lính, đang mang thai, đến bệnh viện ở Moskva và chạm vào chồng dù bác sĩ cấm. Bộ phim không né tránh những gì phóng xạ làm với cơ thể anh trong những ngày cuối.
 
-Mình nghĩ đó là cảnh tóm tắt toàn bộ *Chernobyl*. Không phải sự ngu dốt. Mà là một hệ thống mà trong đó không ai dám nói ra sự thật, vì sự thật là điều không thể xảy ra, và nói ra điều không thể xảy ra là nguy hiểm. Một bài phân tích tiếng Anh nhận xét rằng những lời nói dối trong phim mang tính hệ thống, ăn sâu vào văn hóa thể chế của nhà nước Xô Viết, đến mức chúng vận hành như phản xạ hơn là những lừa dối có chủ đích. Dyatlov không nói dối vì ông xấu xa. Ông nói dối vì ông đã được dạy cả đời rằng sự thật là thứ cấp trên quyết định.
+Những cảnh ấy khó xem, và chúng có một chức năng cụ thể trong cấu trúc của phim. Ở nơi máy đo chỉ báo 3,6, cơ thể con người báo con số thật. Da phồng rộp, máu chảy, nội tạng tan rã, đó là những chỉ số mà không hệ thống nào làm tròn được. Bi kịch của Chernobyl là sự thật chỉ được thừa nhận khi nó đã được ghi lên cơ thể những người không được báo trước.
 
-## Những người lính cứu hỏa
+Chuỗi cảnh những người được gửi đến dọn dẹp tiếp tục logic ấy. Ba người tình nguyện lặn vào đường hầm ngập nước để mở van xả. Thợ mỏ Tula đào hầm dưới lò, nóng đến mức làm việc trần truồng. Những người lính trẻ được gọi là "người máy sinh học" leo lên mái nhà máy, nơi robot thật đã hỏng vì phóng xạ, để xúc than chì bằng xẻng, mỗi người chỉ chín mươi giây. Bộ phim quay một lượt chín mươi giây ấy liền mạch không cắt, với tiếng máy đo kêu lách cách và tiếng thở dồn trong mặt nạ. Ở đây con người thay thế máy móc theo nghĩa đen. Khi robot bị phóng xạ làm hỏng, người ta gửi người lên. Cơ thể trở thành dụng cụ cuối cùng mà hệ thống còn có.
 
-Trong khi các kỹ sư tranh cãi, những người lính cứu hỏa của Pripyat được gọi đến. Họ nghĩ đó là một vụ cháy mái nhà thông thường. Không ai nói cho họ biết đó là gì. Họ đến không có đồ bảo hộ. Một người nhặt lên một mảnh than chì đen trên mặt đất. Bàn tay anh bỏng rộp trong vài giây.
+## Sự thật được mặc cả
 
-Những mảnh than chì ấy đến từ lõi lò phản ứng. Lõi lò đã nổ tung, và nằm rải rác khắp mặt đất. Đó là thứ phóng xạ chết người nhất trên Trái Đất. Và những người lính cứu hỏa đứng giữa nó, cầm vòi nước, chiến đấu với một ngọn lửa mà nước không thể dập tắt.
+Bộ phim có thể dừng ở việc kể về một hệ thống dối trá và những người tốt bị nó nghiền nát. Nhưng nó làm điều khó hơn: nó cho thấy nhân vật đặt câu hỏi về cái giá của dối trá cũng nói dối.
 
-Họ chết trong vài tuần. Một trong những tuyến truyện đau nhất của *Chernobyl* là câu chuyện của Lyudmila Ignatenko (Jessie Buckley), vợ của một người lính cứu hỏa, đang mang thai, đi đến bệnh viện ở Moskva để ở bên chồng mình. Các bác sĩ cảnh báo cô không được chạm vào anh. Anh giờ là một nguồn phóng xạ. Cô vẫn chạm vào. Và bộ phim cho ta thấy, không né tránh, những gì phóng xạ làm với một cơ thể người trong những ngày cuối.
+Tại hội nghị của Cơ quan Năng lượng Nguyên tử Quốc tế ở Vienna, Legasov trình bày nguyên nhân thảm họa trước giới khoa học thế giới. Ông biết lò RBMK có một lỗi thiết kế: nút dừng khẩn cấp AZ-5, thứ lẽ ra phải dập tắt lò, trong một số điều kiện lại làm phản ứng tăng vọt trong vài giây đầu. Ông không nói ra, vì được hứa rằng nếu im lặng, các lò khác sẽ được sửa trong im lặng. Họ không sửa.
 
-## Những người đàn ông được gọi đến
+Đây là chỗ bộ phim sâu sắc nhất. Lời nói dối ở Vienna không đến từ hèn nhát hay tham vọng. Nó đến từ một phép tính có vẻ hợp lý: hy sinh sự thật để đạt được điều sự thật hướng tới. Và chính phép tính ấy là cách cả hệ thống vận hành. Không ai nghĩ mình đang nói dối; ai cũng nghĩ mình đang mặc cả. Legasov chỉ khác Dyatlov ở chỗ ông biết con số thật và chọn giấu nó, còn Dyatlov không muốn biết.
 
-Legasov được gọi đến Chernobyl cùng Boris Shcherbina (Stellan Skarsgård), một quan chức cấp cao của Đảng, người không biết gì về vật lý hạt nhân. Ban đầu, họ là hai thái cực: nhà khoa học thẳng thắn, và nhà chính trị muốn che giấu. Rồi, qua năm tập phim, họ trở thành một thứ gần như là bạn.
+Mối quan hệ giữa Legasov và Boris Shcherbina, quan chức Đảng ban đầu chỉ muốn che giấu, cũng đi theo đường cong này. Hai người bắt đầu ở hai thái cực và dần thành bạn. Trong cảnh đẹp nhất phim, Shcherbina ngồi trên một băng ghế nhìn ra vùng nhiễm xạ, nói rằng cả đời ông leo thang quyền lực mà chẳng làm được gì có ý nghĩa. Legasov đáp rằng chính phủ đã cử những người tầm thường đến vì nghĩ đây là chuyện nhỏ, và trong số những người tầm thường ấy, họ đã cử người làm được việc. Một quan chức của hệ thống dối trá tìm thấy phẩm giá của mình khi buộc phải đối diện với một sự thật không thể mặc cả.
 
-Có một cảnh mà mình nghĩ là cảnh đẹp nhất của bộ phim. Shcherbina, ngồi trên một chiếc ghế dài, nhìn ra khu vực nhiễm phóng xạ, nói với Legasov rằng ông là một người không quan trọng. Cả đời ông đã leo lên những bậc thang quyền lực, và ông chẳng làm được gì có ý nghĩa. Và Legasov nói với ông rằng chính phủ đã cử những người tầm thường đến đây, vì họ nghĩ đây là một vấn đề nhỏ. Nhưng chính phủ đã sai. Và trong số tất cả những người tầm thường ấy, họ đã cử Shcherbina. Người đã làm được việc.
+## Bộ phim cũng mặc cả với sự thật
 
-Có một nhân vật thứ ba là Ulana Khomyuk (Emily Watson), một nhà vật lý hạt nhân ở Belarus, người tự mình điều tra nguyên nhân thảm họa. Khomyuk không có thật. Theo nhiều nguồn, bà là một nhân vật tổng hợp, đại diện cho hàng chục nhà khoa học thật đã làm việc với Legasov. Mình nghĩ đó là một lựa chọn hợp lý của biên kịch Craig Mazin, dù nó cũng là một trong những điểm mà bộ phim bị phê bình về tính chính xác lịch sử.
+Và đây là lớp phức tạp cuối cùng. *Chernobyl* là một bộ phim về cái giá của dối trá, và chính nó cũng hư cấu ở những điểm then chốt.
 
-## Những người hy sinh
+Ulana Khomyuk, nhà vật lý Belarus tự mình điều tra nguyên nhân thảm họa, không có thật; theo nhiều nguồn, bà là nhân vật tổng hợp từ hàng chục nhà khoa học đã làm việc với Legasov. Và cao trào của tập cuối, khi Legasov đứng trước tòa án xét xử Dyatlov và nói ra sự thật về AZ-5 trước mặt KGB, không xảy ra. Legasov thật không phát biểu tại phiên tòa ấy. Một nhà phê bình tiếng Anh cho rằng bộ phim đã dựng lên sự kiện để biến Legasov thành người tố giác chính trực, trong khi con người thật phức tạp hơn nhiều. Den of Geek và nhiều nguồn khác liệt kê những sai lệch khác.
 
-Và rồi là những người được gửi đến để dọn dẹp.
+Những lời phê bình này đúng. Nhưng chúng cũng đặt bộ phim vào một vị trí thú vị: nó làm đúng điều mà Legasov làm ở Vienna, chỉ theo hướng ngược lại. Legasov giấu một sự thật để đạt được một điều tốt. Craig Mazin bịa ra một cảnh để nói một sự thật lớn hơn: rằng hệ thống đã biết và đã im lặng. Ai muốn coi phim là tài liệu lịch sử sẽ thấy đó là một sự phản bội. Ai coi nó là một ngụ ngôn sẽ thấy đó là chính phương pháp của ngụ ngôn. Bộ phim không giải quyết sự căng thẳng ấy, và có lẽ không nên. Nó chỉ khiến người xem tinh ý tự hỏi câu hỏi của Legasov về chính tác phẩm mình đang xem.
 
-Ba người đàn ông tình nguyện lặn vào những đường hầm ngập nước phóng xạ dưới lò phản ứng, để mở van xả nước, trước khi lõi lò đang nóng chảy rơi xuống và gây ra một vụ nổ hơi nước có thể khiến một nửa châu Âu không thể sống được. Đèn pin của họ chập chờn trong bóng tối. Tiếng máy đo phóng xạ kêu lách cách liên tục, như tiếng côn trùng điên loạn.
+Bài phát biểu hư cấu ở phiên tòa chứa câu mà nhiều người nhớ nhất: mỗi lời nói dối là một món nợ với sự thật, và sớm muộn món nợ ấy sẽ bị đòi. Trong phim, Legasov bị KGB tước mọi thứ và cấm nói về Chernobyl. Hai năm sau, những cuộn băng ông thu trước khi chết được lưu hành trong giới khoa học, và theo bộ phim, buộc chính phủ thừa nhận lỗi thiết kế. Món nợ được trả bằng mạng sống của chính người đã từng trì hoãn nó.
 
-Những người thợ mỏ từ Tula được gọi đến, để đào một đường hầm dưới lò phản ứng, lắp đặt một hệ thống làm mát. Dưới lòng đất nóng đến mức họ cởi hết quần áo, làm việc trần truồng. Thủ lĩnh của họ hỏi Shcherbina một câu, mà Shcherbina không thể trả lời bằng một lời nói dối.
+## Âm thanh của thứ vô hình
 
-Những người lính trẻ, được gọi là "người máy sinh học", trèo lên mái nhà máy, nơi những robot thật đã bị phóng xạ làm hỏng, để xúc than chì bằng xẻng và ném xuống. Mỗi người chỉ được ở trên đó chín mươi giây. Bộ phim quay một lần chín mươi giây ấy, liên tục, không cắt. Tiếng máy đo phóng xạ. Tiếng thở dồn dập trong mặt nạ. Tiếng xẻng va vào than chì. Mình chưa bao giờ thấy chín mươi giây dài đến thế.
+Phóng xạ không có màu, không có mùi, không có tiếng. Làm sao một bộ phim truyền tải được một mối đe dọa không giác quan nào nhận ra? Câu trả lời của *Chernobyl* nằm ở nhạc của Hildur Guðnadóttir.
 
-Và những người lính được gửi vào khu vực sơ tán, để bắn những con vật bị bỏ lại: chó, mèo, gia súc, những thú nuôi mà chủ nhân của chúng không được phép mang theo. Một cậu lính trẻ, người chưa từng giết thứ gì, phải bắn một con chó con. Đó là tập phim mà mình phải tạm dừng nhiều lần.
+Bà đến nhà máy điện hạt nhân Ignalina đã ngừng hoạt động ở Lithuania, cùng loại lò RBMK, nơi nhiều cảnh được quay, và thu âm tiếng máy móc, tiếng kim loại, tiếng gió qua hành lang trống. Nhạc nền được tạo từ những âm thanh ấy: những tiếng rền trầm, tiếng ù, tiếng kẽo kẹt như hơi thở của một cỗ máy đang hấp hối.
 
-## Ở Vienna, Legasov nói dối
+Đó là một dụng cụ đo khác, và có lẽ trung thực nhất trong phim. Không ai thật sự nghe thấy nó như nghe một giai điệu. Người xem cảm thấy nó, ở khắp nơi, không rõ nguồn, như cảm thấy phóng xạ. Âm nhạc làm điều mà máy đo 3,6 roentgen không làm được: nó không có giới hạn trên.
 
-Có một chi tiết mà nhiều bài phân tích chú ý, và mình nghĩ nó làm *Chernobyl* phức tạp hơn một câu chuyện người tốt chống lại hệ thống xấu.
+## Câu hỏi còn lại
 
-Legasov, nhân vật trung tâm, người đặt câu hỏi về cái giá của lời nói dối, cũng nói dối. Tại hội nghị của Cơ quan Năng lượng Nguyên tử Quốc tế ở Vienna, ông trình bày trước cộng đồng khoa học thế giới về nguyên nhân thảm họa. Ông biết rằng có một lỗi thiết kế trong lò phản ứng RBMK: nút dừng khẩn cấp AZ-5, thứ đáng lẽ phải dập tắt lò, trong một số điều kiện lại làm phản ứng tăng vọt trong vài giây đầu. Ông biết. Và ông không nói ra. Vì ông được hứa rằng nếu ông im lặng, các lò phản ứng khác ở Liên Xô sẽ được sửa chữa trong im lặng.
+*Chernobyl* thắng giải Emmy cho phim truyền hình ngắn tập xuất sắc nhất năm 2019 và có lúc đứng đầu bảng xếp hạng phim truyền hình của IMDb. Nó không chính xác tuyệt đối, và các nhà phê bình Nga, Ukraine, phương Tây đều đã chỉ ra điều đó.
 
-Họ không sửa.
-
-## Phiên tòa
-
-Tập cuối của *Chernobyl* là phiên tòa xét xử Dyatlov và những người quản lý nhà máy. Và ở đó, Legasov đứng lên, trước mặt tòa án, trước mặt KGB, và nói ra sự thật về nút AZ-5.
-
-Đây là đoạn mà bộ phim bị phê bình nhiều nhất về tính chính xác. Theo nhiều nguồn, Legasov thật không hề có mặt và phát biểu tại phiên tòa ấy. Đó là một sự kịch tính hóa. Một nhà phê bình tiếng Anh cho rằng bộ phim đã dựng lên những sự kiện để khắc họa Legasov như một người tố giác chính trực, trong khi Legasov thật phức tạp hơn nhiều.
-
-Mình hiểu những lời phê bình ấy, và mình nghĩ chúng đúng. Nhưng mình cũng nghĩ bài phát biểu ấy, dù không có thật, là trái tim của bộ phim. Legasov nói rằng mỗi lời nói dối ta nói ra đều tạo thành một món nợ với sự thật. Và sớm hay muộn, món nợ ấy sẽ được đòi lại.
-
-Ông bị KGB tước bỏ mọi thứ: danh tiếng, chức vụ, sự công nhận. Ông bị cấm nói chuyện với bất kỳ ai về Chernobyl. Và hai năm sau, ông thu âm những cuộn băng, giấu chúng đi, và treo cổ. Những cuộn băng được lưu hành bí mật trong giới khoa học Liên Xô, và theo bộ phim, đã buộc chính phủ phải thừa nhận lỗi thiết kế và sửa chữa các lò phản ứng khác.
-
-## Âm thanh
-
-Có một điều mà mình nghĩ ít người để ý về *Chernobyl*: âm nhạc.
-
-Nhà soạn nhạc Iceland Hildur Guðnadóttir, người về sau thắng giải Oscar cho *Joker*, đã đến một nhà máy điện hạt nhân thật đã ngừng hoạt động ở Lithuania, cùng loại lò RBMK với Chernobyl, nơi nhiều cảnh của phim được quay. Bà thu âm những âm thanh của nhà máy: tiếng máy móc, tiếng kim loại, tiếng gió thổi qua những hành lang trống. Và từ những âm thanh ấy, bà tạo nên nhạc nền của bộ phim.
-
-Kết quả là một thứ âm nhạc không giống âm nhạc. Nó là những tiếng rền trầm, những tiếng ù ù, những tiếng kẽo kẹt, như tiếng thở của một cỗ máy khổng lồ đang hấp hối. Bạn không nghe thấy nó. Bạn cảm thấy nó, như cảm thấy phóng xạ: vô hình, ở khắp nơi, và chết người.
-
-## Lời kết
-
-Chín điểm. *Chernobyl* thắng giải Emmy cho phim truyền hình ngắn tập xuất sắc nhất năm 2019, và có lúc đứng đầu bảng xếp hạng phim truyền hình của IMDb. Nó không chính xác tuyệt đối với lịch sử, và các nhà phê bình Nga, Ukraine, phương Tây đều đã chỉ ra những điểm sai lệch. Nhưng như một bài viết tiếng Anh nhận xét, dù có nhiều chỗ sai lệch so với sự thật, bộ phim vẫn là một tác phẩm đáng xem.
-
-Mình nghĩ lý do *Chernobyl* ám ảnh đến vậy không nằm ở vụ nổ, không nằm ở phóng xạ, mà ở câu hỏi của Legasov. Bởi vì câu hỏi ấy không chỉ dành cho Liên Xô năm 1986. Nó dành cho bất kỳ hệ thống nào, bất kỳ tổ chức nào, bất kỳ người nào đã từng chọn một lời nói dối dễ chịu thay vì một sự thật khó khăn. Và nó nhắc rằng thứ ta trả cho những lời nói dối ấy không phải là tiền. Mà là mạng sống của những người lính cứu hỏa đứng giữa những mảnh than chì, không biết mình đang đứng trên cái gì.
-
-Mình không tìm được bài phân tích tiếng Việt đáng tin cậy nào về loạt phim, nên phần nguồn chỉ có tiếng Anh.
+Nhưng câu hỏi của Legasov vẫn đứng. Nó không chỉ dành cho Liên Xô năm 1986. Nó dành cho mọi tổ chức từng chọn một con số dễ chịu thay vì một con số thật, mọi hệ thống từng mua những chiếc máy đo có giới hạn vừa vặn với điều nó muốn nghe. Và thứ ta trả cho những lời nói dối ấy, bộ phim nhắc, không phải tiền. Đó là những bàn tay phồng rộp của những người lính cứu hỏa đã nhặt một mảnh than chì lên mà không biết mình đang cầm gì.
 
 ---
 
 *Nguồn tham khảo:*
+
+Mình không tìm được bài phân tích tiếng Việt đáng tin cậy nào về loạt phim, nên phần nguồn chỉ có tiếng Anh.
 
 **Tiếng Anh**
 

@@ -1,7 +1,7 @@
 ---
 title: "Breaking Bad | Tập Làm Người Xấu | Hóa Học Là Môn Nghiên Cứu Sự Thay Đổi"
 description: "Phân tích — Vince Gilligan, AMC, 2008 – 2013"
-tags: ["Review", "TV Series", "Crime"]
+tags: ["Analysis", "TV Series", "Crime"]
 related_media: ["films:breaking-bad"]
 date: 2026-11-17
 ---
@@ -90,9 +90,9 @@ Lần cuối cùng gặp Skyler, Walt nói sự thật. Ông làm vì chính mì
 
 Mình nghĩ đó là câu thoại quan trọng nhất của cả bộ phim. Không phải vì nó gây bất ngờ, mà vì nó cuối cùng cũng nói ra điều mà khán giả đã biết từ lâu, và Walt đã từ chối thừa nhận. Mr. Chips không bị cuộc đời biến thành Scarface. Scarface đã luôn ở đó, chờ đợi, và Mr. Chips chỉ là chiếc mặt nạ.
 
-## Lời kết
+## Phản ứng không thể đảo ngược
 
-Mười điểm. Bài trên YBOX gọi *Breaking Bad* là *"huyền thoại phim truyền hình Mỹ"*. Kênh14, nhân dịp mười năm của bộ phim, viết rằng nó đã giúp nhiều người yêu môn hóa hơn. Mình nghĩ cả hai đều đúng, và cả hai đều chưa đủ.
+Bài trên YBOX gọi *Breaking Bad* là *"huyền thoại phim truyền hình Mỹ"*. Kênh14, nhân dịp mười năm của bộ phim, viết rằng nó đã giúp nhiều người yêu môn hóa hơn. Mình nghĩ cả hai đều đúng, và cả hai đều chưa đủ.
 
 *Breaking Bad* là một trong số rất ít tác phẩm nghệ thuật dám đi đến tận cùng của một ý tưởng: lấy một người đàn ông mà ta thương cảm, và cho ta xem ông ta trở thành quái vật, từng chút một, qua năm năm, sáu mươi hai tập. Và khiến ta, đến tận phút cuối, vẫn một phần nào đó muốn ông ta thắng.
 

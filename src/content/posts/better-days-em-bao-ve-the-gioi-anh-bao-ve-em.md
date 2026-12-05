@@ -1,102 +1,73 @@
 ---
 title: "Better Days | 少年的你 Em Của Thời Niên Thiếu | Em Bảo Vệ Thế Giới, Anh Bảo Vệ Em"
 description: "Phân tích — Tăng Quốc Tường (Derek Tsang), 2019"
-tags: ["Review", "Drama", "Chinese"]
+tags: ["Analysis", "Drama", "Chinese"]
 related_media: ["films:em-ca-thi-nin-thiu"]
 date: 2026-11-17
 ---
 ![Poster Em Của Thời Niên Thiếu](https://image.tmdb.org/t/p/w500/bjhoWPRihKSQNbqxvQgcEkOVN3j.jpg)
 *Better Days (2019) — đạo diễn Tăng Quốc Tường (Derek Tsang), Châu Đông Vũ và Dịch Dương Thiên Tỉ.*
 
-## Một cô giáo dạy tiếng Anh
+> [!warning] Spoilers
+> Bài viết bàn về toàn bộ phim, kể cả cái chết của Ngụy Lai và cảnh cuối.
 
-*Better Days* mở đầu và kết thúc trong một lớp học.
+Có một hình ảnh ở đầu *Better Days* mà mọi thứ về sau đều quay về. Một nữ sinh tên Hồ Tiểu Điệp nhảy từ tầng thượng xuống sân trường. Học sinh vây quanh xác cô, giơ điện thoại lên chụp. Chỉ một người bước tới, cởi áo khoác, phủ lên thi thể. Người ấy là Trần Niệm, và ngay sau đó cô trở thành mục tiêu tiếp theo.
 
-Một cô giáo trẻ đang dạy tiếng Anh cho một lớp học sinh tiểu học. Cô dạy chúng một từ, và cách đọc của nó. Ngoài cửa sổ, một cô bé đang bị những đứa trẻ khác bắt nạt. Cô giáo nhìn thấy. Cô dừng lại. Cô đi ra ngoài.
+Đó là một cảnh về *cái nhìn*. Một đám đông nhìn, nhưng nhìn qua ống kính, như nhìn một thứ để ghi lại chứ không phải một người cần được che. Một người duy nhất làm điều ngược lại: không nhìn thêm, mà che đi. Mình nghĩ *Better Days* là một bộ phim về đúng cặp đối lập ấy. Ai nhìn, ai quay mặt, ai đứng ra che chắn, và cái giá của từng lựa chọn. Bạo lực học đường là đề tài của nó; nhưng chủ đề thật sự là sự bàng quan.
 
-Ta không biết cô giáo ấy là ai. Bộ phim quay về quá khứ, để kể cho ta nghe.
+## Kỳ thi như một bức màn
 
-## Kỳ thi đại học
+Trần Niệm học lớp mười hai ở một thành phố nhỏ, chỉ còn vài tháng nữa là đến *cao khảo*, kỳ thi đại học quyết định tương lai của hàng triệu học sinh Trung Quốc mỗi năm. Mẹ cô bán mỹ phẩm rởm, nợ nần, thường xuyên trốn chủ nợ. Kỳ thi là lối thoát duy nhất.
 
-Trần Niệm (Châu Đông Vũ) là một nữ sinh lớp mười hai ở một thành phố nhỏ của Trung Quốc. Cô chỉ còn vài tháng nữa là đến **kỳ thi đại học**, *cao khảo*, kỳ thi quyết định toàn bộ tương lai của hàng triệu học sinh Trung Quốc mỗi năm. Cô học ngày học đêm. Cô sống với mẹ, một người phụ nữ nghèo, bán mỹ phẩm rởm, nợ nần chồng chất, thường xuyên vắng nhà để trốn những kẻ đòi nợ. Kỳ thi là con đường duy nhất để Trần Niệm thoát khỏi cuộc sống ấy.
+Bộ phim dựng kỳ thi ấy như một thế lực vô hình bao trùm mọi thứ. Những biểu ngữ đếm ngược, những dãy bàn học, những lời nhắc nhở không ngừng rằng không có gì quan trọng hơn. Và chính sức nặng của kỳ thi tạo ra một bức màn che mắt cả thế giới người lớn. Nhà trường muốn giữ yên lặng vì kỳ thi sắp đến. Cha mẹ muốn con cái tập trung. Báo Thanh Niên nhận xét câu chuyện không chỉ về bạo lực học đường mà còn về người có tiền, có quyền lấn át kẻ yếu. Đúng vậy, nhưng điều đáng sợ là không ai trong số người lớn ấy cần ác ý. Họ chỉ cần ưu tiên một thứ khác hơn là nhìn thấy đứa trẻ đang bị hành hạ trước mặt mình.
 
-Rồi một ngày, một nữ sinh trong trường, Hồ Tiểu Điệp, nhảy từ tầng thượng xuống sân trường. Chết. Cô bé đã bị bắt nạt suốt nhiều tháng. Không ai giúp. Học sinh xung quanh đứng nhìn xác cô, lôi điện thoại ra chụp ảnh.
+Đây là lý do bạo lực trong *Better Days* đáng sợ hơn ở nhiều phim cùng đề tài. Nhóm bắt nạt do Ngụy Lai cầm đầu, một nữ sinh xinh đẹp, nhà giàu, học giỏi, được thầy cô quý. Chúng leo thang từ đổ mực lên bàn đến đẩy ngã cầu thang, chặn đường, đánh, kéo xuống bùn, quay video, cắt tóc. Nhưng những đứa trẻ ấy chỉ là phần thấy được. Phần không thấy được là cả một hệ thống đã quyết định từ trước rằng một nữ sinh nghèo không đáng để làm gián đoạn mùa thi.
 
-Trần Niệm là người duy nhất bước đến, cởi áo khoác của mình, phủ lên xác cô bé.
+## Hai cách bảo vệ
 
-Và từ đó, cô trở thành mục tiêu tiếp theo.
+Một đêm, Trần Niệm thấy một nhóm côn đồ đánh một thanh niên trong ngõ. Để thoát khỏi chúng, cô hôn chàng trai, giả làm bạn gái cậu. Đó là Tiểu Bắc, một đứa trẻ đường phố bỏ học, bị mẹ bỏ rơi, sống một mình trong căn nhà tồi tàn. Từ đêm ấy, cậu bắt đầu đi theo cô từ trường về nhà, cách vài bước, để không ai dám chạm vào cô.
 
-## Bạo lực học đường
+Câu thoại nổi tiếng nhất phim nói rõ cấu trúc quan hệ của họ: "Em bảo vệ thế giới. Anh bảo vệ em." Trần Niệm sẽ thi đỗ, sẽ đi học, sẽ trở thành một phần của thế giới tử tế. Tiểu Bắc, người đã bị thế giới ấy gạt ra, sẽ đứng ở rìa và giữ cho cô đi tới được đó.
 
-*Better Days* là một trong những bộ phim về bạo lực học đường tàn nhẫn nhất mà mình từng xem.
+Đặt cạnh cảnh mở đầu, câu thoại có thêm một tầng nghĩa. Thứ Tiểu Bắc làm chính là thứ đám học sinh cầm điện thoại không làm: anh nhìn Trần Niệm không phải như một cảnh tượng, mà như một người cần được che. Anh đi phía sau cô, như một cái bóng, và sự hiện diện của anh là một lời từ chối với mọi ánh nhìn tò mò hay ác ý khác. Bộ phim dựng những cảnh đi bộ này rất kiệm: cô đi trước, anh đi sau, không nói gì. Sự bảo vệ ở đây không ồn ào. Nó chỉ là một người chịu nhìn.
 
-Nhóm bắt nạt do Ngụy Lai cầm đầu, một nữ sinh xinh đẹp, nhà giàu, học giỏi, được thầy cô yêu mến. Họ bắt đầu bằng những thứ nhỏ: ném đồ của Trần Niệm xuống đất, đổ mực lên bàn của cô. Rồi to hơn. Họ đẩy cô ngã cầu thang. Họ ném bóng vào đầu cô. Họ chặn cô trên đường về, đánh cô, kéo cô ngã xuống bùn, quay video. Họ cắt tóc cô.
+## Một thế giới nhỏ ngoài tầm với
 
-Và người lớn không làm gì cả. Nhà trường muốn giữ yên lặng vì kỳ thi sắp đến. Cảnh sát đến trường hỏi chuyện, rồi đi. Bố mẹ của Ngụy Lai, những người có tiền và quyền, bảo vệ con gái mình.
+Bài trên Tinh Tế gọi phim là sự thật trần trụi về bạo lực học đường và ước vọng tuổi trẻ. Phần "ước vọng" ấy nằm trong căn nhà tồi tàn của Tiểu Bắc. Ở đó, hai đứa trẻ bị bỏ rơi tạo ra một thế giới nhỏ. Cậu nấu ăn, cô học bài. Khi bọn bắt nạt cắt tóc cô nham nhở, cậu cạo lại cho cô, cẩn thận, im lặng.
 
-Báo Thanh Niên nhận xét rằng câu chuyện không chỉ về bạo lực học đường, mà còn phản ánh chuyện người có tiền, có quyền lực lấn át kẻ yếu thế. Mình nghĩ đó là chỗ *Better Days* mạnh nhất. Bạo lực trong phim không chỉ đến từ những đứa trẻ ác độc. Nó đến từ một hệ thống mà mọi người lớn đều quay mặt đi, vì kỳ thi quan trọng hơn, vì danh tiếng của trường quan trọng hơn, vì những gia đình giàu có quan trọng hơn.
+Cảnh cạo tóc là một trong những cảnh dịu dàng nhất phim, và nó dịu dàng chính vì nó không phải một cảnh tình cảm kiểu phim thanh xuân. Không có tỏ tình, không có nụ hôn lãng mạn. Chỉ có một người chăm sóc vết thương của người kia bằng tay. Đó là sự gần gũi giữa hai người mà thế giới bên ngoài không chạm tới, và bộ phim cho thấy nó mong manh đến mức nào: một căn nhà không khóa, một mối quan hệ không ai hợp thức hóa, giữa một học sinh sắp thi và một kẻ mà xã hội gọi là côn đồ.
 
-## Tiểu Bắc
+Châu Đông Vũ thắng giải Ảnh hậu tại Giải thưởng Điện ảnh Hồng Kông cho vai diễn này, và thứ ở lại sau phim là đôi mắt của cô: sợ hãi, cứng cỏi, kiệt sức cùng một lúc. Đó là đôi mắt của một người luôn bị nhìn, và đã học cách không nhìn lại.
 
-Một đêm, trên đường về, Trần Niệm bắt gặp một nhóm côn đồ đang đánh một thanh niên trong ngõ. Cô định báo cảnh sát. Bọn chúng phát hiện ra cô. Và để thoát, cô làm một điều bất ngờ: cô hôn chàng trai ấy, giả vờ là bạn gái của cậu, để bọn côn đồ bỏ đi.
+## Hai phòng thẩm vấn
 
-Chàng trai ấy tên **Tiểu Bắc** (Dịch Dương Thiên Tỉ). Một thanh niên đường phố, bỏ học, sống một mình trong một căn nhà tồi tàn, kiếm sống bằng những việc mờ ám. Bị mẹ bỏ rơi từ nhỏ. Không có ai trên đời.
+Phần ba đổi hướng. Ngụy Lai chết, sau một cuộc đối đầu kết thúc bằng một cú đẩy. Tiểu Bắc giấu xác và nhận hết tội về mình, dựng lên một lời khai biến Trần Niệm thành nạn nhân của anh.
 
-Và sau đêm ấy, Tiểu Bắc bắt đầu theo Trần Niệm. Không phải để làm hại cô. Mà để bảo vệ cô. Mỗi ngày, cậu đi theo cô từ trường về nhà, cách vài bước, để không ai dám chạm vào cô. Cô đi trước. Cậu đi sau. Không nói gì nhiều.
+Tăng Quốc Tường dựng phần này bằng kỹ thuật cắt xen giữa hai phòng thẩm vấn. Trần Niệm ở một phòng, Tiểu Bắc ở phòng kia, mỗi người bị hỏi, mỗi người cố cứu người kia bằng một lời khai khác. Họ không thể nói chuyện, nhưng qua lời khai, họ đang nói chuyện. Đến một lúc, phim để họ ngồi đối diện nhau qua một tấm kính trong một khung cảnh nửa thực nửa mơ, và những câu trả lời dành cho cảnh sát trở thành những lời yêu mà họ chưa bao giờ nói.
 
-Có một câu thoại mà mình nghĩ tóm tắt toàn bộ bộ phim, và đã trở thành câu nói nổi tiếng nhất của nó. Tiểu Bắc nói với Trần Niệm: *"Em bảo vệ thế giới. Anh bảo vệ em."*
+Một bài review tiếng Anh nhận xét rằng phim bắt đầu như một bức chân dung chân thực về bạo lực học đường rồi thành một phim tình cảm thương mại. Lời chê có cơ sở: phần ba nghiêng về kịch tính hơn hai phần đầu. Nhưng cấu trúc phòng thẩm vấn cũng tiếp nối chủ đề cái nhìn theo một cách đáng chú ý. Lần đầu tiên trong phim, có những người lớn thật sự *nhìn* Trần Niệm. Một cảnh sát trẻ kiên trì theo vụ án là người lớn duy nhất cố hiểu chuyện gì đã xảy ra với cô. Nhưng ánh nhìn ấy đến quá muộn, và nó đến dưới hình thức một cuộc điều tra. Xã hội chỉ chú ý đến đứa trẻ khi nó đã trở thành nghi phạm.
 
-## Hai đứa trẻ bị bỏ rơi
+## Lời khai như một sự hy sinh
 
-Bài viết trên Tinh Tế gọi *Better Days* là *"sự thật trần trụi về bạo lực học đường và ước vọng của tuổi trẻ"*. Một bài trên Divine Shop gọi nó là phép thử của sự trưởng thành. Mình nghĩ bộ phim là câu chuyện về hai đứa trẻ mà thế giới đã bỏ rơi, tìm thấy nhau.
+Điều Tiểu Bắc làm trong phòng thẩm vấn là đẩy logic "anh bảo vệ em" tới tận cùng. Để Trần Niệm được bước vào thế giới tử tế, anh chấp nhận để thế giới ấy nhìn mình như một con quái vật. Anh mượn đúng định kiến mà xã hội dành cho mình, đứa trẻ đường phố, kẻ côn đồ, để che chắn cho cô.
 
-Trần Niệm có một người mẹ luôn vắng mặt. Tiểu Bắc không có ai. Cả hai đều bị xã hội coi như rác: một người là nạn nhân mà không ai muốn nhìn thấy, một người là côn đồ mà không ai muốn quan tâm. Và trong căn nhà tồi tàn của Tiểu Bắc, hai người tạo ra một thế giới nhỏ của riêng mình. Cậu nấu ăn cho cô. Cô học bài. Cậu cạo tóc cho cô, khi cô bị bọn bắt nạt cắt tóc nham nhở, cẩn thận, im lặng, như chăm sóc một thứ gì đó rất quý.
+Đây là chỗ bộ phim cay đắng nhất. Lời khai giả của Tiểu Bắc thuyết phục được vì nó khớp với những gì người lớn sẵn sàng tin. Không ai cần bằng chứng để tin rằng một kẻ như anh có thể làm điều xấu. Sự hy sinh của anh chỉ khả thi nhờ chính sự bất công đã bỏ rơi anh từ đầu.
 
-Không có cảnh tình cảm nào kiểu những phim thanh xuân thông thường. Không có những lời tỏ tình lãng mạn. Chỉ có hai người trẻ, ngồi cạnh nhau, ở một nơi mà thế giới không chạm tới được.
+Và cả hai đều muốn người ngồi tù là mình. Một trong hai phải đi. Bộ phim không giải quyết sự giằng co ấy bằng một chiến thắng, mà bằng thời gian.
 
-Châu Đông Vũ và Dịch Dương Thiên Tỉ, khi ấy mười tám, mười chín tuổi, mang đến những màn trình diễn mà Thanh Niên đánh giá là có những đoạn diễn tâm lý rất tốt. Châu Đông Vũ thắng giải Ảnh hậu tại Giải thưởng Điện ảnh Hồng Kông cho vai diễn này. Đôi mắt của cô, sợ hãi, cứng cỏi, và kiệt sức, là thứ mà mình nhớ nhất về bộ phim.
+## Bộ phim cũng bị nhìn
 
-## Phòng thẩm vấn
+*Better Days* có một câu chuyện ngoài màn ảnh khó tách khỏi nội dung của nó. Theo Screen Daily, phim bị rút khỏi Liên hoan phim Berlin 2019 vào phút chót, lịch chiếu ở Trung Quốc bị hủy đột ngột, được cho là vì cách miêu tả bạo lực học đường quá khốc liệt. Phải đến tháng 10 năm ấy phim mới ra rạp, với một số cảnh bị cắt và một dòng chữ thêm vào cuối, liệt kê các biện pháp chính quyền đã thực hiện để chống bạo lực học đường.
 
-Và rồi đến phần thứ ba của bộ phim, nơi *Better Days* trở thành một thứ khác.
+Dòng chữ ấy là một chi tiết kỳ lạ khi đặt cạnh chủ đề của phim. Một bộ phim về những người lớn quay mặt đi phải kết thúc bằng lời trấn an rằng người lớn đang nhìn. Tuổi Trẻ gọi đây là phim dự Oscar gây tranh cãi; một bài review tiếng Việt khác nhận xét phim không chỉ trích chính quyền quá gay gắt. Cả hai đều đúng. Nhưng những gì phim cho thấy, một nữ sinh nhảy lầu trong khi bạn bè chụp ảnh, một nhà trường im lặng vì kỳ thi, đủ để nó đạt 8,3 trên Douban, thu về hơn hai trăm triệu đô la, và được đề cử Oscar Phim quốc tế năm 2021 dưới danh nghĩa Hồng Kông.
 
-Ngụy Lai, kẻ bắt nạt, được tìm thấy đã chết. Cảnh sát điều tra. Và mọi nghi ngờ đổ dồn về Trần Niệm.
+## Người bước ra khỏi lớp học
 
-Tiểu Bắc nhận tội thay cô.
+Phim mở và đóng trong một lớp học. Một cô giáo trẻ dạy tiếng Anh cho học sinh nhỏ, nhìn qua cửa sổ thấy một em bé bị bắt nạt, và bước ra. Ta biết, ở cuối phim, cô giáo ấy là Trần Niệm nhiều năm sau.
 
-Đạo diễn Tăng Quốc Tường dựng phần này bằng một kỹ thuật mà mình nghĩ là đẹp nhất của bộ phim: ông cắt xen kẽ giữa hai phòng thẩm vấn. Trần Niệm ở một phòng, Tiểu Bắc ở phòng kia, mỗi người bị cảnh sát hỏi, mỗi người cố bảo vệ người kia bằng một lời khai khác nhau. Họ không thể nói chuyện với nhau. Nhưng qua lời khai, qua những câu trả lời, họ đang nói chuyện. Và cuối cùng, trong một cảnh mơ hồ, ẩn dụ, hai người ngồi đối diện nhau, qua một lớp kính, và lời khai của họ trở thành những lời yêu thương mà họ chưa bao giờ nói ra.
+Đây là nơi chủ đề cái nhìn khép vòng. Đứa trẻ từng bị nhìn bằng điện thoại, từng bị người lớn quay mặt đi, giờ đứng ở vị trí của người lớn. Và cô chọn làm điều ngày xưa cô đã làm với Hồ Tiểu Điệp: không đứng nhìn, mà bước tới. Sự bàng quan không bị đánh bại bằng một bản án hay một chính sách. Nó bị đánh bại bằng một người từng là nạn nhân, đến lúc có quyền, quyết định không quay mặt.
 
-Một trong hai người phải ngồi tù. Và cả hai đều muốn đó là mình.
-
-## Một bộ phim suýt không được chiếu
-
-Có một câu chuyện bên ngoài màn ảnh mà mình nghĩ cần phải kể.
-
-*Better Days* lẽ ra được công chiếu tại Liên hoan phim Berlin năm 2019. Theo Screen Daily, bộ phim bị rút khỏi liên hoan phim vào phút chót. Lịch chiếu tại Trung Quốc cũng bị hủy đột ngột. Lý do được cho là cách bộ phim miêu tả bạo lực học đường quá khốc liệt, quá chân thật, đối với các nhà kiểm duyệt.
-
-Phải đến tháng 10 năm 2019, bộ phim mới được chiếu, với những thay đổi. Một số cảnh được cắt. Và một dòng chữ được thêm vào cuối phim, liệt kê những biện pháp mà chính phủ Trung Quốc đã thực hiện để chống lại bạo lực học đường.
-
-Báo Tuổi Trẻ gọi đây là "phim dự Oscar gây tranh cãi của Châu Đông Vũ". Một bài review tiếng Việt khác nhận xét rằng phim không trực tiếp chỉ trích chính quyền quá gay gắt. Mình nghĩ cả hai đều đúng. *Better Days* phải đi qua kiểm duyệt, nên nó không thể nói mọi điều nó muốn nói. Nhưng chỉ những gì nó cho thấy, một nữ sinh nhảy lầu trong khi bạn bè chụp ảnh, một nhà trường quay mặt đi vì kỳ thi, đã đủ làm khán giả Trung Quốc chấn động.
-
-Và bộ phim thành công vang dội. Theo Tuổi Trẻ, nó đạt điểm 8.3 trên Douban, và thu về hơn hai trăm triệu đô la. Năm 2021, nó được đề cử giải Oscar Phim quốc tế hay nhất, đại diện cho Hồng Kông.
-
-## Cô giáo
-
-Và rồi ta quay lại lớp học ở đầu phim.
-
-Cô giáo trẻ dạy tiếng Anh ấy là Trần Niệm. Nhiều năm sau. Cô đã vượt qua kỳ thi, đã học đại học, đã trở thành giáo viên. Và khi nhìn thấy một cô bé bị bắt nạt ngoài cửa sổ, cô bước ra. Cô không quay mặt đi, như những người lớn đã quay mặt đi với cô.
-
-Ở cảnh cuối, Trần Niệm đi bộ về nhà trên một con phố. Và phía sau cô, cách vài bước, một người đàn ông đi theo. Tiểu Bắc. Đã ra tù. Vẫn đi theo cô, như ngày xưa. Vẫn bảo vệ cô.
-
-Cô không quay lại. Nhưng cô biết cậu ở đó.
-
-## Lời kết
-
-Chín điểm. *Better Days* có những chỗ mà mình nghĩ chưa tới. Một bài review tiếng Anh nhận xét rằng phim bắt đầu như một bức chân dung chân thực về bạo lực học đường, rồi về sau trở thành một bộ phim tình cảm thương mại. Mình hiểu lời chê ấy. Phần ba của phim, với vụ án mạng và phòng thẩm vấn, có lúc rời xa sự chân thực của hai phần đầu để chạy theo kịch tính.
-
-Nhưng mình nghĩ ở cuối cùng, *Better Days* nói một điều mà nhiều bộ phim về bạo lực học đường không dám nói: rằng kẻ bắt nạt không chỉ là những đứa trẻ ác độc. Mà là tất cả những người lớn đã đứng nhìn, chụp ảnh, quay mặt đi. Và rằng đôi khi, người duy nhất đứng lên bảo vệ một nạn nhân là một người cũng đã bị thế giới bỏ rơi.
-
-Em bảo vệ thế giới. Anh bảo vệ em. Và mình nghĩ cô giáo Trần Niệm, khi bước ra khỏi lớp học để giúp một cô bé xa lạ, đang bảo vệ thế giới theo cách mà ngày xưa cô đã không được bảo vệ.
+Cảnh cuối là Trần Niệm đi bộ trên phố. Cách vài bước phía sau là Tiểu Bắc, đã ra tù, vẫn đi theo cô như ngày xưa. Cô không quay lại, nhưng biết anh ở đó. Câu thoại năm nào vẫn đúng, chỉ là giờ ta hiểu nó đầy đủ hơn. Anh bảo vệ cô. Và cô, bằng việc bước ra khỏi lớp học mỗi khi thấy một đứa trẻ bị bắt nạt, đang bảo vệ thế giới theo cách mà ngày xưa không ai bảo vệ cô.
 
 ---
 
