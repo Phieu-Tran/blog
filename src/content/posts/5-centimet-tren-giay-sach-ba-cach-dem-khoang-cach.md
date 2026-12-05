@@ -1,7 +1,7 @@
 ---
 title: "5 Centimet Trên Giây (Tiểu Thuyết) | 秒速5センチメートル | Ba Cách Đo Khoảng Cách"
 description: "Phân tích sách — Makoto Shinkai, 2007, IPM"
-tags: ["Review", "Sách", "Romance"]
+tags: ["Analysis", "Sách", "Romance"]
 related_media: ["books:5-centimet-tren-giay", "books:5-centimet-tren-giay-one-more-side", "anime:5-centimeters-per-second"]
 date: 2026-11-18
 ---
@@ -10,111 +10,61 @@ date: 2026-11-18
 
 > [!info] Bài viết có tiết lộ nội dung cả ba chương.
 
-## Cuốn tiểu thuyết đầu tiên
+Khi một đạo diễn tự chuyển bộ phim của mình thành tiểu thuyết, người ta thường đọc cuốn sách như một bản phụ lục: chỗ để biết thêm nhân vật nghĩ gì. Cuốn *5 Centimet Trên Giây* mà Makoto Shinkai viết năm 2007, ngay sau khi phim ra mắt, có làm việc đó. Nhưng điều thú vị hơn nằm ở chỗ khác. Đây là lần đầu tiên Shinkai viết văn xuôi, và cuốn sách để lộ cái khó của một người quen nghĩ bằng hình ảnh khi phải nghĩ bằng chữ.
 
-*5 Centimet Trên Giây* là cuốn tiểu thuyết đầu tiên Makoto Shinkai viết. Năm 2007, ngay sau khi bộ phim ra mắt, ông ngồi xuống và kể lại câu chuyện bằng chữ.
+Bộ phim có thể *cho thấy* khoảng cách: một sân ga trống, một vệt khói tên lửa, một đoàn tàu chắn ngang. Cuốn sách thì phải *đo* nó. Và Shinkai đo theo ba cách khác nhau ở ba chương, như thể ông đang thử từng loại thước.
 
-Mình đã có một bài về bộ phim, và một bài về *One More Side*, cuốn sách mà Kanoh Arata viết sau đó vài năm. Bài này là về cuốn ở giữa: phiên bản mà chính người tạo ra câu chuyện tự kể lại. Mình chấm bộ phim mười điểm, *One More Side* mười điểm, và cuốn này chín điểm. Không phải vì nó kém. Mà vì nó là cuốn **gần với bộ phim nhất**, và vì thế, cũng chịu nhiều nhất những giới hạn của bộ phim.
+## Chương một: đo bằng thời gian
 
-Nhưng có một điều mà cuốn sách này làm được, và mình muốn viết về nó: nó cho thấy rõ hơn bất kỳ phiên bản nào rằng *5 Centimet Trên Giây* là một câu chuyện về **khoảng cách**. Và mỗi chương đo khoảng cách ấy bằng một cách khác nhau.
+Chương "Hoa anh đào" giữ nguyên cốt truyện của phim. Takaki mười ba tuổi đi tàu lên Tochigi gặp Akari trước khi chuyển nhà xuống Kagoshima; tuyết rơi, tàu trễ hết chặng này đến chặng khác; lá thư cậu định đưa bị gió cuốn mất; gần nửa đêm cậu đến nơi, và Akari vẫn đợi.
 
-## Chương một: Đo bằng thời gian
+Điều cuốn sách thay đổi là cảm giác về thời lượng. Trên phim, Shinkai dồn sự chờ vào những hình ảnh: kim đồng hồ, bảng thông báo, cửa sổ đọng hơi nước. Trong sách, sự chờ trở thành dòng ý nghĩ của Takaki, lặp lại, quẩn quanh, tự trách, tự trấn an, rồi lại tự trách. Văn bản kéo dài đúng ở chỗ phim cắt nhanh. Người đọc phải ngồi trong đầu cậu bé suốt những giờ tàu dừng giữa đồng.
 
-Chương đầu tiên, *Hoa Anh Đào*. Takaki và Akari, hai đứa trẻ chuyển trường, trở thành bạn thân ở Tokyo. Rồi Akari chuyển đi Tochigi. Họ viết thư cho nhau. Và một ngày mùa đông, Takaki, mười ba tuổi, đi tàu hàng giờ đồng hồ để gặp cô.
+Đây là một lựa chọn có ý thức: khoảng cách ở chương này không tính bằng kilomet mà bằng phút. Một đứa trẻ mười ba tuổi không làm gì được với quãng đường, chỉ có thể chịu đựng thời gian. Và vì văn xuôi không có kim đồng hồ để chiếu lên màn hình, nó phải bắt người đọc trải qua thời gian ấy bằng chính độ dài của trang viết.
 
-Tuyết rơi. Đoàn tàu dừng lại giữa đường, hết lần này đến lần khác. Mỗi lần dừng là một khoảng chờ đợi không biết bao lâu. Takaki ngồi trên tàu, nhìn đồng hồ, nhìn tuyết, nghĩ về Akari đang chờ ở ga. Và lá thư mà cậu định đưa cho cô bị gió cuốn đi mất.
+## Chương hai: đo bằng không gian
 
-Trong chương này, khoảng cách giữa hai người được đo bằng **thời gian**. Từng phút trôi qua, từng giờ tàu trễ. Cuốn sách kéo dài những khoảng chờ ấy hơn bộ phim, cho ta ở trong đầu Takaki suốt những giờ ngồi trên tàu: sự lo lắng, sự bất lực, những suy nghĩ cứ quẩn quanh. Một khoảng cách mà một đứa trẻ mười ba tuổi không thể làm gì để rút ngắn, chỉ có thể chờ.
+Chương "Phi hành gia" chuyển sang Tanegashima và sang giọng của Kanae, cô bạn cùng lớp thích Takaki mà không dám nói. Ở chương này cuốn sách vượt bộ phim rõ nhất.
 
-Và khi Takaki đến nơi, rất muộn, Akari vẫn đợi. Họ ngồi bên bếp lò trong phòng chờ của nhà ga nhỏ, ăn hộp cơm cô làm. Rồi họ đi bộ dưới tuyết, đến một cây anh đào trụi lá. Và hôn nhau.
+Trên phim, Kanae là một nhân vật đẹp nhưng được nhìn từ ngoài vào nhiều. Trong sách, ta ở hẳn trong đầu cô: nỗi lo về tương lai sau tốt nghiệp, sự xấu hổ vì mãi không đứng được trên ván lướt sóng, cách cô đọc từng cử chỉ nhỏ của Takaki. Cô thấy cậu luôn nhìn ra xa, luôn gõ tin nhắn rồi không gửi, như thể cậu đang sống ở một nơi khác.
 
-## Chương hai: Đo bằng không gian
+Khoảng cách ở đây là không gian, nhưng một thứ không gian kỳ lạ. Takaki ngồi ngay cạnh Kanae. Quãng cách giữa họ bằng chiều rộng một chiếc ghế. Vậy mà nó lớn như quãng đường một tên lửa phải bay. Shinkai đặt những vật thể của bãi phóng Tanegashima làm thước đo: chiếc xe chở tên lửa bò ra bệ phóng chỉ năm kilomet một giờ, và tên lửa thì lao lên với tốc độ đủ thoát khỏi Trái Đất.
 
-Chương hai, *Phi Hành Gia*. Takaki, giờ là học sinh trung học, sống ở đảo Tanegashima, nơi có trung tâm phóng tên lửa. Và chương này được kể qua mắt **Kanae**, một cô bạn cùng lớp thích Takaki, nhưng không dám nói ra.
+Cảnh cao trào giống phim: ngày Kanae đứng được trên ván cũng là ngày tên lửa phóng lên trên đường về, và cô hiểu mình sẽ không nói. Trên phim, cảnh này đẹp đến nghẹt thở với vệt khói trắng xẻ đôi bầu trời. Trong sách, nó đau hơn, vì ta biết chính xác cô đã chuẩn bị những gì, và khoảnh khắc cô quyết định gác tất cả lại. Không ai từ chối cô cả. Takaki thậm chí không biết. Cô chỉ nhìn cách cậu ngước lên theo tên lửa và đọc được hướng nhìn ấy.
 
-Kanae thấy Takaki luôn nhìn ra xa. Luôn nhắn tin cho một ai đó mà không bao giờ gửi. Như thể cậu đang sống ở một nơi khác, không phải ở đây, không phải bên cạnh cô.
+Kanae là người duy nhất trong câu chuyện hiểu điều mình không thể có và buông nó ngay lúc ấy. Đặt cạnh Takaki, người sẽ mang một ký ức suốt mười mấy năm, cô là một tấm gương ngược: cùng một nỗi buồn, hai thời lượng rất khác nhau.
 
-Trong chương này, khoảng cách được đo bằng **không gian**. Những tên lửa ở Tanegashima, được phóng lên vũ trụ, đi những quãng đường không thể tưởng tượng, để tìm kiếm điều gì đó ở rất xa. Takaki cũng như vậy. Cậu đang ở trên đảo, nhưng tâm trí cậu ở một nơi rất xa, với một người không còn ở đó.
+## Chương ba: đo bằng tốc độ
 
-Và Kanae nhận ra rằng mình không bao giờ có thể với tới cậu. Không phải vì cậu xa. Mà vì cậu đang nhìn về một hướng khác.
+Chương cuối lấy tên cả cuốn sách, và cũng là nơi sách khác phim nhiều nhất về tỉ lệ. Phim gói chương ba trong vài phút cùng một bài hát. Sách kể những năm tháng của Takaki ở Tokyo: lập trình viên, kiệt sức, những mối quan hệ không đến đâu, cảm giác đánh mất một điều không gọi được tên. Ta cũng thấy Akari sắp kết hôn, tìm lại lá thư cũ cô chưa bao giờ gửi.
 
-Mình nghĩ đây là chương mà cuốn sách thể hiện tốt nhất. Giọng của Kanae trong sách rõ ràng hơn, đầy đặn hơn so với bộ phim. Ta hiểu cô không chỉ là một cô gái thầm thương. Cô là một người đang đối mặt với nỗi buồn đầu tiên trong đời: yêu một người mà người ấy không thể yêu lại mình, không phải vì mình không đủ tốt, mà vì trái tim họ đã thuộc về một nơi khác.
+Ở chương này khoảng cách được đo bằng tốc độ, và mọi con số đều nhỏ đến đau lòng. Năm centimet mỗi giây, vận tốc cánh hoa rơi mà Akari kể năm mười hai tuổi. Một centimet, khoảng cách trái tim gần thêm sau một nghìn tin nhắn, theo lời người bạn gái của Takaki khi chia tay anh. Takaki vẫn đang chuyển động, vẫn đi làm, vẫn sống, nhưng với một vận tốc quá chậm để tới được bất cứ đâu.
 
-## Chương ba: Đo bằng tốc độ
+## Phim có thể cho thấy, sách phải đặt tên
 
-Chương ba, *5 Centimet Trên Giây*. Takaki trưởng thành, sống ở Tokyo, làm lập trình viên. Công việc bận rộn. Một người bạn gái. Một cuộc sống bình thường. Và một sự trống rỗng mà cậu không thể gọi tên.
+Nhìn lại ba chương, có một điều đáng để ý: cuốn sách dày đặc những con số hơn bộ phim. Năm centimet mỗi giây, năm kilomet mỗi giờ, một centimet sau một nghìn tin nhắn, những mốc giờ tàu trễ. Shinkai nhắc lại chúng, đặt chúng ở những vị trí then chốt, gần như như một nhà khoa học ghi số đo.
 
-Có một chi tiết ở chương này mà mình nghĩ ai từng xem phim cũng nhớ. Người bạn gái của Takaki chia tay cậu, nói rằng họ có lẽ đã nhắn cho nhau cả nghìn tin, nhưng trái tim họ chỉ gần nhau thêm được chừng một centimet.
+Mình nghĩ đây là phản xạ của một đạo diễn bước sang văn chương. Trên phim, vận tốc là thứ ông có thể dựng: một cánh hoa rơi chậm, một đoàn tàu lướt qua nhanh, và người xem cảm nhận ngay. Trong sách, không có hình ảnh nào chuyển động. Muốn người đọc cảm thấy tốc độ, ông phải gọi tên nó. Những con số trở thành thứ thay thế cho ống kính.
 
-Trong chương này, khoảng cách được đo bằng **tốc độ**. Năm centimet mỗi giây, vận tốc của cánh hoa anh đào rơi. Một centimet sau một nghìn tin nhắn. Những con số nhỏ bé đến đau lòng. Takaki đang di chuyển, đang sống, nhưng với một tốc độ quá chậm để đến được bất cứ đâu.
+Cái giá của cách làm này cũng thấy rõ. Có những đoạn mô tả ánh sáng, tuyết, bầu trời dài và tỉ mỉ đến mức như đang cố vẽ lại từng khung hình bằng chữ. Một độc giả trên Goodreads chê ba chương rời rạc và việc đổi ngôi kể là hơi tham. Một bài khác nhận xét sách mỏng mà khó đọc nhanh. Những lời chê ấy không sai. Nhưng sự chậm của cuốn sách có một lý lẽ riêng: nó kể về một người sống quá chậm so với đời mình. Một bài review tiếng Việt viết rằng chính sự chậm và nỗi buồn phảng phất trong câu chữ khiến câu chuyện gần với đời thường hơn. Một cuốn sách đọc vèo về Takaki sẽ là một sự phản bội nhỏ với nhân vật.
 
-Cuốn sách kể chương này dài hơn bộ phim nhiều. Bộ phim gói nó vào vài phút, với một bài hát. Cuốn sách cho ta thấy những năm tháng của Takaki: sự kiệt sức trong công việc, những mối quan hệ không đến đâu, cảm giác rằng mình đã đánh mất một điều gì đó mà không biết là gì. Và nó cho ta thấy cả Akari, giờ sắp kết hôn, tìm lại một lá thư cũ mà cô chưa bao giờ gửi.
+## Thứ bài hát từng làm
 
-## Những con số
+Ở bộ phim, phần cao trào chương ba được kể gần như hoàn toàn bằng bài "One More Time, One More Chance" của Masayoshi Yamazaki, như một video ca nhạc. Nhiều người coi đó là chỗ yếu của phim, nhiều người lại thấy nó là cách duy nhất để gói mười năm vào năm phút.
 
-Mình để ý rằng *5 Centimet Trên Giây*, cả phim lẫn sách, đầy những con số. Và gần như tất cả đều là con số về tốc độ.
+Cuốn sách không có bài hát. Và đây có lẽ là lý do cụ thể nhất khiến chương ba dài ra. Không có âm nhạc gánh cảm xúc, Shinkai phải tự viết ra những điều Yamazaki đã hát thay: sự trống rỗng, cái mệt, thói quen tìm một gương mặt ở mọi góc phố. So sánh hai bản ở đúng điểm này cho thấy một điều thú vị về hai loại hình. Bài hát nén mười năm lại bằng cảm xúc. Văn xuôi phải trải mười năm ra bằng sự kiện. Không bên nào kể đủ. Đặt cạnh nhau, chúng mới thành một chương trọn vẹn.
 
-Năm centimet mỗi giây: tốc độ cánh hoa anh đào rơi, điều mà Akari kể cho Takaki nghe năm mười hai tuổi. Năm kilomet mỗi giờ: tốc độ mà chiếc xe chở tên lửa ở Tanegashima bò trên đường đến bệ phóng, chậm đến mức Kanae có thể đi bộ song song với nó. Và rồi chính tên lửa, phóng lên với tốc độ đủ để thoát khỏi lực hút của Trái Đất. Một centimet sau một nghìn tin nhắn.
+## Người kể chuyện năm 2007
 
-Mình nghĩ Shinkai dùng những con số này như một cách đo cảm xúc. Mỗi nhân vật di chuyển với một tốc độ khác nhau. Akari, như cánh hoa, rơi nhẹ nhàng, chậm rãi, nhưng cuối cùng chạm đất và nằm yên. Kanae, như chiếc xe chở tên lửa, đi rất chậm bên cạnh một thứ sẽ bay đi rất xa. Và Takaki, như chính tên lửa, muốn thoát ra, muốn đi đến một nơi rất xa, mà không biết nơi ấy là đâu.
+Để đọc cuốn sách cho đúng, cần nhớ Shinkai là ai vào thời điểm viết nó. Ông chưa phải đạo diễn của những bộ phim phòng vé. *Tiếng Gọi Từ Vì Sao Xa* (2002) được làm gần như một mình trên máy tính cá nhân. *Bên Kia Mây Trời Là Nơi Hẹn Ước* (2004) là phim dài đầu tiên. *5 Centimet Trên Giây* là phim thứ ba, và là phim đầu tiên không có yếu tố khoa học viễn tưởng hay siêu nhiên, chỉ có những người bình thường bị thời gian tách ra.
 
-Trong sách, những con số ấy được nhắc lại nhiều hơn phim, và mình nghĩ đó là một trong những điều Shinkai làm có chủ đích nhất khi viết. Bộ phim có thể cho ta *thấy* tốc độ. Cuốn sách phải *đặt tên* cho nó.
+Cuốn tiểu thuyết vì thế mang dấu vết của một người đang học nghề mới. Có chỗ vụng, có chỗ thừa. Nhưng cũng có một sự cẩn trọng, một mong muốn kể lại cho đúng, như thể một lần trên màn ảnh chưa đủ để ông nói hết điều mình muốn nói. Văn của Shinkai về sau, ở *Khu Vườn Ngôn Từ* hay *Your Name.*, sẽ chín chắn hơn nhiều. Nhưng muốn thấy ông học cách chuyển hình ảnh thành câu chữ, đây là cuốn sách để nhìn vào.
 
-## Kanae và chiếc tên lửa
+## Ba cây thước, một sân ga
 
-Mình muốn quay lại với chương hai, vì mình nghĩ đó là chương hay nhất của cuốn sách, và là chương mà việc chuyển thành chữ làm được nhiều nhất.
+Thời gian, không gian, tốc độ: ba cách đo khoảng cách giữa hai người, ba chương, ba giọng. Điều cuối cùng cuốn sách cho thấy là không cây thước nào đo được thứ thật sự giữ Takaki lại. Không phải những giờ tàu trễ, không phải quãng biển giữa Tanegashima và Tochigi, không phải vận tốc của hoa. Mà là việc một phần trong anh đã quyết định ở lại một sân ga nhỏ phủ tuyết năm mười ba tuổi.
 
-Có một cảnh mà Kanae quyết định sẽ nói ra tình cảm của mình với Takaki. Cô đã chờ rất lâu. Cô đã tập lướt sóng suốt nhiều tháng mà không đứng được trên ván, và cuối cùng hôm ấy cô đứng được. Cô coi đó là một dấu hiệu. Hôm nay cô sẽ nói.
-
-Và rồi, trên đường về, tên lửa được phóng lên. Một vệt sáng xé ngang bầu trời đêm, đi lên mãi, lên mãi, cho đến khi biến mất. Takaki nhìn nó. Kanae nhìn Takaki nhìn nó. Và cô hiểu.
-
-Cô không nói. Cô khóc, và không nói.
-
-Trong phim, cảnh này đẹp đến nghẹt thở: một vệt khói trắng chia đôi bầu trời tím, nhạc nền dâng lên. Trong sách, nó đau hơn. Vì ta ở trong đầu Kanae, ta biết chính xác những gì cô đã chuẩn bị để nói, những gì cô hy vọng, và khoảnh khắc mà cô quyết định để tất cả lại. Không phải vì Takaki từ chối cô. Cậu thậm chí không biết. Mà vì cô nhìn thấy, trong cách cậu ngước nhìn chiếc tên lửa, rằng cậu đang ở một nơi mà cô không thể đến.
-
-Mình nghĩ Kanae là nhân vật trưởng thành nhất trong cả câu chuyện. Cô là người duy nhất hiểu được điều mình không thể có, và chọn buông tay ngay lúc ấy, thay vì để nó kéo dài nhiều năm như Takaki.
-
-## Một bài hát
-
-Chương ba của bộ phim gắn liền với một bài hát: *One More Time, One More Chance* của Yamazaki Masayoshi. Bài hát ra đời từ năm 1997, mười năm trước bộ phim, nhưng Shinkai dùng nó cho cả đoạn cao trào cuối, khi những hình ảnh của Takaki và Akari ở tuổi trưởng thành lướt qua nhau.
-
-Rất nhiều người nói rằng chương ba của phim thật ra là một video âm nhạc dài. Và mình nghĩ điều đó đúng. Shinkai kể gần như toàn bộ chương ba bằng hình ảnh và bài hát, không cần lời thoại.
-
-Cuốn sách không có bài hát ấy. Và đó có lẽ là lý do vì sao chương ba trong sách dài hơn nhiều. Không có âm nhạc để gánh cảm xúc, Shinkai phải viết ra những gì bài hát đã nói thay ông: sự trống rỗng, sự mệt mỏi, cảm giác tìm kiếm một người ở mọi góc phố mà không bao giờ thấy. Theo mình, đây là phần mà sách và phim bổ sung cho nhau rõ nhất. Phim có bài hát. Sách có những năm tháng mà bài hát chỉ có thể gói trong năm phút.
-
-## Shinkai trước khi nổi tiếng
-
-Mình nghĩ để hiểu *5 Centimet Trên Giây*, cả phim lẫn sách, cần nhớ Shinkai là ai vào năm 2007.
-
-Ông chưa phải đạo diễn của những bộ phim phòng vé. Năm 2002, ông làm *Tiếng Gọi Từ Vì Sao Xa* gần như một mình, trên một chiếc máy tính cá nhân. Năm 2004, *Bên Kia Mây Trời Là Nơi Hẹn Ước* là bộ phim dài đầu tiên của ông, với một ê-kíp nhỏ. Và *5 Centimet Trên Giây* là bộ phim thứ ba, một bộ phim dài hơn một tiếng, chia làm ba chương, không có siêu nhiên, không có khoa học viễn tưởng, chỉ có những con người bình thường bị chia cắt.
-
-Cuốn tiểu thuyết là lần đầu tiên Shinkai viết văn xuôi. Và mình nghĩ ta có thể cảm nhận được điều đó: một người quen làm việc một mình với hình ảnh, giờ phải học cách làm việc với chữ. Có những đoạn vụng. Có những đoạn quá dài. Nhưng cũng có một sự cẩn thận, một sự nghiêm túc, của người đang cố gắng làm một điều mới cho đúng.
-
-## Một cuốn sách bị chê
-
-Không phải ai cũng thích cuốn sách này. Một độc giả trên Goodreads cho rằng dù có nhân vật xuyên suốt là Takaki, ba câu chuyện nhỏ vẫn rời rạc, và việc dùng nhiều ngôi kể trong một khoảng thời gian dài là hơi tham lam. Một bài review khác nhận xét rằng sách tuy rất ngắn nhưng lại khá khó để đọc nhanh.
-
-Mình hiểu những lời chê ấy. Shinkai, khi viết cuốn tiểu thuyết đầu tiên, viết như một đạo diễn. Những đoạn mô tả ánh sáng, tuyết, bầu trời, dài và tỉ mỉ, như thể ông đang cố gắng tái tạo từng khung hình bằng chữ. Có những lúc nó đẹp. Có những lúc nó chậm.
-
-Nhưng mình nghĩ chính sự "chậm" ấy là điều phù hợp với câu chuyện. Một bài review tiếng Việt viết rằng chính sự chậm và nỗi buồn phảng phất trong từng câu chữ làm câu chuyện trở nên đời thường và gần gũi hơn. Mình đồng ý. *5 Centimet Trên Giây* là câu chuyện về một người sống quá chậm so với cuộc đời. Một cuốn sách kể nhanh về nó sẽ là một sự phản bội.
-
-## Ba phiên bản
-
-Giờ mình đã đọc cả ba phiên bản: bộ phim, cuốn sách của Shinkai, và *One More Side* của Kanoh Arata. Và mình nghĩ mỗi phiên bản có một vai trò.
-
-Bộ phim là phiên bản của **khoảng trống**. Nó không giải thích. Nó để ta tự lấp đầy.
-
-Cuốn sách của Shinkai là phiên bản của **người tạo ra**. Nó cho ta thấy những gì Shinkai nghĩ khi làm bộ phim, những suy nghĩ của nhân vật mà ông không thể đưa lên màn ảnh.
-
-*One More Side* là phiên bản của **người đọc**. Kanoh Arata, như một người đã xem bộ phim và không thoát được khỏi nó, viết những gì mà ông, và có lẽ cả chúng ta, đã tưởng tượng.
-
-Ba cách kể. Ba cách đo khoảng cách giữa hai người. Và cả ba đều đi đến cùng một sân ga, cùng một đường ray, cùng một đoàn tàu chạy ngang.
-
-## Lời kết
-
-Chín điểm. *5 Centimet Trên Giây* không phải cuốn tiểu thuyết hay nhất của Shinkai. Văn của ông sau này, ở *Khu Vườn Ngôn Từ*, ở *Your Name.*, sẽ chín chắn hơn nhiều. Nhưng nó là cuốn đầu tiên. Và nó có một sự chân thành mà chỉ cuốn sách đầu tiên mới có: một đạo diễn trẻ, vừa làm xong một bộ phim về những người không thể đến được với nhau, ngồi xuống và kể lại nó một lần nữa, vì một lần dường như chưa đủ.
-
-Thời gian. Không gian. Tốc độ. Ba cách đo khoảng cách. Và ở cuối cả ba, một điều mà không thước đo nào đo được: một người đã ở lại năm mười ba tuổi, trên một sân ga nhỏ phủ tuyết, và không bao giờ hoàn toàn rời đi.
+Bộ phim để điều ấy trong khoảng lặng. Cuốn sách, vì là chữ, phải vòng quanh nó bằng những con số, và chính việc nó không thể gọi đúng tên điều cốt lõi cho thấy điều đó nằm sâu đến đâu.
 
 ---
 

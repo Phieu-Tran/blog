@@ -1,112 +1,77 @@
 ---
 title: "Alice in Borderland | 今際の国のアリス Thế Giới Không Lối Thoát | Trò Chơi Của Những Người Không Muốn Sống"
 description: "Phân tích — Shinsuke Sato, Haro Aso, Netflix, 2020 – 2025"
-tags: ["Review", "TV Series", "Thriller"]
+tags: ["Analysis", "TV Series", "Thriller"]
 related_media: ["films:alice-in-borderland"]
 date: 2026-11-17
 ---
 ![Poster Alice in Borderland](https://image.tmdb.org/t/p/w500/bzShjJFw01GlZrDsKJAeLSPmWIS.jpg)
 *Alice in Borderland (2020 – 2025) — đạo diễn Shinsuke Sato, dựa trên manga của Haro Aso, Netflix.*
 
-> [!warning] Bài viết có tiết lộ bản chất của thế giới Borderland ở cuối mùa hai.
+> [!warning] Spoilers
+> Bài viết bàn về bản chất của thế giới Borderland được tiết lộ ở cuối mùa hai.
 
-## Shibuya vắng tanh
+Phim về trò chơi tử thần thường hỏi cùng một câu: ai sẽ sống sót? Từ *Battle Royale* đến *Squid Game*, sức hút của thể loại nằm ở sự sàng lọc: một nhóm người bị ném vào luật chơi tàn nhẫn, và ta theo dõi xem ai đủ khỏe, đủ khôn, đủ tàn nhẫn để đi đến cuối.
 
-*Alice in Borderland* mở đầu ở giao lộ Shibuya, Tokyo.
+*Alice in Borderland* mượn nguyên bộ khung ấy nhưng hỏi một câu khác. Câu hỏi của nó không phải "bạn có sống sót được không", mà là "bạn có *muốn* sống không". Và đến cuối mùa hai, khi thế giới Borderland lộ ra bản chất, ta hiểu rằng câu hỏi thứ hai mới là luật chơi thật sự từ đầu.
 
-Đó là giao lộ đông đúc nhất thế giới, nơi mỗi lần đèn xanh bật lên, hàng nghìn người đi bộ băng qua từ mọi hướng. Arisu, một thanh niên thất nghiệp, nghiện trò chơi điện tử, đứng ở đó cùng hai người bạn thân, Karube và Chota. Họ đùa nghịch, chạy qua đường, bị cảnh sát đuổi. Họ trốn vào nhà vệ sinh ở ga tàu.
+## Một thành phố trống không
 
-Và khi họ bước ra, Shibuya **trống rỗng**.
+Phim mở ở giao lộ Shibuya, nơi đông người nhất Tokyo. Arisu, một thanh niên thất nghiệp mê trò chơi điện tử, đùa nghịch với hai người bạn thân Karube và Chota, bị cảnh sát đuổi, trốn vào nhà vệ sinh ga tàu. Khi họ bước ra, Shibuya trống trơn. Không người, không xe, không tiếng động, màn hình quảng cáo tắt ngúm.
 
-Không một bóng người. Không xe cộ. Không tiếng động. Những màn hình quảng cáo khổng lồ tắt ngúm. Điện thoại không có sóng. Cả thành phố Tokyo, ba mươi bảy triệu người, biến mất. Chỉ còn lại ba người họ.
+Shinsuke Sato quay những cảnh này trên một trường quay dựng lại kết hợp kỹ xảo, và chúng trông thật đến rợn người. Nhưng sức nặng của hình ảnh không chỉ đến từ kỹ thuật. Shibuya trống là hiện thực hóa của một cảm giác mà ba nhân vật đã mang từ trước: đứng giữa đám đông đông nhất thế giới mà vẫn thấy không có ai ở đó. Arisu không có việc, không có hướng đi, bị gia đình so sánh với một người anh em thành đạt hơn. Karube vừa mất việc. Chota mang những vết thương từ chính gia đình mình. Thế giới không biến mất với họ một cách đột ngột. Nó chỉ trở nên trung thực về những gì họ vẫn cảm thấy.
 
-Mình nghĩ đó là một trong những cảnh mở đầu đáng nhớ nhất của phim truyền hình gần đây. Shinsuke Sato quay những cảnh Shibuya trống rỗng ấy trên một trường quay được dựng lại, với kỹ xảo, nhưng chúng trông thật đến mức rợn người. Thành phố đông đúc nhất thế giới, giờ là một nghĩa địa không có xác chết.
+## Thị thực: sống bằng thời gian vay mượn
 
-## Những lá bài
+Luật cơ bản của Borderland rất đáng để ý. Muốn sống, người chơi phải thắng các trò chơi để nhận thị thực, một số ngày được phép tồn tại. Hết hạn mà không chơi tiếp, một tia laser từ trời bắn xuống.
 
-Rồi đêm xuống, một màn hình bật sáng trên một tòa nhà. Một thông báo: trò chơi sắp bắt đầu.
+Hình ảnh "thị thực" ấy là một ẩn dụ khá sắc về đời sống của những người trẻ mà phim nói tới. Không ai trong Borderland *được* sống; người ta chỉ được *gia hạn*. Sự tồn tại trở thành một khoản thời gian thuê ngắn hạn, phải liên tục kiếm lại bằng những thử thách mà người chơi không chọn và không hiểu ai đặt ra. Ai từng sống bằng hợp đồng ngắn hạn, bằng những đợt thi cử nối tiếp nhau, bằng cảm giác phải chứng minh mình liên tục để được giữ chỗ, đều nhận ra cấu trúc này. Borderland không phải thế giới khác. Nó là thế giới này, với mọi lớp lót được lột ra.
 
-Arisu và các bạn bước vào một tòa nhà, nơi một chiếc điện thoại đưa ra luật chơi. Họ phải vượt qua một thử thách. Nếu thắng, họ được trao một **thị thực** (visa), cho phép họ được sống thêm một số ngày nhất định. Khi thị thực hết hạn, nếu không chơi một trò chơi mới, một tia laser từ trên trời sẽ bắn xuống, giết họ.
+## Bốn chất bài, bốn cách tồn tại
 
-Mỗi trò chơi được đánh dấu bằng một lá bài. Và chất của lá bài cho biết loại thử thách:
+Mỗi trò chơi được đánh dấu bằng một lá bài. Con số từ hai đến mười chỉ độ khó, còn chất bài chỉ loại thử thách. Bích là thể lực. Rô là trí tuệ. Chuồn là hợp tác. Và Cơ, đáng sợ nhất, là tâm lý: trò chơi của lòng tin và sự phản bội.
 
-**Bích** là trò chơi thể lực: chạy, nhảy, sống sót trước những mối nguy hiểm vật lý.
+Bốn chất bài ấy giống một bảng phân loại về những gì một xã hội đòi hỏi ở con người. Phải đủ khỏe. Phải đủ thông minh. Phải biết làm việc nhóm. Và đến cuối cùng, phải sẵn sàng đánh đổi người khác để giữ chỗ của mình. Phim gần như xếp hạng chúng: những trò Bích và Rô tàn khốc nhưng "sạch", vì kẻ thù là luật chơi. Những trò Cơ thì bẩn, vì kẻ thù là người mình thương.
 
-**Rô** là trò chơi trí tuệ: giải đố, tính toán, logic.
+Trò bảy Cơ ở mùa một là minh chứng rõ nhất. Một khu vườn bách thảo, một trò trốn tìm, một người đeo vòng cổ làm "sói" phải chạm được vào "cừu" trước khi hết giờ, và chỉ một người được sống. Ba người bạn thân nhất bước vào. Karube và Chota chọn hy sinh để Arisu sống. Đây là tập phim tàn nhẫn nhất của bộ phim, và nó tàn nhẫn không phải vì máu mà vì logic: trò chơi biến chính tình bạn thành cơ chế giết người. Càng thương nhau, càng phải trả giá.
 
-**Chuồn** là trò chơi đồng đội: phải hợp tác với người khác để thắng.
+Một bài review tiếng Việt nhận xét Arisu ban đầu là người vô dụng trước khi trưởng thành. Nhưng điều tập phim ấy làm với cậu không hẳn là sự trưởng thành. Nó là một món nợ. Arisu không chọn sống. Cậu bị buộc phải sống, vì hai người khác đã chết cho cậu. Phần còn lại của bộ phim là quá trình cậu học cách biến món nợ ấy thành một lý do.
 
-**Cơ** là trò chơi tâm lý, và là thứ đáng sợ nhất: trò chơi của sự phản bội. Để thắng, bạn phải lừa dối, phản bội, hoặc hy sinh những người mà bạn quan tâm.
+## Hai người không muốn sống
 
-Và con số trên lá bài, từ hai đến mười, cho biết độ khó.
+Sau cái chết của hai người bạn, Arisu nằm xuống chờ thị thực hết hạn. Và cậu gặp Usagi, một cô gái leo núi sống một mình trong thế giới này. Cha cô, một nhà leo núi, đã chết sau khi bị truyền thông bôi nhọ, và chính cô cũng từng muốn chết.
 
-## Trò chơi trốn tìm
+Cặp đôi này là trung tâm cảm xúc của phim, và một bài review tiếng Việt khen rằng tình cảm của họ được dựng hợp lý hơn nhiều phim cùng thể loại. Mình nghĩ sự hợp lý ấy đến từ việc phim không bắt họ yêu nhau để có động lực sống. Họ trở thành bạn đồng hành, rồi người tin nhau, rồi dần dần, lý do để người kia tiếp tục. Hai người cùng thiếu ý chí sống, và mỗi người tìm thấy nó không trong bản thân mà trong người kia.
 
-Có một tập ở mùa một mà mình nghĩ là tập phim truyền hình tàn nhẫn nhất mình từng xem, và nó là lý do *Alice in Borderland* khác hẳn những bộ phim sinh tồn khác.
+Usagi cũng mang một ý nghĩa hình ảnh rõ ràng. Cô sống bằng leo trèo: bám vào tường, nhảy giữa các mái nhà của một Tokyo trống rỗng. Tao Tsuchiya diễn những cảnh ấy với một sự nhẹ nhõm thể chất hiếm thấy. Giữa một thế giới mà mặt đất là nơi người ta chết, cô là người duy nhất chọn đi lên.
 
-Arisu, Karube và Chota bước vào một trò chơi bảy Cơ. Một khu vườn bách thảo. Luật chơi: một người phải đeo một chiếc vòng cổ, và trở thành "con sói". Những người còn lại là "con cừu". Con sói phải tìm và chạm vào một con cừu trước khi hết giờ, nếu không vòng cổ sẽ phát nổ. Và chỉ có một người được sống sót.
+## Alice và xứ sở của giây phút cuối cùng
 
-Ba người bạn thân nhất. Và chỉ một người được sống.
+Tên tiếng Nhật của phim là *Imawa no Kuni no Alice*. Arisu là cách đọc của Alice; Usagi nghĩa là con thỏ, như con thỏ trắng dẫn Alice xuống hang. Chishiya với nụ cười khó đoán gợi con mèo Cheshire. Có một thủ lĩnh điên loạn được gọi là Hatter. Và những lá bài, vua, hoàng hậu, như đội lính bài trong truyện của Lewis Carroll.
 
-Mình không muốn kể chi tiết những gì xảy ra trong tập ấy. Chỉ nói rằng Karube và Chota, hai người đã cùng Arisu bước vào thế giới này, chọn hy sinh. Họ chọn để Arisu sống. Và Arisu, chàng trai vô dụng, chưa từng làm được gì có ý nghĩa trong cuộc đời, phải sống với điều ấy.
+Sự tri ân này không chỉ là trang trí. Trong *Alice ở xứ sở diệu kỳ*, cô bé rơi xuống một thế giới phi lý, nơi luật lệ không có nghĩa, và cuối cùng tỉnh dậy để biết đó là một giấc mơ. *Alice in Borderland* giữ đúng cấu trúc ấy, chỉ thay giấc mơ bằng một thứ nặng nề hơn. Chữ *imawa* trong tiếng Nhật chỉ khoảnh khắc ngay trước khi chết. Xứ sở của Alice ở đây là xứ sở của giây phút cuối cùng.
 
-Một bài review tiếng Việt nhận xét rằng Arisu ban đầu tỏ ra là một người vô dụng, trước khi trưởng thành. Mình nghĩ tập phim ấy là nơi sự trưởng thành bắt đầu, theo cách đau đớn nhất. Arisu không chọn trở thành người hùng. Cậu bị ép phải sống, vì những người khác đã chết cho cậu.
+## Hoàng hậu Cơ và trò chơi cuối
 
-## Usagi
+Mùa hai đưa người chơi vào những lá bài mặt người: J, Q, K. Lần này đối thủ là các "công dân" của Borderland, những người đã chọn ở lại. Có Vua Bích, một tay súng lang thang khắp Tokyo bắn bất cứ ai. Có Jack Cơ, nơi người chơi bị nhốt trong nhà tù và phải đoán chất bài trên vòng cổ của chính mình, thứ chỉ người khác nhìn thấy: một trò chơi mà sự thật về bản thân hoàn toàn nằm trong tay người khác.
 
-Sau cái chết của hai người bạn, Arisu muốn chết. Cậu nằm trên mặt đất, chờ thị thực hết hạn.
+Và cuối cùng là Hoàng hậu Cơ, trò chơi không có súng hay bom, chỉ có một ván croquet và một cuộc trò chuyện. Mira, Hoàng hậu Cơ, nói với Arisu rằng Borderland là ảo giác, rằng cậu đang nằm trong một bệnh viện tâm thần, rằng những người bạn của cậu chưa từng tồn tại.
 
-Và rồi cậu gặp **Usagi**. Một cô gái leo núi, sống một mình trong thế giới này, sinh tồn bằng cách leo trèo, ẩn nấp, và chơi những trò chơi một mình. Cha của Usagi là một nhà leo núi nổi tiếng, bị truyền thông vu khống, và đã tự tử trên núi. Usagi cũng từng muốn chết.
+Đây là trò chơi tâm lý tối thượng, vì nó không đe dọa mạng sống của Arisu. Nó đe dọa *lý do* cậu sống. Nếu Karube và Chota không có thật, nếu Usagi không có thật, thì món nợ cũng không có thật, và không còn gì giữ cậu lại. Để thắng, Arisu phải tin vào những người mình yêu mà không có bằng chứng nào cả.
 
-Hai người không muốn sống, gặp nhau trong một thế giới đòi hỏi họ phải chiến đấu để sống.
+## Sự thật, và câu hỏi thật
 
-Một bài review tiếng Việt khen rằng quá trình hình thành tình cảm giữa Arisu và Usagi được trình bày hợp lý hơn nhiều phim cùng thể loại. Mình đồng ý. Họ không yêu nhau ngay. Họ trở thành bạn đồng hành, rồi người tin tưởng nhau, rồi lý do để nhau tiếp tục sống. Và Tao Tsuchiya, người đóng Usagi, với những cảnh leo trèo, bay nhảy giữa những tòa nhà trống rỗng của Tokyo, là một trong những lý do bộ phim đáng xem.
+Cuối mùa hai, bản chất của Borderland được tiết lộ. Ngày Arisu đứng ở Shibuya, một mảnh thiên thạch đã rơi xuống Tokyo. Những người chơi đều là những người đang lơ lửng giữa sống và chết trong những phút sau vụ va chạm, khi tim họ ngừng đập. Ai thắng trò chơi cuối và chọn sống thì tỉnh dậy trong bệnh viện. Ai chọn ở lại thành công dân của Borderland, tức là đã chọn chết.
 
-## Wonderland
+Tiết lộ này nhìn lại toàn bộ bộ phim theo một góc khác. Mọi trò chơi, hóa ra, đều là một cách hỏi cùng một câu. Bài trên Centrix đặt vấn đề: chạy trốn hay đối mặt. Đúng thế, nhưng mình nghĩ nó còn đơn giản hơn. Những người tỉnh dậy là những người tìm được một lý do để quay về một thế giới vẫn đầy nỗi đau, vẫn vô nghĩa, vẫn không cho họ việc làm hay sự công nhận. Và lý do ấy gần như luôn là một người khác. Arisu có Usagi. Kuina, cô gái chuyển giới bị gia đình chối bỏ, có những người bạn đã cùng cô đi qua các trò chơi. Ngay cả Chishiya, bác sĩ trẻ lạnh lùng thờ ơ với cái chết, cũng phải tìm thấy một sợi dây nào đó trước khi trở về.
 
-Tên tiếng Nhật của bộ phim là *Imawa no Kuni no Alice*: Alice ở xứ sở của *Imawa*. Và đó là một trò chơi chữ, một sự tri ân trực tiếp đến *Alice ở xứ sở diệu kỳ* của Lewis Carroll.
+Vì vậy cái kết với Arisu tỉnh dậy trong bệnh viện, thấy Usagi ở giường bên cạnh, không nhớ gì, chỉ còn một cảm giác mơ hồ rằng mình từng biết cô, là cái kết đúng. Ký ức về trò chơi bị xóa, nhưng thứ mà trò chơi tìm ra thì còn: một người đã cho cậu lý do để sống.
 
-Arisu, trong tiếng Nhật, là cách đọc của Alice. Usagi nghĩa là **con thỏ**, như con thỏ trắng mà Alice đi theo xuống hang. Chishiya, nhân vật bí ẩn với nụ cười khó đoán, là con mèo Cheshire. Có một nhân vật được gọi là Hatter, người thủ lĩnh điên loạn của một cộng đồng tên Bãi Biển. Và những lá bài: Nữ hoàng Cơ, Vua Bích, như trong cuốn sách của Carroll, nơi những lá bài là những người lính và những vị vua.
+## Sau trò chơi
 
-Mình thích sự tri ân này, vì nó cho ta một cách đọc về thế giới Borderland. Trong *Alice ở xứ sở diệu kỳ*, Alice rơi xuống một thế giới phi lý, nơi những luật lệ không có ý nghĩa, và cô phải tìm cách thoát ra. Và cuối cùng, cô tỉnh dậy, và nhận ra đó chỉ là một giấc mơ.
+*Alice in Borderland* có những điểm yếu thật. Wikipedia tiếng Việt ghi nhận có ý kiến trái chiều về mạch phim ở nửa sau; Moveek thấy mùa đầu "chưa đã ghiền". Có những tập dàn trải, có những trò chơi mà logic không chặt. Mùa ba năm 2025 với lá Joker mở rộng thế giới thêm, nhưng câu chuyện về Arisu, theo mình, đã hoàn chỉnh ở cuối mùa hai.
 
-## Mùa hai: Những lá bài mặt người
-
-Mùa một của *Alice in Borderland* kết thúc khi Arisu và những người còn sống thu thập đủ tất cả những lá bài số. Và một thông báo mới xuất hiện: giờ là lúc chơi với **những lá bài mặt người**. Những lá J, Q, K. Và lần này, những người tổ chức trò chơi sẽ chơi.
-
-Mùa hai, năm 2022, là một chuỗi những trò chơi đối đầu với những "công dân" của Borderland, những người đã chọn ở lại thế giới này, đã trở thành một phần của nó. Có Vua Bích, một tay súng bắn tỉa đi lang thang khắp Tokyo, bắn bất cứ ai. Có trò chơi của Jack Cơ, nơi những người chơi bị nhốt trong một nhà tù, và phải đoán chất bài trên vòng cổ của chính mình, thứ mà chỉ người khác nhìn thấy được. Một trò chơi về niềm tin, nơi mỗi lời nói đều có thể là lời nói dối.
-
-Và cuối cùng là Nữ hoàng Cơ. Một trò chơi không có súng, không có bom. Chỉ là một ván bài croquet, và một cuộc trò chuyện. Nữ hoàng Cơ nói với Arisu rằng thế giới Borderland là ảo giác. Rằng Arisu đang ở trong một bệnh viện tâm thần. Rằng những người bạn của cậu chưa bao giờ tồn tại.
-
-Đó là trò chơi tâm lý cuối cùng. Phá vỡ niềm tin của Arisu vào chính thực tại.
-
-## Sự thật
-
-Và rồi, ở cuối mùa hai, sự thật được tiết lộ. Mình sẽ nói ra, vì nó là chìa khóa của cả bộ phim.
-
-Vào cái ngày Arisu và các bạn đứng ở Shibuya, một mảnh thiên thạch đã rơi xuống Tokyo. Hàng nghìn người chết hoặc bị thương nặng. Arisu, Usagi, và tất cả những người chơi trong Borderland, đều là những người đang nằm giữa sự sống và cái chết trong những phút sau vụ va chạm. Tim họ đã ngừng đập. Borderland là nơi linh hồn họ đi đến, trong khoảnh khắc lơ lửng ấy.
-
-Những người thắng trò chơi cuối cùng, và chọn sống, tỉnh dậy trong bệnh viện. Những người chọn ở lại, trở thành những công dân của Borderland, đã chọn cái chết.
-
-*Imawa* trong tiếng Nhật nghĩa là "giây phút cuối cùng trước khi chết". Alice ở xứ sở của giây phút cuối cùng.
-
-## Trò chơi của những người không muốn sống
-
-Và mình nghĩ đó là ý nghĩa thật sự của *Alice in Borderland*. Bài viết trên Centrix đặt câu hỏi: *"Chạy trốn hay đối mặt?"* Một bài review tiếng Việt khác cho rằng ý nghĩa của phim nằm ở việc Arisu nhận ra giá trị cuộc sống qua những trải nghiệm sống chết.
-
-Hãy nghĩ về những người chơi trong Borderland. Arisu, một chàng trai thất nghiệp, sống trong bóng của người anh trai thành đạt, không có mục đích, chỉ chơi trò chơi điện tử. Usagi, một cô gái mất cha, cô đơn, muốn chết. Chishiya, một bác sĩ trẻ lạnh lùng, thờ ơ với cái chết của người khác. Kuina, một cô gái chuyển giới bị gia đình từ chối. Những người không biết vì sao mình đang sống.
-
-Và Borderland đặt cho họ đúng một câu hỏi, lặp đi lặp lại, qua mỗi trò chơi: **Bạn có muốn sống không?**
-
-Không phải "bạn có thể sống sót không". Mà là "bạn có *muốn* không". Mỗi trò chơi là một lựa chọn. Và ở cuối cùng, khi được hỏi có muốn trở về thế giới thật, với tất cả nỗi đau, sự thất vọng, sự vô nghĩa của nó, hay ở lại một thế giới không có gì ngoài trò chơi, những người tỉnh dậy là những người đã tìm thấy một lý do để sống. Thường là một người khác.
-
-## Lời kết
-
-Chín điểm. *Alice in Borderland* trở thành một trong những bộ phim không phải tiếng Anh được xem nhiều nhất trên Netflix. Wikipedia tiếng Việt ghi nhận nó nhận được nhiều phản hồi tích cực về hiệu ứng, hình ảnh, diễn xuất, nhưng cũng có ý kiến trái chiều về mạch phim ở nửa sau. Bài trên Moveek thì đánh giá mùa đầu "chưa đã ghiền". Mình hiểu những lời chê ấy. Có những tập kéo dài, có những trò chơi mà logic không chặt chẽ.
-
-Nhưng mình chấm chín vì một lý do: dưới lớp vỏ của một bộ phim sinh tồn đẫm máu, *Alice in Borderland* là một câu chuyện về việc tìm lại lý do để sống. Và nó kể câu chuyện ấy cho đúng những người cần nghe nhất: những người trẻ đang lạc lối, không biết mình muốn gì, đứng giữa giao lộ Shibuya đông đúc mà vẫn cảm thấy một mình.
-
-Năm 2025, mùa thứ ba ra mắt, với lá bài Joker. Nhưng với mình, câu chuyện đã kết thúc ở cuối mùa hai, khi Arisu tỉnh dậy trong bệnh viện, nhìn thấy Usagi ở giường bên cạnh, và không nhớ gì cả. Chỉ có một cảm giác mơ hồ rằng mình đã từng biết cô ở đâu đó.
+Điều đáng giữ lại của bộ phim là nó lấy một thể loại vốn nổi tiếng vì sự tàn bạo và dùng nó để nói về một thứ rất lặng lẽ: tình trạng của những người trẻ không biết vì sao mình sống. Trò chơi tử thần ở đây không sàng lọc kẻ mạnh. Nó sàng lọc những người, giữa mọi lý do để buông tay, vẫn tìm thấy một bàn tay để nắm.
 
 ---
 

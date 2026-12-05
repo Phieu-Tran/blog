@@ -1,7 +1,7 @@
 ---
 title: "Ác Ý | 悪意 | Khi Lời Kể Là Hung Khí"
 description: "Phân tích sách — Higashino Keigo, 1996, IPM"
-tags: ["Review", "Sách", "Trinh thám"]
+tags: ["Analysis", "Sách", "Trinh thám"]
 related_media: ["books:ac-y"]
 date: 2026-11-18
 ---
@@ -88,7 +88,7 @@ Mình nghĩ đây là thủ pháp thông minh nhất của Higashino trong cuố
 
 ## Hai kẻ sát nhân, hai cuốn tiểu thuyết
 
-Mình không thể không đặt *Ác Ý* cạnh *Phía Sau Nghi Can X*, cuốn sách của Higashino mà mình chấm mười điểm.
+Mình không thể không đặt *Ác Ý* cạnh *Phía Sau Nghi Can X*, cuốn sách nổi tiếng nhất của Higashino ở Việt Nam.
 
 Ở cả hai cuốn, kẻ sát nhân đều là một người rất thông minh, và đều dựng nên một **câu chuyện giả** để đánh lừa cảnh sát. Ishigami, nhà toán học, dựng nên một vụ án hoàn toàn khác để che giấu vụ án thật. Nonoguchi, nhà văn, dựng nên một động cơ hoàn toàn khác để che giấu động cơ thật. Cả hai đều là tác giả của những tác phẩm hư cấu mà chính cảnh sát là độc giả.
 
@@ -120,11 +120,11 @@ Kaga không chỉ muốn biết ai giết ai. Ông muốn hiểu tại sao. Bở
 
 Kaga còn xuất hiện trong nhiều cuốn sách khác của Higashino, trong đó có *Cánh Kỳ Lân*, cũng do IPM xuất bản tại Việt Nam.
 
-## Lời kết
+## Một cuốn sách về việc đọc
 
-Chín điểm. *Ác Ý* không hoàn hảo. Một số review tiếng Việt cho rằng thủ pháp gây án lẫn quá trình Kaga tìm ra động cơ có phần đơn giản, rườm rà. Mình hiểu lời chê ấy. Phần điều tra có những chỗ lặp lại, và nếu đọc như một cuốn trinh thám giải đố thông thường, nó có thể gây thất vọng.
+Một số review tiếng Việt cho rằng thủ pháp gây án lẫn quá trình Kaga tìm ra động cơ có phần đơn giản, rườm rà. Lời chê ấy đúng nếu ta đọc *Ác Ý* như một câu đố: phần điều tra có chỗ lặp lại, và cách gây án chẳng có gì để giải. Nhưng sự đơn giản ấy là cố ý. Higashino dọn sạch mọi thứ có thể làm người đọc phân tâm, để chỉ còn lại một câu hỏi duy nhất.
 
-Nhưng mình nghĩ *Ác Ý* không phải một cuốn trinh thám giải đố. Nó là một cuốn sách về việc đọc. Về việc ta tin vào lời kể như thế nào. Về việc một người khéo léo với ngôn từ có thể biến một kẻ vô tội thành tội phạm, chỉ bằng cách kể một câu chuyện đủ hay.
+*Ác Ý* không phải một cuốn trinh thám giải đố. Nó là một cuốn sách về việc đọc. Về việc ta tin vào lời kể như thế nào. Về việc một người khéo léo với ngôn từ có thể biến một kẻ vô tội thành tội phạm, chỉ bằng cách kể một câu chuyện đủ hay.
 
 Và nó là một cuốn sách về một thứ cảm xúc mà ít ai dám thừa nhận mình có: cái ác ý nhỏ nhen, không lý do, dành cho người mà ta không thể chịu nổi việc họ tốt hơn mình.
 

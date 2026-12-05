@@ -1,108 +1,81 @@
 ---
 title: "5 Centimeters per Second | 秒速5センチメートル | Vận Tốc Của Những Thứ Đang Rơi"
 description: "Phân tích — Makoto Shinkai, 2007; bản người đóng Yoshiyuki Okuyama, 2025"
-tags: ["Review", "Romance"]
+tags: ["Analysis", "Romance"]
 related_media: ["anime:5-centimeters-per-second", "films:5-centimeters-per-second"]
 date: 2026-11-17
 ---
 ![Poster 5 Centimeters per Second](https://cdn.myanimelist.net/images/anime/1410/112994.jpg)
 *5 Centimeters per Second (2007) — đạo diễn và biên kịch Makoto Shinkai. Ở Việt Nam, tiểu thuyết chuyển thể được dịch là "5 centimet trên giây".*
 
-## Năm centimet mỗi giây
+> [!warning] Spoilers
+> Bài viết bàn về cả ba chương và cảnh cuối.
 
-*"Cậu biết không? Người ta nói hoa anh đào rơi với vận tốc năm centimet mỗi giây."*
+Người ta thường gọi *5 Centimeters per Second* là phim về khoảng cách. Bài của Kilala xếp nó vào nhóm những tác phẩm "kì lạ" về khoảng cách của Shinkai, cạnh *Voices of a Distant Star*, nơi tin nhắn giữa hai người yêu nhau mất nhiều năm mới tới. Cách gọi ấy đúng, nhưng chưa đủ cụ thể. Khoảng cách địa lý giữa Tokyo và Tochigi, rồi Kagoshima, rồi Tanegashima, không phải thứ thực sự chia cắt Takaki và Akari. Người ta vẫn yêu nhau qua những khoảng cách lớn hơn thế.
 
-Akari nói câu ấy với Takaki khi hai đứa còn học tiểu học, đi bộ dưới hàng anh đào đang rụng trên đường về nhà. Takaki không hiểu tại sao cô lại nói vậy. Akari chạy lên trước, quay lại, cười, và gọi cậu đi nhanh lên.
+Thứ mà bộ phim theo dõi kỹ đến ám ảnh là một thứ khác: **độ trễ**. Mỗi chương xoay quanh một phương tiện chuyển lời: lá thư, tin nhắn điện thoại, một bài hát. Và chương nào cũng cho thấy phương tiện ấy đến muộn, hoặc không đến. Đây là một bộ phim về những thông điệp bị kẹt giữa đường.
 
-Đó là khung hình đầu tiên của *5 Centimeters per Second*, và mình nghĩ nó chứa toàn bộ bộ phim. Hai đứa trẻ, một con đường, những cánh hoa rơi. Và một con số: năm centimet mỗi giây. Chậm đến mức gần như không nhận ra. Nhưng vẫn đang rơi. Và không bao giờ bay ngược lên được.
+## Một vận tốc gần như bằng không
 
-Một bài phân tích tiếng Việt viết rằng vận tốc rơi của cánh hoa anh đào không chỉ là một con số, mà là một phép ẩn dụ cho sự chia ly giữa Takaki và Akari. Mình nghĩ nó còn là ẩn dụ cho một thứ rộng hơn: tốc độ mà tuổi trẻ, tình đầu, và những người ta từng yêu, rời xa ta. Không phải trong một khoảnh khắc. Mà từng chút một, đều đặn, không thể ngăn lại.
+Câu thoại mở phim đặt ra đơn vị đo cho mọi thứ phía sau. Hai đứa trẻ đi dưới hàng anh đào, Akari hỏi Takaki có biết hoa rơi với vận tốc năm centimet mỗi giây không. Một bài viết tiếng Việt đọc con số ấy như ẩn dụ cho sự chia ly. Mình muốn đọc nó sát chữ hơn: năm centimet mỗi giây là vận tốc của một chuyển động gần như không thấy được, nhưng chỉ có một chiều.
 
-## Khoảng cách
+Không ai nhìn một cánh hoa mà thấy nó đang rời cành. Ta chỉ thấy nó lơ lửng. Rồi một lúc nào đó nó nằm trên mặt đất. Đó chính xác là kiểu thay đổi mà bộ phim muốn kể. Không có cuộc cãi nhau, không có lời chia tay, không có kẻ thứ ba. Hai người trôi khỏi nhau với vận tốc ấy, và mỗi khoảnh khắc riêng lẻ đều trông như không có gì xảy ra.
 
-Bài viết của Kilala về Makoto Shinkai đặt tiêu đề rất đúng: Shinkai và những tác phẩm *"kì lạ" về khoảng cách*. Mọi bộ phim của ông đều xoay quanh khoảng cách. *Voices of a Distant Star*, phim ngắn đầu tay, kể về hai người yêu nhau, một người ở Trái Đất, một người trên con tàu vũ trụ đang bay xa dần, và những tin nhắn mất nhiều năm mới đến được. *Your Name*, sau này, là khoảng cách của thời gian. *Weathering with You* là khoảng cách giữa một người và cả thế giới.
+Vì vậy phim gần như không có biến cố. Nó có những khoảng chờ.
 
-Và *5 Centimeters per Second*, năm 2007, là khoảng cách theo nghĩa đơn giản và tàn nhẫn nhất: **khoảng cách địa lý**. Hai người ở hai thành phố khác nhau. Rồi xa hơn. Rồi xa hơn nữa.
+## Lá thư bay mất
 
-Bộ phim chia làm ba chương, mỗi chương một khoảng cách khác nhau.
+Chương một, "Hoa anh đào", phần lớn là thời gian ngồi trên tàu. Takaki mười ba tuổi, sắp chuyển xuống Kagoshima, đi tàu lên Tochigi để gặp Akari một lần trước khi đi. Tuyết rơi, tàu dừng giữa đồng, dừng ở ga, dừng không lý do. Shinkai dựng chương này bằng những chi tiết của sự chờ: kim đồng hồ, bảng giờ tàu, tiếng còi, cửa sổ đọng hơi nước, tờ thông báo chậm chuyến.
 
-## Chương một: Một chuyến tàu bị trễ
+Cả chương được kể bằng một phương tiện cổ điển của tình yêu xa: thư tay. Hai đứa trẻ giữ liên lạc bằng thư suốt một năm. Thư là phương tiện có độ trễ được chấp nhận, ai viết thư cũng biết lời mình sẽ tới sau vài ngày, và chính độ trễ đó làm lời trở nên quý. Takaki mang theo một lá thư để đưa tận tay. Lá thư bị gió cuốn mất khi tàu dừng ở một sân ga.
 
-Takaki và Akari là bạn thân hồi tiểu học ở Tokyo, hai đứa trẻ hay ốm, hay chuyển trường, thích đọc sách, ở bên nhau vì không hợp với những đứa khác. Rồi Akari chuyển đến tỉnh Tochigi. Họ viết thư cho nhau. Một năm sau, Takaki biết tin gia đình mình sắp chuyển xuống Kagoshima, ở tận cực nam Nhật Bản. Gần như ở đầu kia đất nước. Cậu quyết định đi tàu đến gặp Akari một lần, trước khi đi.
+Chi tiết nhỏ ấy là bản lề của cả bộ phim. Thứ mất đi không phải lời yêu, mà là *bản ghi* của lời yêu. Takaki vẫn đến được nơi, muộn bốn tiếng, và Akari vẫn đợi bên lò sưởi trong phòng chờ, với hộp cơm cô tự nấu. Họ hôn nhau dưới một cây anh đào trụi lá giữa cánh đồng tuyết. Nhưng những điều đã viết ra thì không bao giờ được trao. Về sau ta biết Akari cũng có một lá thư không đưa. Hai đứa trẻ cùng mang lời của mình đến một sân ga, và cả hai cùng mang về.
 
-Toàn bộ chương một gần như chỉ là chuyến tàu ấy.
+Rồi Takaki kể rằng ngay trong nụ hôn ấy, cậu hiểu họ sẽ không thể ở bên nhau mãi. Đây là một trong những câu thoại lạ nhất của phim: khoảnh khắc gần nhau nhất lại là khoảnh khắc cậu nhìn thấy khoảng cách rõ nhất. Có lẽ vì lần đầu tiên, lời không cần đi qua giấy, và cậu nhận ra phần lớn những gì giữa họ chỉ tồn tại được trong độ trễ của thư từ.
 
-Trời có tuyết. Takaki rời nhà sau giờ học, đi qua những ga tàu, chuyển tàu, ngồi trên những toa tàu vắng. Cậu định đến nơi lúc bảy giờ tối. Nhưng tuyết rơi dày hơn. Tàu bắt đầu chậm lại. Rồi dừng giữa một cánh đồng tuyết trắng, không có lý do, không có thông báo. Đồng hồ trên tay cậu chạy. Bảy giờ. Tám giờ. Chín giờ. Lá thư cậu đã viết cho Akari, lá thư cậu định đưa cô, bị gió thổi bay khỏi túi khi cậu đứng ở sân ga.
+## Những tin nhắn không gửi
 
-Không có gì kịch tính xảy ra cả. Chỉ có một cậu bé mười ba tuổi ngồi trên một chuyến tàu bị trễ, nhìn ra cửa sổ, và tuyệt vọng. Vậy mà đây là chương mình thấy căng thẳng nhất. Shinkai biến từng phút trôi qua thành một nỗi đau. Tiếng tích tắc của đồng hồ. Tiếng còi tàu. Những ánh đèn ga lướt qua trong đêm. Mình chưa từng thấy bộ phim nào khiến việc *chờ đợi* trở nên khó chịu đựng đến thế.
+Chương hai, "Phi hành gia", đổi người kể. Takaki giờ học trung học ở đảo Tanegashima, nơi có bãi phóng tên lửa, và ta nhìn cậu qua mắt Kanae, cô bạn cùng lớp đã thích cậu từ lâu.
 
-Gần nửa đêm, Takaki đến ga. Bốn tiếng trễ. Phòng chờ gần như trống. Và Akari vẫn ngồi đó, bên lò sưởi, chờ cậu. Cô đã mang theo hộp cơm tự nấu. Hai người ngồi ăn, im lặng. Rồi họ đi bộ ra một cây anh đào trơ trụi giữa cánh đồng tuyết, và hôn nhau.
+Phương tiện của chương này là chiếc điện thoại gập. Kanae thấy Takaki hay gõ tin nhắn rồi không gửi. Đây là bước lùi kỳ lạ so với chương một. Công nghệ đã xóa độ trễ: lời có thể tới ngay lập tức. Nhưng Takaki tự tạo lại độ trễ bằng cách không bấm nút. Cậu viết cho một người không ở đó, có lẽ là một Akari mười ba tuổi chỉ còn trong trí nhớ, và để mọi lời nằm im trong máy.
 
-Và Takaki kể rằng, ngay lúc đó, cậu hiểu ra một điều. Rằng họ sẽ không bao giờ ở bên nhau mãi. Rằng có một khoảng cách quá lớn giữa họ, không phải của không gian, mà của cuộc đời. Và cậu không thể làm gì để thay đổi nó.
+Shinkai đặt bên cạnh cậu hai vật thể đi với hai vận tốc đối nghịch. Một là chiếc xe chở tên lửa ra bệ phóng, mà Kanae biết chỉ bò với tốc độ năm kilomet một giờ. Một là chính tên lửa, sẽ lao lên với tốc độ đủ để rời khỏi Trái Đất. Kanae là chiếc xe: chậm, kiên nhẫn, đi bên cạnh một thứ sắp bay đi. Takaki là tên lửa, hay ít ra là thứ tên lửa tượng trưng cho cậu: một vật được chế ra để đi thật xa, thật cô độc, về phía một nơi có thể không bao giờ tới.
 
-## Chương hai: Phi hành gia
+Kanae tập lướt sóng nhiều tháng không đứng được trên ván, và tự hứa sẽ nói khi đứng được. Ngày cô đứng được cũng là ngày tên lửa phóng lên ngay trên đường về, một vệt khói trắng xé đôi bầu trời chiều. Cô nhìn Takaki ngước lên theo nó, và cô không nói. Thông điệp duy nhất trong chương này đến được người nhận là một thông điệp không lời, và người nhận là chính Kanae: cô hiểu cậu đang nhìn về đâu.
 
-Chương hai chuyển góc nhìn. Takaki giờ là học sinh trung học ở đảo **Tanegashima**, một hòn đảo nhỏ ở phía nam, nơi có trung tâm phóng tên lửa vũ trụ của Nhật Bản. Và người kể chuyện là **Kanae**, một cô gái cùng lớp thầm thích cậu từ lâu.
+## Một centimet sau một nghìn tin nhắn
 
-Kanae lướt sóng, nhưng không đứng dậy được trên ván. Cô không biết mình muốn làm gì sau khi tốt nghiệp. Cô nhìn Takaki, cậu bạn trầm lặng, lúc nào cũng gõ tin nhắn trên điện thoại mà không bao giờ gửi, lúc nào cũng nhìn về một nơi rất xa, như thể đang tìm một thứ gì đó không có ở đây. Và cô quyết định: khi nào đứng dậy được trên ván, cô sẽ tỏ tình.
+Chương ba lấy tên của cả bộ phim. Takaki là lập trình viên ở Tokyo, làm việc đến kiệt sức rồi nghỉ. Người yêu ba năm của anh rời đi, để lại một câu mà nhiều người xem nhớ hơn cả cảnh cuối: hai người có lẽ đã nhắn cho nhau cả nghìn tin, mà trái tim chỉ gần nhau thêm chừng một centimet.
 
-Rồi một ngày, cô đứng dậy được.
+Đặt câu ấy cạnh hai chương trước, ta thấy một đường cong rất rõ. Chương một: lời bị mất. Chương hai: lời không được gửi. Chương ba: lời được gửi, rất nhiều, và không còn tác dụng gì. Phương tiện càng nhanh, khoảng cách càng không nhúc nhích. Đến đây "năm centimet mỗi giây" có một phiên bản người lớn tàn nhẫn hơn: một centimet cho cả nghìn lần nói.
 
-Và cũng ngày hôm ấy, hai người đứng trên đường về, khi một tên lửa phóng lên từ trung tâm vũ trụ. Một vệt khói trắng khổng lồ xé ngang bầu trời chiều, cao mãi, xa mãi. Kanae nhìn tên lửa, rồi nhìn Takaki. Và cô hiểu.
+Bộ phim không trách công nghệ. Nó chỉ cho thấy rằng độ trễ thật nằm ở bên trong. Takaki chưa bao giờ đến được chỗ hẹn ở ga Iwafune theo nghĩa nào đó. Một phần trong anh vẫn đang ngồi trên chuyến tàu kẹt tuyết.
 
-Tên lửa ấy sẽ bay đi rất xa, rất cô đơn, xuyên qua bóng tối vũ trụ, để tìm một điều gì đó ở nơi mà nó có thể không bao giờ đến được. Takaki cũng vậy. Cậu đang nhìn về một nơi mà cô không bao giờ có mặt. Và cô quyết định không nói.
+## Một bài hát thay cho lời thoại
 
-Mình nghĩ Kanae là nhân vật trưởng thành nhất của bộ phim. Cô yêu một người không nhìn mình, và cô chọn im lặng, không phải vì sợ hãi, mà vì cô hiểu. Cô khóc một mình trên đường về. Nhưng cô sẽ ổn.
+Rồi Shinkai làm một điều nhiều người coi là lạc điệu: phần cao trào của chương ba được dựng như một video ca nhạc dài, trên nền toàn bộ bài "One More Time, One More Chance" của Masayoshi Yamazaki, một bài hát năm 1997 về một người đàn ông tìm gương mặt người yêu cũ ở khắp nơi, trên sân ga, trong cửa hàng, ở góc phố. Những mảnh đời của Takaki và Akari cắt xen nhau, không theo trình tự.
 
-## Chương ba: Năm centimet mỗi giây
+Đọc theo đường dây của bài này, lựa chọn ấy không lạc điệu chút nào. Đó là phương tiện thứ tư và cuối cùng: khi thư bị mất, tin nhắn không gửi, tin nhắn đã gửi thì vô nghĩa, lời chỉ còn có thể đi bằng một bài hát của người khác. Một bài hát là thông điệp không có người nhận cụ thể. Nó nói thay cho tất cả những ai từng tìm một gương mặt trong đám đông. Takaki không nói được gì nên bộ phim mượn giọng Yamazaki, và chính sự vay mượn đó cho thấy nhân vật đã câm lặng đến mức nào.
 
-Chương ba là chương ngắn nhất, và là chương gây tranh cãi nhất.
+## Đoàn tàu đi qua
 
-Takaki giờ đã là người lớn, làm lập trình viên ở Tokyo. Anh làm việc đến kiệt sức, rồi bỏ việc. Người yêu ba năm của anh rời đi, để lại một tin nhắn rằng dù đã nhắn cho nhau cả nghìn tin, trái tim họ cũng chỉ gần nhau thêm khoảng một centimet. Anh sống như một cái bóng.
+Cảnh cuối diễn ra ở một chỗ chắn tàu vào một buổi sáng mùa xuân. Takaki đi qua đường ray, một người phụ nữ đi ngược chiều. Cả hai dừng lại ở hai bên, cùng quay đầu. Một đoàn tàu chạy ngang, che khuất. Khi tàu qua hết, bên kia không còn ai. Takaki đứng một lúc, mỉm cười, rồi đi tiếp.
 
-Akari thì sắp lấy chồng. Cô dọn đồ, và tìm thấy lá thư cũ cô đã viết cho Takaki năm mười ba tuổi, lá thư cô chưa bao giờ đưa.
+Nhiều người ghét cái kết này vì họ muốn một cuộc gặp lại. Nhưng nhìn lại, đoàn tàu đã có mặt trong mọi chương. Chương một, tàu là thứ gây trễ. Chương hai, thứ thay vào là chiếc xe chở tên lửa và tên lửa. Chương ba, tàu trở thành thứ ngăn hai người nhìn nhau. Phương tiện từng được dùng để đến với nhau giờ là bức màn giữa họ, và nó chỉ chắn trong vài giây. Vài giây ấy đủ để người phụ nữ đi tiếp.
 
-Rồi bộ phim chuyển sang một đoạn dựng nhanh, những mảnh ghép của cuộc đời hai người qua nhiều năm, trên nền bài hát *One More Time, One More Chance* của Masayoshi Yamazaki. Một bài hát năm 1997 về một người đàn ông tìm kiếm khuôn mặt của người mình yêu ở khắp nơi: trên sân ga, trong cửa hàng, trên những con phố. Shinkai dùng toàn bộ bài hát, như một video ca nhạc. Nhiều người thấy đoạn này lạc lõng. Mình thì thấy nó đúng: đó là cách ký ức hoạt động, những mảnh ghép không theo thứ tự, gắn với một bài hát.
+Một bài viết tiếng Việt mô tả Takaki là người mắc kẹt trong quá khứ, còn Akari là người đã chọn buông. Nụ cười cuối cùng vì thế có thể đọc như lần đầu tiên Takaki nhận ra điều đó và không còn đứng chờ. Phim không có thông điệp nào được trao trong cảnh cuối. Không ai gọi tên ai. Nhưng lần này, việc không trao lời không phải một thất bại nữa. Nó là sự chấp nhận rằng có những điều không cần, hay không còn, phải tới nơi.
 
-Và cảnh cuối. Một đường ray tàu, một buổi sáng mùa xuân, hoa anh đào đang rơi. Takaki đi bộ qua đường ray. Một người phụ nữ đi ngược chiều. Họ đi qua nhau. Cả hai cùng dừng lại ở hai bên đường ray. Cả hai cùng quay lại.
+## Cái đẹp như một cái bẫy
 
-Một đoàn tàu chạy qua, che khuất họ.
+Từ năm 2007, Shinkai đã có thứ ánh sáng về sau thành thương hiệu: hoàng hôn rực rỡ, nắng xuyên qua kẽ lá, dây điện cắt ngang trời, những khung hình đẹp như ảnh chụp. Người ta hay khen ông vẽ đời thường đẹp hơn đời thường.
 
-Khi đoàn tàu đi hết, bên kia đường ray không còn ai.
+Trong bộ phim này, cái đẹp ấy có một chức năng khó chịu hơn. Thế giới trông như được nhìn qua kính của ký ức, nơi mọi thứ sáng hơn, buồn hơn, đáng giữ hơn thực tế. Đó là cách Takaki nhìn. Và đó cũng là lý do anh không thoát ra được: một ký ức đẹp đến thế thì khó đặt xuống. Bộ phim quyến rũ người xem bằng chính thứ đang giam nhân vật của nó. Ai từng mê những khung hình ga tàu phủ tuyết ấy đều đã nếm một chút cảm giác của Takaki.
 
-Takaki đứng đó một lúc. Rồi mỉm cười. Và đi tiếp.
+## Một lá thư đến muộn mười tám năm
 
-## Cái kết
+Năm 2025, bộ phim được làm lại thành bản người đóng, đạo diễn Yoshiyuki Okuyama, Hokuto Matsumura vào vai Takaki. Trong phỏng vấn với Anime News Network, Okuyama nói khán giả thường thấy cái kết bản gốc quá buồn, và bản của anh nghiêng về phía tích cực hơn. Còn Shinkai thì nói một câu đáng nhớ: phải xem bản người đóng ông mới thật sự hiểu những nhân vật mình tạo ra gần hai mươi năm trước.
 
-Rất nhiều người ghét cái kết này. Họ muốn Takaki và Akari gặp lại nhau. Muốn một lời giải thích, một sự hàn gắn, một hy vọng.
-
-Một bài viết tiếng Việt khác mô tả Takaki là người bị ám ảnh bởi quá khứ, còn Akari là người đã chọn buông bỏ quá khứ để tìm một tình yêu khác. Mình nghĩ đó là chìa khóa. Takaki đã dành cả tuổi trẻ mắc kẹt trong một ký ức năm mười ba tuổi: một ga tàu đầy tuyết, một nụ hôn dưới gốc anh đào. Anh không thể yêu ai khác, vì anh vẫn đang chờ một chuyến tàu đã đến từ lâu.
-
-Và nụ cười cuối cùng của anh, sau khi đoàn tàu đi qua và bên kia không còn ai, là lần đầu tiên anh buông được. Không phải vì anh không còn yêu Akari. Mà vì anh hiểu rằng cô đã đi tiếp, và đó là điều tốt. Cánh hoa đã rơi. Nó sẽ không bay ngược lên được. Và điều đó không sao cả.
-
-Mình nghĩ đó là cái kết đúng nhất mà bộ phim có thể có. Không phải cái kết hạnh phúc, mà là cái kết thật. Hầu hết những tình yêu đầu đời không kết thúc bằng một cuộc gặp lại. Chúng kết thúc bằng việc một ngày, ta nhận ra mình đã không còn đứng chờ nữa.
-
-## Hình ảnh
-
-Không thể nói về Shinkai mà không nói về hình ảnh. Ngay từ 2007, ông đã có thứ ánh sáng mà về sau trở thành thương hiệu: những bầu trời hoàng hôn rực rỡ, những tia nắng xuyên qua kẽ lá, những đoàn tàu lướt qua những thành phố, những đường dây điện cắt ngang bầu trời. Mỗi khung hình trong *5 Centimeters per Second* đẹp như một bức ảnh chụp, đến mức có người nói ông vẽ đời thường đẹp hơn đời thường.
-
-Nhưng mình nghĩ cái đẹp ấy có một chức năng. Nó là cách Takaki nhìn thế giới: qua lăng kính của ký ức, nơi mọi thứ đều đẹp hơn, sáng hơn, buồn hơn thực tế. Và chính cái đẹp ấy là thứ giam giữ anh.
-
-## Bản người đóng
-
-Gần hai mươi năm sau, năm 2025, *5 Centimeters per Second* được làm thành phim người đóng, đạo diễn Yoshiyuki Okuyama, Takaki do Hokuto Matsumura đóng.
-
-Có hai chi tiết mình thấy thú vị khi đọc về bản này. Trong một cuộc phỏng vấn với Anime News Network, Okuyama nói khán giả thường thấy cái kết của bản gốc quá buồn, và bản người đóng của anh kết thúc theo hướng tích cực hơn. Và chính Makoto Shinkai nói rằng phải đến khi xem bản người đóng, ông mới thật sự hiểu những nhân vật mà mình đã tạo ra gần hai mươi năm trước.
-
-Mình thấy câu nói ấy rất đẹp. Một tác giả gặp lại nhân vật của mình qua mắt người khác, sau hai mươi năm. Như Takaki gặp lại Akari trên đường ray, chỉ trong một khoảnh khắc, trước khi đoàn tàu đi qua.
-
-Mình chấm bản người đóng chín điểm. Bản anime vẫn là mười.
-
-## Lời kết
-
-Mười điểm cho bản anime năm 2007. Sáu mươi ba phút. Ba chương. Một chuyến tàu bị trễ, một tên lửa bay đi, một đường ray buổi sáng.
-
-*5 Centimeters per Second* không phải một bộ phim tình cảm theo nghĩa thông thường. Nó là một bộ phim về việc tình cảm *kết thúc* như thế nào: không phải bằng một cuộc chia tay, mà bằng thời gian, bằng khoảng cách, bằng việc hai người lặng lẽ trôi xa nhau với vận tốc năm centimet mỗi giây. Chậm đến mức không nhận ra. Cho đến một ngày, ta nhìn lại, và thấy cánh hoa đã nằm trên mặt đất từ lâu.
+Câu nói ấy vô tình khép lại đề tài của chính bộ phim. Một tác giả gửi đi một câu chuyện về những lời không tới, rồi gần hai thập kỷ sau mới nhận lại nó, qua tay người khác, và lúc ấy mới đọc được. Có lẽ đó là vận tốc thật của những gì quan trọng: chậm đến mức ta tưởng nó đã mất, cho đến một buổi sáng nó rơi xuống trước mặt.
 
 ---
 
