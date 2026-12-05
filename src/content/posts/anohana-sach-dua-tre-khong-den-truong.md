@@ -1,7 +1,7 @@
 ---
 title: "Anohana - Đóa Hoa Ngày Ấy (Tiểu Thuyết) | あの日見た花の名前を僕達はまだ知らない。 | Đứa Trẻ Không Đến Trường"
 description: "Phân tích sách — Okada Mari, 2011, IPM"
-tags: ["Review", "Sách", "Drama"]
+tags: ["Analysis", "Sách", "Drama"]
 related_media: ["books:anohana", "anime:anohana-the-flower-we-saw-that-day"]
 date: 2026-11-18
 ---
@@ -18,7 +18,7 @@ Mình luôn nghĩ đó là một trong những cái tên hay nhất của anime.
 
 Cuốn tiểu thuyết do chính **Okada Mari**, biên kịch của bộ anime, viết. Nó được đăng nhiều kỳ trên tạp chí *Da Vinci* từ tháng 3 đến tháng 7 năm 2011, gần như song song với thời gian anime lên sóng. Không phải một cuốn sách viết lại sau khi phim đã thành công. Mà là một phiên bản khác, được viết cùng lúc, bởi cùng một người.
 
-Mình chấm anime tám điểm, và sách cũng tám. Bài này là về người viết ra nó.
+Bài này không so sánh sách với phim. Nó là về người viết ra cả hai.
 
 ## Biệt đội Siêu Hòa Bình
 
@@ -124,17 +124,15 @@ Bài hát ấy ra đời mười năm trước *Anohana*. Nhưng nó vừa khít
 
 Cuốn sách, tất nhiên, không có bài hát. Nhưng mình nghĩ ai đã xem anime đều sẽ nghe thấy nó trong đầu khi đọc những trang cuối.
 
-## Về cuốn sách
+## Giọng của người trong phòng
 
-Mình phải thừa nhận rằng cuốn sách không thay thế được anime. Những cảnh như trốn tìm, như pháo hoa bay lên trời, như bài hát *Secret Base* ở cuối mỗi tập, sinh ra để được nhìn và nghe. Và một số độc giả của anime chê những khoảnh khắc melodrama, những tiếng khóc quá nhiều. Cuốn sách cũng mang những điểm yếu ấy.
+Những cảnh như trốn tìm, như pháo hoa bay lên trời, như bài *Secret Base* cuối mỗi tập, sinh ra để được nhìn và nghe; chữ không thay được chúng. Những khoảnh khắc melodrama, những tiếng khóc dồn dập mà một số người xem anime chê, cũng có mặt trong sách.
 
-Nhưng nó có một điều mà anime không có: giọng văn của chính Okada. Không qua đạo diễn, không qua họa sĩ, không qua diễn viên lồng tiếng. Chỉ có người đã từng ngồi trong căn phòng ấy, nghe tiếng học sinh đi ngang qua cửa sổ, kể lại câu chuyện của mình qua một cậu bé tên Jinta.
+Nhưng cuốn sách có một điều mà anime không có: giọng văn của chính Okada. Không qua đạo diễn, không qua họa sĩ, không qua diễn viên lồng tiếng. Chỉ có người đã từng ngồi trong căn phòng ấy, nghe tiếng học sinh đi ngang qua cửa sổ, kể lại câu chuyện của mình qua một cậu bé tên Jinta.
 
-Về nguồn tham khảo: mình đã tìm nhưng chưa thấy bài review tiếng Việt nào về bản tiểu thuyết.
+## Tên của bông hoa
 
-## Lời kết
-
-Tám điểm. *Anohana* là một câu chuyện về những đứa trẻ không lớn lên được, vì một ngày hè thời thơ ấu mà chúng chưa bao giờ hiểu hết. Và nó được viết bởi một người đã từng là một trong những đứa trẻ ấy, và đã lớn lên được, bằng cách viết ra.
+*Anohana* là một câu chuyện về những đứa trẻ không lớn lên được, vì một ngày hè thời thơ ấu mà chúng chưa bao giờ hiểu hết. Và nó được viết bởi một người đã từng là một trong những đứa trẻ ấy, và đã lớn lên được, bằng cách viết ra.
 
 Chúng ta vẫn chưa biết tên của bông hoa mà ta đã thấy ngày hôm ấy. Có lẽ không bao giờ biết. Nhưng ta có thể cùng nhau đi tìm, và gọi to tên một người, cho đến khi họ có thể ra đi.
 

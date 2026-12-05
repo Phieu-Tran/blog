@@ -1,7 +1,7 @@
 ---
 title: "Another S/0 | Another エピソードS / Another 0 | Con Ma Đi Tìm Xác Mình"
 description: "Phân tích sách — Ayatsuji Yukito, 2013, IPM"
-tags: ["Review", "Sách", "Kinh dị"]
+tags: ["Analysis", "Sách", "Kinh dị"]
 related_media: ["books:another-s-0", "books:another", "anime:another"]
 date: 2026-11-18
 ---
@@ -12,11 +12,11 @@ date: 2026-11-18
 
 ## Trước và sau
 
-*Another* là một trong những cuốn sách mà mình chấm mười điểm. Và *Another S/0* là thứ mà mọi người đọc xong *Another* đều muốn cầm lên: thêm một chút nữa, ở lại thêm một chút nữa trong thị trấn Yomiyama, trong lớp 3-3 của trường Bắc Yomi.
+*Another S/0* là thứ mà mọi người đọc xong *Another* đều muốn cầm lên: thêm một chút nữa, ở lại thêm một chút nữa trong thị trấn Yomiyama, trong lớp 3-3 của trường Bắc Yomi.
 
 Bản tiếng Việt của IPM gộp hai phần. **Episode S** là một tiểu thuyết ngắn, kể chuyện xảy ra cùng năm với *Another*. **Another 0** là một tập manga, kể chuyện xảy ra ngay trước khi Sakakibara Koichi đến Yomiyama. Theo IPM, *Another 0* ở Nhật không được xuất bản riêng mà đi kèm đĩa anime, và việc in gộp là để độc giả có cái nhìn trọn vẹn về ba thời điểm trước, trong và sau của tấn bi kịch.
 
-Mình chấm cuốn sách tám điểm. Thấp hơn *Another* hai điểm. Bài này là về hai điểm ấy, và về những gì vẫn còn lại.
+Cuốn sách nhỏ hơn và yên hơn *Another* rất nhiều, và câu hỏi đáng đặt ra là nó dùng sự nhỏ bé ấy để nói điều gì mà bản gốc không nói được.
 
 ## Mei kể chuyện
 
@@ -94,15 +94,13 @@ Có một điều mà mình nghĩ cả những người chê *Episode S* cũng p
 
 Đó là một kiểu kinh dị khác. Không phải nỗi sợ ai sẽ chết tiếp theo, mà là nỗi buồn của một người đã chết, không ai biết, không ai tìm. Mình nghĩ đó là lý do cuốn sách, dù yếu hơn *Another* về bí ẩn, vẫn ở lại trong đầu mình sau khi đọc xong. Không phải vì cú lật. Mà vì hình ảnh một người đàn ông đi lang thang trong chính ngôi nhà của mình, đi tìm chính mình.
 
-## Lời chê
-
-Và đây là lý do mình chấm tám, không phải mười.
+## Thiếu một đám đông
 
 Một bài review tiếng Anh trên The Phantom Policeman gọi cuốn sách là phần lớn gây thất vọng. Người viết chê văn xuôi lặp đi lặp lại, chê việc dùng người kể không đáng tin là một thủ đoạn rẻ, và cho rằng những bí mật về cái chết của Teruya và động cơ của người chị khá dễ đoán. Phần giải thích ở cuối, do Koichi đưa ra trong khoảng hai mươi trang, cũng bị coi là gượng ép.
 
-Mình không khắt khe đến vậy, nhưng mình hiểu. *Episode S* thiếu thứ đã làm nên *Another*: **sự sợ hãi tập thể**. Ở *Another*, cả lớp sống trong nỗi sợ, mỗi tháng một người chết, và không ai biết ai là kẻ thừa. Áp lực ấy dồn nén từng trang. *Episode S* là một câu chuyện nhỏ, một ngôi nhà, một hồn ma, một cô gái. Nó yên tĩnh hơn, buồn hơn, nhưng cũng ít căng thẳng hơn nhiều.
+Những lời chê ấy chỉ ra một điều cấu trúc: *Episode S* thiếu thứ đã làm nên *Another*: **sự sợ hãi tập thể**. Ở *Another*, cả lớp sống trong nỗi sợ, mỗi tháng một người chết, và không ai biết ai là kẻ thừa. Áp lực ấy dồn nén từng trang. *Episode S* là một câu chuyện nhỏ, một ngôi nhà, một hồn ma, một cô gái. Nó yên tĩnh hơn, buồn hơn, nhưng cũng ít căng thẳng hơn nhiều.
 
-AnimeGeek nhìn nhận tích cực hơn, gọi nó là một cuốn trinh thám ổn. Mình nghĩ đó là cách đọc đúng. Không phải một kiệt tác. Một câu chuyện ma đẹp, buồn, với một bí ẩn vừa phải.
+AnimeGeek nhìn nhận tích cực hơn, gọi nó là một cuốn trinh thám ổn. Có lẽ cách đọc đúng là thôi đòi nó làm điều *Another* đã làm. Không có đám đông, nỗi sợ tập thể nhường chỗ cho một nỗi buồn riêng: một người chết không ai thương tiếc, và một cô gái vừa mất người giống mình nhất.
 
 ## Another 0
 
@@ -122,13 +120,13 @@ Mình nghĩ cách tốt nhất để đọc *Another S/0* không phải như m�
 
 Ba câu chuyện. Ba người chết. Và một điều chung: tất cả họ đều không muốn rời đi.
 
-## Lời kết
+## Những người không muốn rời đi
 
-Tám điểm. *Another S/0* không phải *Another*. Nó nhỏ hơn, yên tĩnh hơn, và có những điểm yếu rõ ràng. Nhưng nó cho mình thêm thời gian với Mei, với Yomiyama, với cái thế giới lạnh lẽo mà Ayatsuji đã tạo ra.
+*Another S/0* không phải *Another*. Nó nhỏ hơn, yên tĩnh hơn, và có những điểm yếu rõ ràng. Nhưng nó chuyển trọng tâm của thế giới Yomiyama từ nỗi sợ người chết sang nỗi buồn của người chết, và cho Mei, cô gái từng bị cả lớp coi như không tồn tại, một giọng nói để kể về mùa hè của mình.
 
 Và nó cho mình *Another 0*: vài chục trang manga về một người phụ nữ đứng trước bàn thờ chị gái mình, vài ngày trước khi đứa cháu trai đến. Không biết rằng chính mình sẽ là lý do cả lớp học ấy phải sống trong sợ hãi.
 
-Phần tiếp theo, *Another 2001*, mình vẫn chưa đọc. Nó đang nằm trên kệ.
+Phần tiếp theo, *Another 2001*, mình chưa đọc.
 
 ---
 

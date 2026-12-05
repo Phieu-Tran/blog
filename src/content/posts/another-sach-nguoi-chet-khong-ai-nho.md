@@ -1,7 +1,7 @@
 ---
 title: "Another | アナザー | Người Chết Mà Không Ai Nhớ"
 description: "Phân tích sách — Ayatsuji Yukito, 2009, IPM"
-tags: ["Review", "Sách", "Kinh dị"]
+tags: ["Analysis", "Sách", "Kinh dị"]
 related_media: ["books:another", "anime:another"]
 date: 2026-11-18
 ---
@@ -122,11 +122,11 @@ Bản anime nổi tiếng với những cái chết đẫm máu, đầy sáng t�
 
 Bản sách thì im lặng hơn nhiều. Những cái chết trong sách được kể nhanh, thường chỉ qua lời kể lại. Thứ mà cuốn sách tập trung là bầu không khí: sự ngột ngạt của một lớp học mà ai cũng sợ, những ánh mắt né tránh, những lời thì thầm, cảm giác rằng có điều gì đó sai mà không ai nói ra. Và nỗi sợ về ký ức.
 
-Mình nghĩ đọc sách sau khi xem anime là một trải nghiệm đáng giá. Không phải vì cốt truyện khác, mà vì nỗi sợ khác. Anime khiến ta giật mình. Sách khiến ta bất an. Và cảm giác bất an ấy ở lại lâu hơn nhiều.
+Hai phiên bản không khác nhau nhiều về cốt truyện. Chúng khác nhau về loại nỗi sợ. Anime khiến ta giật mình. Sách khiến ta bất an. Và cảm giác bất an ấy ở lại lâu hơn nhiều.
 
-## Lời kết
+## Lời nguyền sinh ra từ lòng tốt
 
-Mười điểm. *Another* có những điểm yếu mà nhiều người đã chỉ ra. Nửa đầu khá chậm. Kouichi đôi khi thụ động đến mức gây bực mình. Một số nhân vật phụ chưa được khắc họa sâu. Nhưng mình nghĩ không cuốn kinh dị học đường nào mình từng đọc có một ý tưởng trung tâm mạnh đến vậy.
+Nhiều người đã chỉ ra những điểm yếu của cuốn sách: nửa đầu chậm, Kouichi đôi khi thụ động đến bực mình, vài nhân vật phụ mờ nhạt. Những điều ấy đúng, và chúng nhỏ đi trước ý tưởng trung tâm của nó.
 
 Một lớp học không chịu để người bạn đã chết ra đi. Một lời nguyền sinh ra từ lòng tốt. Một người thừa không ai nhận ra, kể cả chính họ. Và một cô gái với con mắt búp bê, người duy nhất nhìn thấy sự thật, và bị cả lớp coi như không tồn tại.
 
