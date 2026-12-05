@@ -1,120 +1,81 @@
 ---
 title: "Final Fantasy X | ファイナルファンタジーX | Chuyến Hành Hương Đến Cái Chết"
 description: "Phân tích — Kazushige Nojima, Yoshinori Kitase, Square, 2001"
-tags: ["Review", "Game"]
+tags: ["Analysis", "Game"]
 related_media: ["games:final-fantasy-x"]
 date: 2026-11-17
 ---
 ![Cover Final Fantasy X](https://images.igdb.com/igdb/image/upload/t_cover_big/co1tr1.jpg)
 *Final Fantasy X (2001) — Square, kịch bản Kazushige Nojima, nhà sản xuất Yoshinori Kitase, nhạc Nobuo Uematsu, Masashi Hamauzu, Junya Nakano.*
 
-> [!warning] Bài viết tiết lộ toàn bộ cốt truyện, kể cả cái kết.
+> [!warning] Spoilers
+> Bài viết bàn về toàn bộ cốt truyện, kể cả cái kết.
 
-## Hãy nghe câu chuyện của tôi
+*Final Fantasy X* mở đầu bằng một lời mời. Một nhóm người ngồi quanh đống lửa giữa tàn tích, và Tidus, chàng trai tóc vàng, nói với người chơi: hãy nghe câu chuyện của tôi, đây có thể là cơ hội cuối cùng. Rồi câu chuyện quay ngược lại từ đầu.
 
-*Final Fantasy X* bắt đầu bằng một lời mời.
+Câu mở ấy có một sức nặng mà người chơi lần đầu không thể biết. Người đang mời ta nghe là một người sắp biến mất, và câu chuyện anh kể là câu chuyện về việc anh không có thật. Đó là kiểu trớ trêu mà cả trò chơi được xây quanh: một hành trình mà mọi người trong đoàn đều biết điểm đến, trừ người kể chuyện, và trừ chúng ta.
 
-Một nhóm người ngồi quanh đống lửa giữa những tàn tích đổ nát. Một chàng trai tóc vàng, **Tidus**, đứng nhìn ra xa, nơi những thứ ánh sáng kỳ lạ bay lên trời. Và giọng anh vang lên: hãy nghe câu chuyện của tôi. Đây có thể là cơ hội cuối cùng.
+Mình muốn đọc *Final Fantasy X* như nó tự gọi mình: một chuyến hành hương. Không chỉ về nội dung, mà về hình thức. Trò chơi được thiết kế theo nhịp của một nghi lễ, và câu hỏi nó đặt ra là điều gì xảy ra khi những người hành hương phát hiện ra nghi lễ mà họ đang thực hiện là một lời nói dối.
 
-Rồi câu chuyện quay ngược lại. Về một thành phố rực rỡ ánh đèn, **Zanarkand**, nơi Tidus là ngôi sao của môn thể thao blitzball, chơi bóng dưới nước trong một sân vận động hình cầu khổng lồ. Hàng nghìn người cổ vũ. Tidus đang ở đỉnh cao.
+## Người lạ trong một thế giới đã biết
 
-Rồi một thứ gì đó khổng lồ xuất hiện trên bầu trời. Một sinh vật như một cơn sóng thần sống, nuốt chửng thành phố. Tidus bị cuốn vào nó.
+Tidus là ngôi sao blitzball ở Zanarkand, thành phố rực rỡ ánh đèn. Một sinh vật khổng lồ như cơn sóng thần sống xuất hiện, nuốt chửng thành phố, cuốn anh đi. Anh tỉnh dậy ở Spira, và được báo rằng Zanarkand đã bị hủy diệt từ một nghìn năm trước.
 
-Anh tỉnh dậy trong nước, ở một thế giới khác. Một thế giới tên **Spira**. Và người ta nói với anh rằng Zanarkand đã bị hủy diệt từ một nghìn năm trước.
+Đây là một thủ pháp quen thuộc của game nhập vai: nhân vật chính là người lạ, để thế giới có lý do giải thích chính nó. Nhưng *Final Fantasy X* dùng thủ pháp ấy với một ý đồ sâu hơn. Tidus không biết gì, và người chơi cũng không. Mọi người khác ở Spira đều lớn lên với một sự thật mà không ai nói thẳng ra, vì với họ nó hiển nhiên đến mức không cần nói. Người chơi đi qua nửa đầu trò chơi trong trạng thái của một kẻ ngoại đạo dự một tang lễ mà mình không biết là tang lễ.
 
-## Spira
+## Một thế giới sống trong nỗi sợ
 
-Spira là một thế giới sống trong nỗi sợ.
+Spira sống dưới bóng của Sin, sinh vật khổng lồ thỉnh thoảng xuất hiện tàn phá thị trấn, giết hàng nghìn người, rồi biến mất. Tôn giáo Yevon dạy rằng Sin là sự trừng phạt cho tội lỗi của loài người: đã dùng máy móc, đã kiêu ngạo, đã xây những thành phố như Zanarkand. Sin sẽ còn cho đến khi loài người chuộc hết tội.
 
-Sinh vật đã nuốt chửng Zanarkand có một cái tên: **Sin**. Nó xuất hiện bất ngờ, tàn phá những thị trấn, giết hàng nghìn người, rồi biến mất. Không ai có thể đánh bại nó. Không vũ khí nào làm nó tổn thương.
+Cách duy nhất để có vài năm bình yên là một nghi lễ. Một summoner, người triệu hồi, hành hương qua tất cả đền thờ của Spira, nhận sức mạnh của các linh hồn ở đó, rồi đến tàn tích Zanarkand nhận Final Aeon, linh thú cuối cùng, và đánh bại Sin. Sau đó là một khoảng bình yên gọi là Calm. Rồi Sin quay lại.
 
-Tôn giáo **Yevon** dạy người dân Spira rằng Sin là sự trừng phạt cho tội lỗi của loài người. Họ đã dùng máy móc, đã tạo ra những thành phố như Zanarkand, đã kiêu ngạo. Và Sin sẽ tồn tại cho đến khi loài người chuộc hết tội lỗi.
+Hãy để ý cấu trúc này. Một xã hội đối diện với một thảm họa lặp lại đã biến việc đối phó với nó thành tôn giáo: một con đường đã vạch sẵn, những trạm dừng thiêng liêng, một sự hy sinh ở cuối, và một lời hứa về sự cứu rỗi trong tương lai xa. Nghi lễ không giải quyết thảm họa. Nó làm cho thảm họa trở nên chịu đựng được, vì nó cho người ta một việc để làm và một ý nghĩa để tin.
 
-Chỉ có một cách để có được vài năm bình yên. Một **summoner**, người triệu hồi, đi hành hương qua tất cả những ngôi đền của Spira, cầu nguyện với những linh hồn ở đó, nhận sức mạnh của họ. Rồi đến tàn tích Zanarkand, nhận **Final Aeon**, linh thú triệu hồi cuối cùng. Và đánh bại Sin.
+## Con đường thẳng
 
-Sau đó là một khoảng thời gian bình yên, gọi là **Calm**. Rồi Sin quay lại.
+*Final Fantasy X* thường bị chê là tuyến tính: phần lớn trò chơi là đi trên một con đường duy nhất, từ thị trấn này sang đền thờ khác, gần như không có tự do khám phá. Lời chê đúng về mặt thiết kế. Nhưng đọc theo luận đề của trò chơi, sự tuyến tính ấy có nghĩa.
 
-## Yuna
+Một chuyến hành hương là tuyến tính theo định nghĩa. Người hành hương không lang thang; họ đi theo một lộ trình mà những người trước đã đi, dừng ở những điểm mà truyền thống quy định. Bản đồ của Spira là bản đồ của một nghi lễ. Và việc người chơi không thể rẽ khỏi con đường ấy chính là trải nghiệm của Yuna: một người được dạy từ bé rằng chỉ có một con đường, và con đường ấy dẫn đến cái chết của mình.
 
-Tidus gặp **Yuna**. Một cô gái trẻ, hiền lành, luôn mỉm cười. Cô vừa trở thành summoner, và chuẩn bị bắt đầu cuộc hành hương của mình. Cha cô, Braska, là summoner đã đánh bại Sin mười năm trước.
+## Điệu múa trên mặt nước
 
-Tidus tham gia nhóm hộ vệ của Yuna. Anh nghĩ rằng nếu đi đến Zanarkand, anh sẽ tìm được đường về nhà. Và dọc đường, anh dần yêu Yuna.
+Tidus gặp Yuna, một summoner trẻ vừa bắt đầu hành hương, con gái của Braska, summoner đã đánh bại Sin mười năm trước. Anh gia nhập đoàn hộ vệ của cô cùng Wakka, vận động viên blitzball mộ đạo; Lulu, pháp sư lạnh lùng đã mất người yêu; Kimahri, chiến binh tộc Ronso ít nói; và Auron, người lính già bí ẩn từng hộ vệ cho cha Yuna. Bài trên Gamek nhận xét các nhân vật được xây dựng bình dị và rất đời. Mỗi người mang một vết thương, và mỗi người đều biết một điều mà Tidus không biết.
 
-Một bài viết tiếng Việt trên Gamek, *"Final Fantasy X — Cuộc hành hương giàu cảm xúc"*, nhận xét rằng game có cách xây dựng nhân vật rất có chiều sâu, bình dị và rất đời. Mình đồng ý. Những người trong nhóm của Yuna không phải anh hùng. Wakka, vận động viên blitzball mộ đạo, ghét những người Al Bhed dùng máy móc. Lulu, pháp sư lạnh lùng, đã mất người yêu. Kimahri, chiến binh tộc Ronso ít nói, bảo vệ Yuna từ khi cô còn nhỏ. Auron, người lính già bí ẩn, từng là hộ vệ của cha Yuna. Mỗi người mang một vết thương. Và mỗi người đều biết một điều mà Tidus không biết.
+Cảnh ở Kilika là nơi điều đó lộ ra mà không ai nói. Sin vừa tấn công thị trấn, hàng trăm người chết. Yuna làm nghi lễ Sending để đưa linh hồn họ về cõi bên kia. Cô bước ra mặt nước giữa những chiếc quan tài trôi bồng bềnh và múa, xoay tròn chậm rãi với cây gậy summoner, trong khi những đốm sáng bay lên từ quan tài và người thân đứng khóc trên bến.
 
-## Điều mà mọi người biết
+Tidus thấy một nghi lễ đẹp. Những người khác thấy một lời nhắc nhở về điều chờ Yuna ở cuối đường. Đây là sức mạnh của cấu trúc trớ trêu: cùng một cảnh, hai lớp nghĩa, và người chơi đứng ở lớp ngây thơ. Chỉ khi biết sự thật, ta mới nhìn lại được điệu múa ấy như nó là: một cô gái đang tập dượt cho đám tang của chính mình.
 
-Mình nghĩ cảnh hay nhất ở nửa đầu *Final Fantasy X* là cảnh ở **Kilika**.
+## Tiếng cười như một màn trình diễn
 
-Sin vừa tấn công thị trấn Kilika. Hàng trăm người chết. Và Yuna, summoner trẻ, làm một nghi lễ gọi là **Sending**, đưa linh hồn những người chết về cõi bên kia. Nếu không được đưa đi, họ sẽ biến thành quái vật.
+Rồi đến cảnh nổi tiếng nhất và bị chế giễu nhiều nhất của trò chơi. Ở Luca, Yuna bảo Tidus thử cười thật to cho vui lên. Tidus cố, và tiếng cười của anh gượng gạo, đơ cứng, khó chịu đến buồn cười. Yuna phì cười, bảo anh cười to hơn nữa, và họ cùng cười.
 
-Yuna bước ra mặt nước, nơi những chiếc quan tài trôi bồng bềnh. Và cô nhảy múa. Trên mặt nước. Cầm cây gậy summoner, xoay tròn, chậm rãi. Những đốm sáng bay lên từ những chiếc quan tài, quấn quanh cô, rồi bay lên trời. Những người thân đứng trên bến cảng, khóc.
+Cảnh ấy thành meme, bị remix hàng trăm lần. Nhưng nó gượng là có chủ ý. Năm 2016, James Arnold Taylor, người lồng tiếng Tidus bản tiếng Anh, giải thích rằng sự gượng gạo hoàn toàn cố ý, bản tiếng Nhật cũng thế, và biên kịch Kazushige Nojima kể đó là thứ ông từng tập trong các lớp diễn xuất. Bài trên Sidequest có tựa đề nói thẳng: cảnh cười của Tidus thật ra hay.
 
-Tidus nhìn Yuna nhảy, và không hiểu. Anh nghĩ đó chỉ là một nghi lễ.
+Đặt cảnh ấy vào cấu trúc của trò chơi, nó còn hay hơn. Đây là hai người đang *diễn* niềm vui, một người vì không biết phải làm gì với nỗi buồn, một người vì đang giấu một sự thật quá nặng. Tiếng cười phải gượng; nếu nó tự nhiên, cảnh ấy sẽ là nói dối. Và cả Spira cũng đang làm điều tương tự với những khoảng Calm của nó: những màn trình diễn hạnh phúc giữa hai lần thảm họa.
 
-Nhưng mọi người khác trong nhóm đều biết. Mỗi chiếc quan tài trên mặt nước là một lời nhắc nhở về điều đang chờ Yuna ở cuối cuộc hành hương.
+## Sự thật và lời nói dối
 
-## Tiếng cười
+Rồi Tidus biết sự thật: triệu hồi Final Aeon sẽ giết chết người triệu hồi. Mọi summoner đánh bại Sin đều chết. Cha Yuna đã chết như vậy. Yuna biết từ đầu, mọi người trong đoàn đều biết, trừ anh. Tất cả những nụ cười của cô, những lần cô nói về tương lai, đều đến từ một người biết mình sắp chết. Ở hồ Macalania, Yuna khóc một mình dưới nước; Tidus tìm thấy cô, và họ hôn nhau giữa những đốm sáng trong khi *Suteki da ne* vang lên.
 
-Và rồi là cảnh nổi tiếng nhất của *Final Fantasy X*. Cảnh bị chế giễu nhiều nhất lịch sử game.
+Và rồi lớp sâu hơn: tôn giáo Yevon là một lời nói dối. Sin không bao giờ chết hẳn. Final Aeon, sau khi đánh bại Sin, sẽ trở thành Sin mới. Mỗi lần, một summoner hy sinh, một hộ vệ trở thành Final Aeon rồi trở thành Sin. Những người lãnh đạo Yevon biết, và duy trì vòng lặp vì nó giữ họ ở vị trí quyền lực. Thậm chí Auron, người hộ vệ dày dạn, hóa ra cũng đã chết từ lâu và vẫn còn ở lại.
 
-Ở thành phố Luca, sau một trận blitzball, Tidus và Yuna đứng nói chuyện. Yuna bảo Tidus thử cười to lên, để vui hơn. Tidus cố. Và tiếng cười của anh gượng gạo, đơ cứng, khó chịu đến mức buồn cười. *"Ha... ha... ha... HA HA HA HA!"* Yuna phì cười, rồi bảo anh cười to hơn nữa. Và họ cùng cười.
+Đây là nơi chuyến hành hương lật ngược. Nghi lễ không phải là con đường đến cứu rỗi; nó là cỗ máy tái sản xuất thảm họa. Sự hy sinh không chấm dứt khổ đau; nó nuôi khổ đau. Và Sin hiện tại là Jecht, cha của Tidus, người đã đến Spira mười năm trước, trở thành hộ vệ của Braska, hy sinh để thành Final Aeon, rồi thành chính con quái vật đã nuốt Zanarkand. Người cha mà Tidus ghét, kẻ nghiện rượu luôn chế giễu anh là đứa trẻ hay khóc, đã hy sinh tất cả cho một thế giới, và bị biến thành tai họa của nó.
 
-Cảnh ấy đã thành meme, bị remix hàng trăm lần. Nhưng có một sự thật mà nhiều người không biết: **nó gượng là có chủ ý**.
+## Người kể chuyện là một giấc mơ
 
-Năm 2016, James Arnold Taylor, người lồng tiếng Tidus bản tiếng Anh, giải thích rằng sự gượng gạo ấy hoàn toàn cố ý, và bản lồng tiếng Nhật cũng làm y như vậy. Ông kể đã hỏi biên kịch Kazushige Nojima về cảnh này. Nojima trả lời rằng cười gượng là thứ chính ông từng tập trong các lớp học diễn xuất. Nhà sản xuất Yoshinori Kitase sau này cũng nói tiếng cười được viết để nghe gượng ép.
+Đoàn hộ vệ quyết định phá vòng lặp: không triệu hồi Final Aeon, không hy sinh ai, tìm cách đánh bại Sin vĩnh viễn. Họ tìm ra cách. Nhưng Zanarkand mà Tidus đến từ đó không phải Zanarkand thật. Nó là giấc mơ của các Fayth, những linh hồn đã hy sinh để thành aeon, mơ về thành phố của một nghìn năm trước. Tidus là một phần của giấc mơ ấy. Khi Sin bị đánh bại và các Fayth được giải thoát, anh sẽ biến mất.
 
-Hãy nhìn bối cảnh. Đây là hai người đang cố tỏ ra vui vẻ trong khi mọi thứ xung quanh đều buồn. Yuna đang gánh một sự thật mà cô không nói ra. Tiếng cười **phải** gượng. Nếu nó tự nhiên, cảnh đó sẽ là nói dối. Có một bài trên Sidequest tên là *"Cảnh cười của Tidus thật ra hay"*. Mình đồng ý.
+Người phải hy sinh, cuối cùng, không phải Yuna. Là Tidus.
 
-## Sự thật
+Đến đây, lời mời ở đầu trò chơi, "hãy nghe câu chuyện của tôi", có nghĩa trọn vẹn. Người kể chuyện là một người không có thật, kể lại hành trình mà ở cuối, anh sẽ không còn tồn tại. Cấu trúc trớ trêu xoay một vòng: suốt trò chơi, Tidus là người duy nhất không biết Yuna sẽ chết; ở cuối, chính anh là người phải ra đi, và lần này Yuna mới là người biết.
 
-Rồi Tidus biết sự thật.
+## Tiếng huýt sáo
 
-Triệu hồi Final Aeon sẽ **giết chết người triệu hồi**. Mỗi summoner đã đánh bại Sin đều chết. Cha của Yuna đã chết như vậy. Và Yuna đang đi đến cái chết của chính mình. Cô biết từ đầu. Mọi người trong nhóm đều biết. Trừ Tidus.
+Cảnh cuối, Sin đã bị đánh bại, và Tidus mờ dần. Yuna chạy đến ôm anh, xuyên qua anh như qua một bóng ma, ngã xuống sàn, không quay lại, và nói rằng cô yêu anh. Tidus ôm cô từ phía sau dù cô không cảm nhận được, rồi nhảy khỏi phi thuyền, biến vào bầu trời nơi cha anh và những người đã chết đang chờ.
 
-Mình nghĩ đó là khoảnh khắc mà *Final Fantasy X* trở thành một bi kịch. Tất cả những nụ cười của Yuna, những lần cô nói về tương lai, những lần cô động viên Tidus, đều được nói bởi một người biết mình sắp chết. Và tiếng cười gượng ở Luca, giờ nghe lại, không còn buồn cười nữa.
+Trước đó, Tidus từng dạy Yuna huýt sáo, nói rằng nếu cô huýt sáo, anh sẽ chạy đến. Ở cuối, sau bài phát biểu trước dân Spira rằng những người đã mất sẽ không bị lãng quên, Yuna đặt hai ngón tay lên môi và huýt sáo.
 
-Có một cảnh ở hồ Macalania mà mình nghĩ là cảnh lãng mạn nhất trong lịch sử *Final Fantasy*. Yuna, biết mình sắp chết, khóc một mình dưới nước. Tidus tìm thấy cô. Và họ hôn nhau dưới mặt hồ, giữa những đốm sáng, trong khi bài hát *Suteki da ne* vang lên.
-
-## Lời nói dối
-
-Càng đi, nhóm của Yuna càng phát hiện ra rằng tôn giáo Yevon là một lời nói dối.
-
-Sin không bao giờ chết hẳn. Final Aeon, sau khi đánh bại Sin, sẽ **trở thành** Sin mới. Một vòng lặp vô tận. Mỗi lần, một summoner hy sinh. Mỗi lần, một hộ vệ trở thành Final Aeon, và rồi trở thành Sin. Và những người lãnh đạo Yevon biết điều đó. Họ duy trì vòng lặp, vì nó cho họ quyền lực.
-
-Và Sin hiện tại là **Jecht**. Cha của Tidus. Người đã đến Spira mười năm trước, theo cùng một cách như Tidus. Người đã trở thành hộ vệ của Braska, cha của Yuna. Và người đã hy sinh để trở thành Final Aeon, rồi trở thành Sin.
-
-Tidus ghét cha mình. Jecht là một ngôi sao blitzball nổi tiếng, nghiện rượu, luôn chế giễu Tidus, gọi anh là đứa trẻ hay khóc. Rồi một ngày Jecht biến mất. Và giờ Tidus biết rằng cha mình đã ở Spira suốt thời gian ấy, đã hy sinh tất cả để cứu thế giới này. Và đã trở thành con quái vật nuốt chửng Zanarkand.
-
-Một bài viết tiếng Việt khác trên Gamek, *"Final Fantasy X — Trưởng thành cùng ký ức"*, kể về khoảnh khắc Tidus chứng kiến cảnh hoang tàn của Zanarkand thật. Mình nghĩ đó là khoảnh khắc mà Tidus mất tất cả: thành phố của anh, con đường về nhà, và hình ảnh về người cha mà anh ghét.
-
-## Phá vỡ vòng lặp
-
-Nhóm của Yuna quyết định phá vỡ vòng lặp. Không triệu hồi Final Aeon. Không hy sinh ai. Tìm một cách khác để đánh bại Sin, mãi mãi.
-
-Và họ tìm ra cách. Nhưng nó có một cái giá.
-
-Zanarkand mà Tidus đến từ đó không phải là Zanarkand thật. Nó là một **giấc mơ**. Những linh hồn được gọi là Fayth, những người đã hy sinh để trở thành aeon, đang mơ về Zanarkand của một nghìn năm trước. Và Tidus là một phần của giấc mơ ấy. Khi Sin bị đánh bại vĩnh viễn, khi các Fayth được giải thoát và ngừng mơ, Tidus sẽ biến mất.
-
-Người phải hy sinh, cuối cùng, không phải Yuna. Mà là Tidus.
-
-## Huýt sáo
-
-Cảnh cuối, Sin đã bị đánh bại. Spira được cứu. Và Tidus bắt đầu mờ dần.
-
-Anh nhảy khỏi phi thuyền. Yuna chạy đến ôm anh. Và cô xuyên qua anh, như xuyên qua một bóng ma. Cô ngã xuống sàn. Không quay lại. Và nói *"Em yêu anh."*
-
-Tidus đứng sau cô. Anh ôm cô từ phía sau, dù cô không cảm nhận được. Rồi anh bước đi, nhảy khỏi phi thuyền, và biến mất vào bầu trời, nơi cha anh và những người đã chết đang chờ.
-
-Trước đó, trong game, Tidus từng dạy Yuna huýt sáo. Anh nói với cô rằng nếu cô huýt sáo, anh sẽ chạy đến. Ở cuối game, trong bài phát biểu trước người dân Spira, Yuna nói rằng những người đã mất sẽ không bị lãng quên. Rồi cô đặt hai ngón tay lên môi, và huýt sáo.
-
-Sau cảnh đó thì không ai cười nữa.
-
-## Lời kết
-
-Chín điểm. *Final Fantasy X* là game *Final Fantasy* đầu tiên có lồng tiếng toàn bộ, đầu tiên có môi trường 3D trên PS2. Cũng vì là lần đầu, nên những cảnh như cảnh cười trở nên dễ bị chế giễu: khán giả chưa quen nghe nhân vật game nói chuyện như phim. Phần đầu game tuyến tính, nhiều đoạn chỉ là đi thẳng một đường. Và một số trò chơi phụ, như blitzball, có thể làm nhiều người phát điên.
-
-Nhưng mình nghĩ *Final Fantasy X* là một trong những câu chuyện tình yêu hay nhất trong lịch sử game. Một cô gái biết mình sắp chết, vẫn mỉm cười. Một chàng trai không biết mình là giấc mơ, vẫn chiến đấu. Và một tiếng cười gượng gạo ở Luca, mà lần tới thấy meme, bạn sẽ biết nó buồn hơn nhiều so với vẻ ngoài.
+Đó là nghi lễ cuối cùng của trò chơi, và nó khác mọi nghi lễ trước. Không có đền thờ, không có summoner, không có sự hy sinh được quy định. Chỉ có một cô gái gọi một người không thể trả lời, bằng một tín hiệu mà hai người tự đặt ra. *Final Fantasy X* đã đi qua cả một tôn giáo để đến đây: từ những nghi lễ được kế thừa và hóa ra là dối trá, đến một nghi lễ nhỏ do chính con người tạo ra để giữ ký ức về nhau. Lần tới thấy meme tiếng cười ở Luca, người ta có thể nhớ rằng trong trò chơi này, mọi màn trình diễn hạnh phúc đều được dựng trên một nỗi buồn mà không ai nói ra.
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Elden Ring | エルデンリング | Đi Qua Đống Đổ Nát Của Một Thời Hoàng Kim"
 description: "Phân tích — Hidetaka Miyazaki, George R.R. Martin, FromSoftware, 2022"
-tags: ["Game", "Review", "RPG"]
+tags: ["Game", "Analysis", "RPG"]
 related_media: ["games:elden-ring"]
 date: 2026-11-17
 ---
@@ -86,11 +86,11 @@ Bạn gặp Ranni trong một tòa tháp bỏ hoang, một người phụ nữ n
 
 Một nhà báo của VG247 cho rằng Ranni mới là nhân vật chính thật sự của *Elden Ring*. Mình hiểu vì sao. Trong một thế giới đầy những bán thần bám víu vào quá khứ, Ranni là người duy nhất muốn một thứ hoàn toàn mới. Không phải sửa chữa trật tự cũ, mà rời bỏ nó. Và cái kết của bà, nếu bạn đi đến cùng, là một trong những cái kết đẹp và kỳ lạ nhất mà FromSoftware từng làm.
 
-## Lời kết
+## Những kẻ Ô Uế nhặt mảnh vỡ
 
-Mười điểm. *Elden Ring* giành giải Game of the Year tại The Game Awards 2022, và bán được hàng chục triệu bản. Nhưng con số không phải lý do mình chấm nó mười điểm.
+*Elden Ring* giành giải Game of the Year tại The Game Awards 2022 và bán được hàng chục triệu bản. Nhưng điều đáng giữ lại không nằm ở những con số.
 
-Mình chấm mười vì *Elden Ring* là một trong số rất ít tác phẩm cho người ta cảm giác của sự khám phá thuần túy. Một thế giới rộng lớn, đẹp đẽ, tàn nhẫn, đầy những câu chuyện về những người từng vĩ đại và nay đã sụp đổ. Martin cho nó một lịch sử. Miyazaki biến lịch sử ấy thành một đống đổ nát. Và chúng ta, những Tarnished, những kẻ Ô Uế, đi qua đống đổ nát ấy, nhặt lên từng mảnh vỡ, và tự ghép lại câu chuyện của mình.
+*Elden Ring* là một trong số rất ít tác phẩm cho người ta cảm giác của sự khám phá thuần túy. Một thế giới rộng lớn, đẹp đẽ, tàn nhẫn, đầy những câu chuyện về những người từng vĩ đại và nay đã sụp đổ. Martin cho nó một lịch sử. Miyazaki biến lịch sử ấy thành một đống đổ nát. Và chúng ta, những Tarnished, những kẻ Ô Uế, đi qua đống đổ nát ấy, nhặt lên từng mảnh vỡ, và tự ghép lại câu chuyện của mình.
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Elfen Lied | エルフェンリート | Tiếng Hát Của Người Bị Ruồng Bỏ"
 description: "Phân tích — Lynn Okamoto, Mamoru Kanbe, Arms, 2004"
-tags: ["Review", "Horror"]
+tags: ["Analysis", "Horror"]
 related_media: ["anime:elfen-lied"]
 date: 2026-11-17
 ---
@@ -98,9 +98,9 @@ Anime năm 2004 có mười ba tập, và cái kết của nó rẽ khỏi manga
 
 Mình sẽ không kể chi tiết. Chỉ nói rằng Kouta, khi nhớ lại tất cả, phải đối mặt với Lucy. Và cái kết là một trong những cái kết mơ hồ nhất mà mình từng xem. Một chiếc đồng hồ. Một bóng người ở cổng. Và ta không biết đó là ai.
 
-## Lời kết
+## Quái vật bẩm sinh hay được tạo ra
 
-Chín điểm. *Elfen Lied* có nhiều chỗ đáng chê. Fan service quá nhiều, đôi khi đặt cạnh những cảnh bạo lực một cách khó chịu. Những cảnh bạo lực đôi khi chỉ để gây sốc. CBR từng viết rằng *Elfen Lied*, bộ anime "gai góc nhất" một thời, đã không giữ được giá trị theo thời gian. Và có những bài review cho rằng phim cố tỏ ra sâu sắc nhưng chỉ chạm đến các chủ đề một cách hời hợt.
+*Elfen Lied* có nhiều chỗ đáng chê. Fan service quá nhiều, đôi khi đặt cạnh những cảnh bạo lực một cách khó chịu. Những cảnh bạo lực đôi khi chỉ để gây sốc. CBR từng viết rằng *Elfen Lied*, bộ anime "gai góc nhất" một thời, đã không giữ được giá trị theo thời gian. Và có những bài review cho rằng phim cố tỏ ra sâu sắc nhưng chỉ chạm đến các chủ đề một cách hời hợt.
 
 Mình hiểu những lời chê ấy, và đồng ý với nhiều điều. Nhưng *Elfen Lied* cũng có những khoảnh khắc mà mình không nghĩ anime khác làm được. Một con quái vật giết hàng chục người, và ta vẫn khóc cho cô ấy. Không phải vì ta tha thứ cho cô. Mà vì ta hiểu cô bắt đầu từ đâu: một đứa trẻ có sừng, trong một trại mồ côi, ôm một chú chó con.
 
