@@ -1,7 +1,7 @@
 ---
 title: "Disco Elysium | Hai Mươi Bốn Giọng Nói Trong Đầu Một Thám Tử Hỏng"
 description: "Phân tích — Robert Kurvitz, ZA/UM, 2019"
-tags: ["Game", "Review", "RPG"]
+tags: ["Game", "Analysis", "RPG"]
 related_media: ["games:disco-elysium-the-final-cut"]
 cover: "https://cdn.cloudflare.steamstatic.com/steam/apps/632470/library_hero.jpg"
 date: 2026-11-17
@@ -116,11 +116,11 @@ Năm 2022, Robert Kurvitz, giám đốc nghệ thuật Aleksander Rostov, và bi
 
 Những người viết ra một trò chơi về những con người bị cuốn vào cách mạng rồi mất tất cả, cuối cùng lại mất chính tác phẩm của mình. Mình thấy nó giống một đoạn kết mà *Disco Elysium* tự viết cho chính nó.
 
-## Lời kết
+## Một tiểu thuyết để sống trong đó
 
-Mười điểm. *Disco Elysium* không dành cho tất cả mọi người. Nó chậm, toàn chữ, không có chiến đấu, và đôi khi khó chịu đến mức khiến bạn muốn tắt máy. Nhưng nó là một trong số rất ít trò chơi mà mình nghĩ xứng đáng được gọi là văn chương. Một cuốn tiểu thuyết mà bạn không đọc, mà sống trong đó, với hai mươi bốn giọng nói trong đầu, và một chiếc cà vạt biết nói.
+*Disco Elysium* không dành cho tất cả mọi người. Nó chậm, toàn chữ, không có chiến đấu, và đôi khi khó chịu đến mức khiến bạn muốn tắt máy. Nhưng nó là một trong số rất ít trò chơi mà mình nghĩ xứng đáng được gọi là văn chương. Một cuốn tiểu thuyết mà bạn không đọc, mà sống trong đó, với hai mươi bốn giọng nói trong đầu, và một chiếc cà vạt biết nói.
 
-Bài trên Vietgame.asia gọi nó là một tuyệt tác. Mình đồng ý. Và nếu bạn chơi, hãy làm một điều: khi Kim Kitsuragi nhìn bạn qua cặp kính, im lặng, chờ đợi, hãy cố làm một người mà ông có thể tin tưởng.
+Bài trên Vietgame.asia gọi nó là một tuyệt tác. Và nếu bạn chơi, hãy làm một điều: khi Kim Kitsuragi nhìn bạn qua cặp kính, im lặng, chờ đợi, hãy cố làm một người mà ông có thể tin tưởng.
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Dishonored | Hỗn Loạn Và Hậu Quả"
 description: "Phân tích — Raphaël Colantonio, Harvey Smith, Arkane Studios, 2012"
-tags: ["Review", "Game"]
+tags: ["Analysis", "Game"]
 related_media: ["games:dishonored"]
 date: 2026-11-17
 ---
@@ -98,11 +98,11 @@ Nếu Dunwall hỗn loạn, thành phố sụp đổ. Những người bạn qua
 
 Mình nghĩ đó là một trong những lựa chọn thiết kế can đảm nhất. Không có cái kết "tốt" cho người chơi bạo lực. Bạn đã giết hàng trăm người. Thành phố đã trả giá. Và game không giả vờ rằng mọi thứ ổn.
 
-## Lời kết
+## Thứ còn lại sau bạo lực
 
-Chín điểm. Cốt truyện chính khá đơn giản, có thể đoán trước. Corvo là nhân vật câm, khá nhạt. Và cú phản bội ở giữa game, mình nghĩ ai chơi cũng thấy trước.
+Cốt truyện chính của *Dishonored* khá đơn giản, Corvo là nhân vật câm khá nhạt, và cú phản bội giữa game dễ đoán. Những điểm yếu ấy cho thấy trò chơi không đặt sức nặng vào câu chuyện được kể, mà vào câu chuyện người chơi tự viết bằng cách đối xử với thành phố.
 
-Nhưng thành phố chạy bằng dầu cá voi ấy thì mình nhớ mãi. Một thành phố xây dựng trên sự tàn sát, đang chết dần vì dịch bệnh, nơi bạn có thể là một bóng ma giết người, hoặc một bóng ma không bao giờ chạm vào ai. Và một cô bé mười tuổi, ngồi vẽ, quan sát bạn, học từ bạn cách trở thành một người lớn.
+Và thành phố chạy bằng dầu cá voi ấy là thứ ở lại lâu nhất. Một thành phố xây dựng trên sự tàn sát, đang chết dần vì dịch bệnh, nơi bạn có thể là một bóng ma giết người, hoặc một bóng ma không bao giờ chạm vào ai. Và một cô bé mười tuổi, ngồi vẽ, quan sát bạn, học từ bạn cách trở thành một người lớn.
 
 ---
 

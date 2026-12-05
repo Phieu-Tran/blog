@@ -1,118 +1,77 @@
 ---
 title: "Death Note | デスノート Quyển Sổ Thiên Mệnh | Công Lý Của Một Vị Thần"
 description: "Phân tích — Tsugumi Ohba, Takeshi Obata, Madhouse, 2006"
-tags: ["Review", "Psychological"]
+tags: ["Analysis", "Psychological"]
 related_media: ["anime:death-note"]
 date: 2026-11-17
 ---
 ![Poster Death Note](https://cdn.myanimelist.net/images/anime/1079/138100.jpg)
 *Death Note (2006–2007) — Madhouse, đạo diễn Tetsuro Araki, dựa trên manga của Tsugumi Ohba và Takeshi Obata.*
 
-> [!warning] Bài viết tiết lộ toàn bộ cốt truyện, kể cả cái kết.
+> [!warning] Spoilers
+> Bài viết bàn về toàn bộ cốt truyện, kể cả cái chết của L và cái kết.
 
-## Một thần chết buồn chán
+Trong *Death Note*, vũ khí giết người là một cuốn sổ, và cách giết người là viết. Không có súng, không có thuốc độc, không có máu trên tay. Chỉ có một cây bút, một cái tên, và bốn mươi giây.
 
-*Death Note* bắt đầu với sự buồn chán.
+Người ta thường đọc *Death Note* như một câu đố đạo đức: nếu có quyền tuyệt đối để trừng phạt kẻ xấu, ta có thành kẻ xấu không? Câu trả lời của bộ phim rõ ràng là có. Nhưng mình nghĩ điều thú vị hơn nằm ở chính hình thức của quyền lực ấy. Light Yagami không chỉ là một kẻ giết người. Anh là một *tác giả*: người tin rằng mình có thể viết lại thế giới thành một câu chuyện có trật tự. Và *Death Note* là câu chuyện về điều xảy ra khi giấc mơ làm tác giả ấy trở thành thật.
 
-Ở thế giới của các thần chết, **Ryuk** buồn chán. Các thần chết khác ngồi đánh bạc, ngủ, chẳng làm gì cả. Thế giới của họ là một sa mạc xám xịt, không có gì xảy ra. Vì vậy Ryuk thả một cuốn sổ đen xuống thế giới loài người. Chỉ để xem chuyện gì xảy ra.
+## Hai kẻ buồn chán
 
-Ở thế giới loài người, **Light Yagami** cũng buồn chán. Mười bảy tuổi, học sinh giỏi nhất nước Nhật, con trai một cảnh sát cấp cao, đẹp trai, được mọi người quý mến. Mọi thứ đều quá dễ dàng. Anh ngồi trong lớp, nhìn ra cửa sổ, và nghĩ rằng thế giới này đang mục nát.
+Câu chuyện bắt đầu từ sự buồn chán, ở hai thế giới cùng lúc. Ở cõi thần chết, Ryuk chán, vì các thần chết khác chỉ đánh bạc và ngủ trong một sa mạc xám không có gì xảy ra. Ông thả một cuốn sổ đen xuống thế giới loài người, chỉ để xem chuyện gì xảy ra. Ở thế giới loài người, Light Yagami cũng chán: mười bảy tuổi, học sinh giỏi nhất nước, con trai một cảnh sát cấp cao, mọi thứ đều quá dễ. Anh nhìn ra cửa sổ lớp học và nghĩ rằng thế giới đang mục nát.
 
-Rồi anh nhìn thấy một cuốn sổ đen rơi xuống sân trường. Trên bìa có dòng chữ: *Death Note*. Bên trong là những quy tắc: người nào bị viết tên vào cuốn sổ này sẽ chết.
+Sự cân xứng này không chỉ là cách mở truyện cho gọn. Nó đặt ra nguồn gốc của cả bi kịch. Light không cầm cuốn sổ vì bị áp bức, vì bất công, vì một mất mát cá nhân. Anh cầm nó vì anh có quá nhiều mà không có gì để làm. Lý tưởng công lý của anh nảy ra trên nền của sự trống rỗng. Và Ryuk, kẻ cũng đang chán, nhìn thấy ở anh một thứ giải trí đáng giá. Ngay từ đầu, câu chuyện được đặt dưới con mắt của một khán giả.
 
-Hai sinh vật buồn chán, ở hai thế giới. Và cả câu chuyện là những gì xảy ra khi họ gặp nhau.
+## Viết như giết
 
-## Tên đầu tiên
+Light thử cuốn sổ với một kẻ bắt cóc đang giữ con tin trên tivi. Bốn mươi giây sau, hắn gục xuống. Anh hoảng sợ, rồi thử lại, rồi sau vài ngày, nỗi sợ biến mất và một ý tưởng thay vào: dùng cuốn sổ để làm sạch thế giới, giết mọi tội phạm, tạo ra một thế giới mà không ai dám làm điều ác. Anh sẽ là vị thần của thế giới mới.
 
-Light không tin. Anh nghĩ đó là một trò đùa. Nhưng anh thử. Trên tivi, một kẻ bắt cóc đang giữ con tin trong một trường mẫu giáo. Light viết tên hắn vào cuốn sổ. Bốn mươi giây sau, kẻ bắt cóc gục xuống, chết vì đau tim.
+Hãy để ý cách Light thực thi công lý. Anh không gặp nạn nhân, không nhìn thấy họ chết, không chạm vào ai. Anh đọc tên trên báo, xem mặt trên tivi, và viết. Quyền lực của anh hoàn toàn là quyền lực của văn bản: biến một con người thành một cái tên, và một cái tên thành một dòng chữ có thể xóa sổ người đó.
 
-Light hoảng sợ. Anh đã giết người. Rồi anh thử lại. Một tên côn đồ đang quấy rối một cô gái trên phố. Light viết tên hắn. Hắn chết, bị xe tải đâm.
+Đây là lý do vì sao *Death Note* đáng sợ hơn một câu chuyện về sát nhân thông thường. Khoảng cách giữa Light và cái chết là khoảng cách của tờ giấy. Không có gì trong hành động ấy buộc anh phải cảm thấy sức nặng của nó. Và Madhouse, dưới bàn tay đạo diễn Tetsuro Araki, dựng những cảnh viết tên như những cảnh hành động: góc máy kịch tính, nhạc thánh ca, những đường nét bay khắp màn hình. Cảnh nổi tiếng nhất là cảnh Light vừa ăn khoai tây chiên vừa viết, dưới mắt camera giám sát của L, với một chiếc tivi nhỏ và một mẩu giấy xé từ cuốn sổ giấu trong túi khoai. Một cậu học sinh ăn vặt, và tội phạm trên thế giới tiếp tục chết. Bộ phim cố tình làm cho việc giết người trông giống việc học bài. Đó là điều kinh hoàng nhất ở nó.
 
-Và sau vài ngày, nỗi sợ của Light biến mất. Thay vào đó là một ý tưởng. Anh có thể dùng cuốn sổ này để làm sạch thế giới. Giết tất cả những kẻ tội phạm. Tạo ra một thế giới mà không ai dám làm điều ác, vì ai cũng biết rằng mình sẽ chết.
+## Khán giả của Kira
 
-Anh sẽ trở thành vị thần của thế giới mới.
+Tội phạm khắp thế giới chết vì đau tim, và người ta đặt cho kẻ giết người bí ẩn một cái tên: Kira, từ chữ "killer" đọc kiểu Nhật. Rồi điều đáng sợ hơn xảy ra: người ta ủng hộ Kira. Tỷ lệ tội phạm giảm. Các trang web tôn vinh Kira mọc lên. Có người cầu nguyện với Kira.
 
-Khi Ryuk xuất hiện, trông như một con quái vật với nụ cười rộng đến mang tai và đôi mắt đỏ, Light không sợ. Anh đã viết đầy tên trong cuốn sổ. Ryuk ngạc nhiên. Và thích thú. Hóa ra con người thú vị hơn ông tưởng.
+Bài trên Spiderum "Light Yagami – Anh hùng thế hệ mới hay kẻ phản Chúa điển hình?" lập luận rằng một phần công chúng ủng hộ Kira vì họ cần cảm giác an toàn hơn là công lý thật. Đây là nhận xét sắc nhất về bộ phim. Light viết, nhưng anh cần người đọc. Quyền lực của Kira không chỉ đến từ cuốn sổ, mà từ một xã hội sẵn sàng tin vào câu chuyện anh viết: kẻ xấu chết, người tốt an toàn, thế giới đang sạch dần. Câu chuyện ấy đơn giản, thỏa mãn, và đủ để khiến người ta không hỏi ai được quyền viết nó.
 
-## Kira
+## L: người đọc ngược
 
-Tội phạm trên khắp thế giới bắt đầu chết vì đau tim. Người ta đặt cho kẻ giết người bí ẩn một cái tên: **Kira**, từ chữ "killer" phát âm theo kiểu Nhật.
+Đối thủ của Light là L, thám tử giỏi nhất thế giới, không ai biết tên thật, không ai biết mặt. Màn xuất hiện của L là một bài học về đọc. Một người đàn ông lên tivi tự xưng là L, tuyên bố sẽ bắt Kira. Light viết tên người ấy, và người ấy chết ngay trên sóng. Rồi màn hình chuyển sang một chữ L lớn, và giọng nói biến đổi tiết lộ: người vừa chết là một tử tù được dùng làm mồi; chương trình chỉ phát ở vùng Kanto; vậy Kira ở Kanto.
 
-Và rồi điều đáng sợ nhất xảy ra. Mọi người bắt đầu **ủng hộ** Kira. Tỷ lệ tội phạm giảm mạnh. Những trang web tôn vinh Kira xuất hiện. Người ta cầu nguyện với Kira. Một số người gọi Kira là đấng cứu thế.
+L không chống lại Light bằng sức mạnh. Anh chống lại bằng việc *đọc* những dấu vết mà việc viết để lại. Mỗi cái chết là một câu, và chuỗi những cái chết là một văn bản có thể phân tích: giờ chết, cách chết, ai biết được tên nạn nhân. Light là tác giả; L là nhà phê bình đọc văn bản để tìm ra tác giả. Cuộc đấu trí của nửa đầu bộ phim, một trong những cuộc đấu trí hay nhất anime từng làm, là cuộc đấu giữa người viết muốn ẩn danh và người đọc quyết tìm ra chữ ký.
 
-Một bài viết tiếng Việt trên Spiderum, *"Light Yagami – Anh hùng thế hệ mới hay kẻ phản Chúa điển hình?"*, lập luận rằng một phần công chúng ủng hộ Kira vì họ cần cảm giác an toàn hơn là công lý thật. Mình nghĩ đó là nhận xét sắc nhất về *Death Note*. Câu chuyện không chỉ về một người đàn ông với quyền năng tuyệt đối. Nó còn về những người sẵn sàng trao quyền năng ấy cho anh, miễn là họ cảm thấy an toàn.
+Và L, khác hẳn hình mẫu thám tử, ngồi xổm trên ghế, đi chân đất, ăn đồ ngọt liên tục, nói rằng ngồi bình thường sẽ làm khả năng suy luận giảm bốn mươi phần trăm. Anh nói về Kira một câu mà mình nghĩ là chìa khóa cho cả hai: Kira trẻ con và ghét thua cuộc, và L cũng vậy. Hai thiên tài nhìn nhau như hai tấm gương. Điều khác biệt duy nhất là L không bao giờ quên rằng những cái tên trong sổ là người.
 
-## L
+## Nụ cười trên gương mặt kẻ thắng
 
-Đối thủ của Light là **L**.
+Trên đường đi, Light giết những người không phải tội phạm. Raye Penber, đặc vụ FBI mà anh dùng như công cụ rồi giết. Naomi Misora, vị hôn thê của Raye, người gần như đã tìm ra sự thật. Mỗi lần, anh tự nhủ đó là cái giá cần thiết. Câu chuyện mà anh viết bắt đầu cần ngày càng nhiều nhân vật phụ phải chết để giữ cho cốt truyện chính đứng vững.
 
-Không ai biết tên thật của L. Không ai biết mặt anh. Anh là thám tử giỏi nhất thế giới, người đã giải quyết những vụ án mà không ai giải được. Và anh là người duy nhất coi Kira là một kẻ giết người, chứ không phải một vị thần.
+Ở tập 25, L chết. Anh ngã khỏi ghế, Light đỡ lấy, và trong những giây cuối cùng L nhìn lên thấy gương mặt Light: một nụ cười chiến thắng, méo mó. L nhìn thấy nụ cười ấy, biết mình đã đúng, rồi nhắm mắt.
 
-Màn xuất hiện đầu tiên của L là một trong những cảnh hay nhất của *Death Note*. Một người đàn ông xuất hiện trên tivi, tự giới thiệu là L, tuyên bố sẽ bắt Kira. Light, đang xem, viết tên người đàn ông ấy vào sổ. Người đàn ông chết ngay trên sóng truyền hình.
+Đây là khoảnh khắc đáng sợ nhất của bộ phim, và nó đáng sợ vì nó là lần duy nhất Light để lộ khuôn mặt thật của tác giả. Suốt hai mươi bốn tập, anh giữ vai cậu học sinh ngoan, người con hiếu thảo, cộng sự điều tra. Nụ cười ấy là lúc anh ký tên vào tác phẩm của mình. Và người duy nhất thấy chữ ký ấy là người sắp chết.
 
-Rồi màn hình chuyển sang một chữ L lớn, kiểu chữ gothic. Và một giọng nói biến đổi vang lên: người vừa chết là một tử tù được dùng làm mồi nhử. Chương trình này chỉ phát sóng ở vùng Kanto. Vậy Kira đang ở vùng Kanto.
+## Tác giả không còn người đọc
 
-Trong một cảnh, L đã thu hẹp vùng tìm kiếm từ cả thế giới xuống một khu vực. Và Light, lần đầu tiên trong đời, gặp một người thông minh ngang mình.
+Nửa sau, sau cái chết của L, thường bị coi là yếu hơn. Near và Mello không có sức hút của L, các âm mưu rối rắm hơn. Lời chê đúng. Nhưng nửa sau làm một việc cần thiết: nó cho thấy tác giả trở thành gì khi không còn ai đọc ngược mình. Light không còn là cậu học sinh có lý tưởng. Anh là một kẻ độc tài coi mọi người là công cụ, kể cả Misa, cô gái yêu anh đến mức đổi nửa phần đời còn lại lấy đôi mắt thần chết, kể cả cha anh, người chết trong cuộc điều tra Kira.
 
-L trông không giống thám tử chút nào. Anh ngồi xổm trên ghế, đi chân đất, ăn đồ ngọt liên tục, cầm mọi thứ bằng hai đầu ngón tay. Anh nói rằng nếu ngồi bình thường, khả năng suy luận của anh sẽ giảm bốn mươi phần trăm. Và anh nói về Kira một câu mà mình nghĩ là chìa khóa để hiểu cả L lẫn Light: Kira là một kẻ trẻ con và ghét thua cuộc. Và L cũng vậy.
-
-## Khoai tây chiên
-
-Nửa đầu *Death Note* là một trong những cuộc đấu trí hay nhất từng được làm thành anime. Mỗi tập là một nước cờ. Light đi một bước, L đáp lại. Light đặt bẫy, L nhìn thấu.
-
-Có một cảnh mà ai xem *Death Note* cũng nhớ. L, nghi ngờ Light, cho lắp camera giám sát khắp nhà anh. Light biết. Và anh tiếp tục giết tội phạm, ngay dưới mắt camera.
-
-Anh làm điều đó bằng một túi **khoai tây chiên**. Bên trong túi, anh giấu một chiếc tivi nhỏ và một mẩu giấy xé từ Death Note. Anh ngồi học bài, thò tay vào túi khoai, ăn một miếng, viết một cái tên. Ăn một miếng, viết một cái tên. Trên camera, chỉ là một cậu học sinh đang ăn vặt trong lúc học. Và tội phạm trên khắp thế giới tiếp tục chết.
-
-Madhouse và đạo diễn Tetsuro Araki biến những cảnh như vậy, một cậu học sinh ăn khoai tây chiên, thành những cảnh hồi hộp như phim hành động. Những góc máy kịch tính, những khuôn mặt cận cảnh, những đoạn nhạc thánh ca. Một cảnh Light viết tên vào sổ có thể dài như một trận đánh, với nhạc nền dồn dập và những đường kẻ bay khắp màn hình.
-
-## Ai là Chúa?
-
-Một bài viết tiếng Việt khác trên Spiderum đặt câu hỏi: *"Ai là 'Chúa' trong Death Note?"* Và câu trả lời của bài viết là: không phải Light. Light chỉ là một người mượn quyền năng của thần chết, rồi khoác lên mình chiếc áo choàng công lý.
-
-Mình nghĩ đó là cách đọc đúng. Light tự gọi mình là vị thần của thế giới mới. Nhưng anh không tạo ra cuốn sổ. Anh chỉ nhặt được nó. Quyền năng của anh là thứ được trao cho anh, một cách ngẫu nhiên, bởi một thần chết buồn chán. Và Ryuk, từ đầu đến cuối, chỉ đứng xem. Ăn táo. Cười.
-
-Và đây là điều mà *Death Note* làm rất giỏi. Ta theo dõi câu chuyện từ góc nhìn của Light. Ta thấy anh thông minh, ta thấy anh có lý tưởng. Và có những lúc, ta thấy mình đứng về phía anh. Muốn anh thắng L. Muốn anh thoát khỏi những cái bẫy.
-
-Rồi ta thấy anh giết những người vô tội. Những cảnh sát điều tra anh. Những đặc vụ FBI theo dõi anh. Raye Penber, người đặc vụ mà anh dùng như một công cụ, rồi giết. Naomi Misora, vị hôn thê của Raye, người gần như đã tìm ra sự thật. Và mỗi lần, Light tự nhủ rằng đó là cái giá cần thiết cho một thế giới tốt đẹp hơn.
-
-Câu hỏi của *Death Note* thật ra rất đơn giản: **nếu có quyền tuyệt đối để trừng phạt kẻ xấu, bạn có trở thành kẻ xấu không?** Và câu trả lời của nó cũng đơn giản: có.
-
-## Cái chết của L
-
-Ở tập 25, L chết.
-
-Mình vẫn nhớ cảm giác của rất nhiều người khi xem tập này: một sự trống rỗng. Bởi vì L không chỉ là đối thủ của Light. Anh là lương tâm của câu chuyện, người duy nhất nhìn thấy Kira như anh thật sự là. Khi L chết, không còn ai đứng giữa Light và thế giới.
-
-Và có một khoảnh khắc mà mình nghĩ là khoảnh khắc đáng sợ nhất của cả bộ phim. L ngã xuống ghế, đang hấp hối. Light đỡ lấy anh. Và trong những giây cuối cùng, L nhìn lên, thấy gương mặt của Light. Light đang **cười**. Một nụ cười chiến thắng, méo mó, như một con quỷ. L nhìn thấy nụ cười ấy, và biết mình đã đúng. Rồi nhắm mắt.
-
-## Nửa sau
-
-Nửa sau của *Death Note*, sau cái chết của L, là phần yếu nhất của bộ phim. Hai người kế thừa của L, Near và Mello, không có được sức hút của L. Những âm mưu trở nên phức tạp, rối rắm. Và nhiều người xem cảm thấy câu chuyện đã thật sự kết thúc ở tập 25.
-
-Nhưng mình nghĩ nửa sau có một chức năng quan trọng: cho ta thấy Light trở thành gì khi không còn ai cản đường. Anh không còn là cậu học sinh với lý tưởng. Anh là một kẻ độc tài, kiêu ngạo, coi mọi người xung quanh là công cụ. Kể cả Misa, cô gái yêu anh đến mức sẵn sàng hy sinh nửa cuộc đời còn lại của mình để có được đôi mắt thần chết. Kể cả cha anh.
+Bài "Ai là 'Chúa' trong Death Note?" trên Spiderum trả lời rằng không phải Light: anh chỉ mượn quyền năng của thần chết rồi khoác lên áo choàng công lý. Nửa sau làm điều đó hiện rõ. Một tác giả không có giới hạn không viết được một thế giới tốt hơn. Anh chỉ viết thêm tên.
 
 ## Cầu thang
 
-Ở cuối phim, trong một nhà kho, Near cuối cùng cũng chứng minh được rằng Light là Kira. Light, bị dồn vào đường cùng, đứng giữa những cảnh sát mà anh đã làm việc cùng suốt nhiều năm, tuyên bố rằng anh là Kira, và rằng anh là công lý. Rằng anh là người duy nhất có thể thay đổi thế giới mục nát này.
+Trong một nhà kho, Near cuối cùng chứng minh được Light là Kira. Bị dồn vào góc, Light tuyên bố trước những cảnh sát từng làm việc với anh rằng anh là công lý, rằng chỉ anh mới thay đổi được thế giới mục nát này. Không ai đứng về phía anh. Matsuda, cảnh sát trẻ ngây thơ nhất, người luôn ngưỡng mộ Light, hỏi về người cha đã chết vì cuộc điều tra, rồi bóp cò.
 
-Không ai đứng về phía anh. Matsuda, cảnh sát trẻ ngây thơ nhất, người luôn ngưỡng mộ Light, hỏi anh về người cha đã chết vì cuộc điều tra Kira. Rồi bóp cò.
+Light chạy trốn, một mình, máu chảy, lên một cầu thang bỏ hoang trong hoàng hôn. Anh nằm xuống. Và Ryuk mở cuốn sổ của mình, viết tên Light vào.
 
-Light, bị bắn, chạy trốn, một mình, trên một cầu thang bỏ hoang. Máu chảy. Hoàng hôn. Anh nằm xuống, nhìn lên trời. Và Ryuk, thần chết đã đứng bên anh từ đầu, mở cuốn sổ của mình, và viết tên Light vào.
+Đây là sự đảo ngược hoàn hảo của toàn bộ câu chuyện. Người viết trở thành người bị viết. Ryuk đã nói từ ngày đầu rằng khi Light chết, chính ông sẽ là người viết tên anh. Ông chưa bao giờ đứng về phía Light; ông chỉ đứng xem, ăn táo, cười. Khi trò chơi hết vui, ông kết thúc nó bằng đúng công cụ Light đã dùng. Light tưởng mình là tác giả của câu chuyện. Anh chỉ là một nhân vật trong trò giải trí của một kẻ buồn chán khác.
 
-Đúng như Ryuk đã nói với Light từ ngày đầu tiên: khi anh chết, chính Ryuk sẽ là người viết tên anh vào sổ. Ryuk chưa bao giờ đứng về phía Light. Ông chỉ đứng xem. Và khi trò chơi không còn thú vị nữa, ông kết thúc nó.
+## Những cuốn sổ ngoài đời
 
-## Cuốn sổ ngoài đời thật
+Năm 2005, Anime News Network đưa tin một số trường ở Thẩm Dương, Trung Quốc, cấm truyện *Death Note* sau khi học sinh tự làm những cuốn sổ của riêng mình, viết tên thầy cô và bạn bè vào đó. Những vụ tương tự xảy ra ở nhiều nơi khác.
 
-Có một điều thú vị về *Death Note*: nó từng bị cấm ở nhiều nơi trên thế giới. Năm 2005, Anime News Network đưa tin một số trường ở Thẩm Dương, Trung Quốc, cấm truyện *Death Note* sau khi học sinh bắt đầu làm những cuốn "Death Note" của riêng mình, viết tên thầy cô và bạn bè vào đó. Những vụ tương tự xảy ra ở Mỹ, ở Úc, ở Đài Loan.
+Không đứa trẻ nào tin rằng viết tên vào sổ sẽ giết được người. Nhưng hành động ấy cho thấy *Death Note* đã chạm vào điều gì. Ở tuổi học trò, cảm giác bất lực trước những người làm mình khổ là có thật, và ước muốn viết lại thế giới theo ý mình cũng có thật. Viết tên một thầy giáo khó tính vào sổ là một cách xả giận vô hại. Nhưng nó cũng là bước đầu tiên của Light Yagami: biến một con người thành một cái tên, và tin rằng mình có quyền quyết định số phận của cái tên ấy.
 
-Mình nghĩ không phải vì những đứa trẻ ấy tin rằng viết tên vào sổ là giết được người thật. Mà vì *Death Note* chạm vào một thứ rất thật ở tuổi học trò: **cảm giác bất lực**, và ước muốn có quyền lực với những người làm mình khổ. Viết tên một thầy giáo khó tính vào sổ là một cách xả giận vô hại. Nhưng nó cũng là bước đầu tiên của chính Light Yagami.
-
-## Lời kết
-
-Chín điểm. Trừ một điểm vì nửa sau, sau cái chết của L, yếu hơn hẳn. Nhưng *Death Note* vẫn là một trong những bộ anime mà mình nghĩ ai cũng nên xem, đặc biệt nếu chưa từng xem anime. Nó không cần hiểu biết gì về văn hóa anime. Chỉ cần một câu hỏi đạo đức, hai người thông minh, và một cuốn sổ đen.
-
-Và một thần chết buồn chán, ăn táo, đứng xem tất cả. Mình nghĩ Ryuk là nhân vật quan trọng nhất của *Death Note*. Không phải vì ông làm gì. Mà vì ông không làm gì cả. Ông là lời nhắc nhở rằng vũ trụ không quan tâm đến công lý của Light. Vũ trụ chỉ đứng xem.
+Ryuk vẫn là nhân vật quan trọng nhất của *Death Note*, chính vì ông không làm gì. Ông là lời nhắc rằng không có vị thần nào trông nom câu chuyện của Light, không có trật tự vũ trụ nào xác nhận công lý của anh. Chỉ có một khán giả buồn chán, một quả táo, và một cuốn sổ chờ cái tên cuối cùng.
 
 ---
 
