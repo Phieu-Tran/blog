@@ -1,7 +1,7 @@
 ---
 title: "Cure | キュア | \"Anh Là Ai?\""
 description: "Phân tích — Kiyoshi Kurosawa, 1997"
-tags: ["Review", "Horror", "Japanese"]
+tags: ["Analysis", "Horror", "Japanese"]
 related_media: ["films:cure"]
 date: 2026-11-17
 ---
@@ -108,9 +108,9 @@ Bài phân tích trên tạp chí Aspect của Đại học Bắc Carolina khen 
 
 *Cure* ít được biết đến ở phương Tây trong nhiều năm, rồi được phát hiện lại, đặc biệt sau khi hãng Criterion phát hành bản phục dựng. Nó được coi là một trong những bộ phim mở đầu cho làn sóng kinh dị Nhật Bản cuối những năm 1990, cùng thời với *Ringu*. Bong Joon-ho, đạo diễn của *Memories of Murder* và *Parasite*, đã nhiều lần nhắc đến *Cure* như một trong những bộ phim ông yêu thích. Và mình nghĩ ta có thể thấy tiếng vọng của nó trong *Memories of Murder*: những gương mặt bình thường, những vụ giết người không có lời giải.
 
-## Lời kết
+## Câu hỏi không trả lời được
 
-Chín điểm. *Cure* là một bộ phim chậm, lạnh, và không giải thích gì cả. Nó không có những cảnh hù dọa, không có ma quỷ hiện hình, không có máu me tràn lan. Nhưng nó là một trong những bộ phim kinh dị đáng sợ nhất mà mình từng xem, vì nỗi sợ của nó không ở trên màn hình. Nó ở trong câu hỏi mà Mamiya đặt ra, và mà ta không thể trả lời được.
+*Cure* là một bộ phim chậm, lạnh, và không giải thích gì cả. Nó không có những cảnh hù dọa, không có ma quỷ hiện hình, không có máu me tràn lan. Nhưng nó là một trong những bộ phim kinh dị đáng sợ nhất mà mình từng xem, vì nỗi sợ của nó không ở trên màn hình. Nó ở trong câu hỏi mà Mamiya đặt ra, và mà ta không thể trả lời được.
 
 *Anh là ai?*
 
