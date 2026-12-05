@@ -1,86 +1,64 @@
 ---
 title: "Kingdom Come: Deliverance II | Một Người Bình Thường Ở Bohemia"
 description: "Phân tích — Daniel Vávra, Warhorse Studios, 2025"
-tags: ["Review", "Game"]
+tags: ["Analysis", "Game"]
 related_media: ["games:kingdom-come-deliverance-ii"]
 date: 2026-11-17
 ---
 ![Cover Kingdom Come: Deliverance II](https://images.igdb.com/igdb/image/upload/t_cover_big/co8qmv.jpg)
 *Kingdom Come: Deliverance II (2025) — Warhorse Studios, đạo diễn Daniel Vávra.*
 
-> [!info] Bài viết có tiết lộ tiền đề và một số tình tiết đầu game, nhưng không kể cái kết.
+> [!info] Bài viết có nhắc tiền đề và một số tình tiết đầu game, không kể cái kết.
 
-## Một triệu bản trong một ngày
+Phần lớn game nhập vai được xây trên một lời hứa: người chơi sẽ trở nên phi thường. Bắt đầu yếu ớt, vài chục giờ sau đã giết rồng, triệu hồi sấm sét, được cả vương quốc tung hô. Sức hút của thể loại nằm ở chính đường cong ấy, từ con số không đến thần thánh.
 
-Ngày 4 tháng 2 năm 2025, *Kingdom Come: Deliverance II* ra mắt. Khoảng 24 giờ sau, Warhorse Studios thông báo game đã bán **1 triệu bản**.
+*Kingdom Come: Deliverance II* của Warhorse Studios, một studio ở Praha, đi ngược lời hứa đó một cách có hệ thống. Nhân vật chính là con trai một người thợ rèn, sẽ mãi là con trai một người thợ rèn. Thế giới không có phép thuật, không có rồng, không có lời tiên tri. Và trò chơi cố tình làm cho những việc bình thường trở nên khó: lưu game, pha thuốc, giữ quần áo sạch. Mình muốn đọc nó như một lập luận về lịch sử: rằng cách duy nhất để hiểu một thời đại là sống trong giới hạn của những người bình thường của thời đại ấy.
 
-Để so sánh: phần một năm 2018 mất khoảng mười ngày đến hai tuần mới chạm mốc đó, tùy nguồn. Rồi phần hai tiếp tục: 2 triệu bản trong chưa đầy hai tuần, 3 triệu, 4 triệu, và theo Game Developer, đến giữa năm 2026 đã vượt **6 triệu bản**.
+## Lịch sử nhìn từ dưới lên
 
-Warhorse là một studio ở Praha, Cộng hòa Séc. Không phải studio Mỹ, không phải Nhật, không có thương hiệu lâu đời. Họ làm một game về lịch sử của chính đất nước mình, Bohemia năm 1403, và cả thế giới mua nó.
+Trò chơi lấy bối cảnh Bohemia năm 1403, vùng đất nay là phần lớn Cộng hòa Séc, trong một thời kỳ hỗn loạn. Vua Wenceslas IV bị chính em trai, Sigismund của Hungary, bắt giam. Quân của Sigismund cùng lính đánh thuê Cuman tràn vào cướp phá. Các lãnh chúa chia phe. Thành phố, lâu đài, trận đánh, những nhân vật quý tộc, gần như mọi thứ đều dựa trên lịch sử thật; Warhorse nổi tiếng vì sự tỉ mỉ, đến mức đôi khi bị chê là cứng nhắc.
 
-Mình nghĩ đó là một trong những câu chuyện thành công đẹp nhất của ngành game gần đây. Và mình muốn hiểu vì sao.
+Nhưng điều quan trọng là góc nhìn. Sử biên niên ghi tên vua và tướng. Trò chơi đặt người chơi vào Henry, người mà sử sách không bao giờ ghi tên: ở phần một, làng Skalitz của anh bị thiêu rụi, cha mẹ bị giết trước mắt, và một thanh niên chỉ biết rèn sắt và uống rượu bị cuốn vào những cuộc chiến của người khác. Ở phần hai, anh đã biết cầm kiếm, có chút danh tiếng, nhưng vẫn không phải quý tộc, không phải anh hùng. Phần hai mở đầu bằng một cuộc phục kích khiến anh mất gần hết những gì đã có, và phải bắt đầu lại.
 
-## Bohemia năm 1403
+Đó là lịch sử nhìn từ dưới lên. Người chơi không quyết định số phận vương quốc; người chơi cố sống sót qua nó. Và chính vì vậy, những nhân vật lịch sử khi xuất hiện mang một sức nặng lạ. Một lính đánh thuê trẻ tên Jan Žižka, người vài năm sau sẽ trở thành một trong những vị tướng huyền thoại nhất lịch sử Séc, đi ngang qua đời Henry như một người bình thường khác. Lịch sử lớn vẫn chưa xảy ra. Người chơi đứng ở chân nó.
 
-*Kingdom Come: Deliverance II* lấy bối cảnh **Bohemia**, vùng đất ngày nay là phần lớn Cộng hòa Séc, năm 1403. Một thời kỳ hỗn loạn. Vua Wenceslas IV bị chính em trai mình, Sigismund của Hungary, bắt giam. Quân đội của Sigismund, với những lính đánh thuê người Cuman, tràn vào Bohemia, cướp bóc, đốt phá. Các lãnh chúa chia làm hai phe. Và những người dân bình thường bị kẹt ở giữa.
+## Ma sát như một phương pháp
 
-Gần như mọi thứ trong game đều dựa trên lịch sử thật. Những thành phố, những lâu đài, những trận chiến, những nhân vật quý tộc. Warhorse nổi tiếng vì sự tỉ mỉ với lịch sử, đến mức đôi khi bị chỉ trích vì quá cứng nhắc. Bạn có thể gặp những nhân vật lịch sử có thật. Một trong số đó là một lính đánh thuê trẻ tên **Jan Žižka**, người mà vài năm sau sẽ trở thành một trong những vị tướng huyền thoại nhất lịch sử Séc.
+Thứ khiến *KCD2* khác hẳn các trò chơi cùng loại là những gì nó cố tình làm cho khó. Kỹ năng chỉ tăng khi dùng: đánh nhau nhiều mới đánh giỏi, cưỡi ngựa nhiều mới cưỡi giỏi, nói chuyện nhiều mới thuyết phục giỏi. Muốn pha thuốc phải tự nghiền thảo dược, đọc công thức, canh lửa, đếm từng lần khuấy. Mặc đồ dính máu thì người ta tránh xa. Ăn trộm bị bắt thì bị đóng dấu nung lên da, và ai nhìn cũng biết. Muốn lưu game phải uống một loại rượu tên Saviour Schnapps, hoặc ngủ trên giường của chính mình.
 
-## Henry
+OpenCritic tóm tắt điểm yếu của trò chơi rất chính xác: tiến trình chậm và những hệ thống đòi hỏi cao không dành cho tất cả mọi người. Lời nhận xét ấy đúng, và nó cũng mô tả chính phương pháp của trò chơi. Mỗi lớp ma sát là một bài học lịch sử không cần lời giảng. Ở năm 1403, không ai được làm lại. Một nhát kiếm sai là một nhát kiếm sai. Một vết nhơ trên danh tiếng theo người ta suốt đời. Thời gian của một người bình thường đầy những việc lặp đi lặp lại, những ngày làm lụng, những bữa ăn phải lo. Trò chơi không minh họa điều đó; nó bắt người chơi trải qua nó.
 
-Bạn là **Henry**, con trai một người thợ rèn ở làng Skalitz.
+Đây là một kiểu đồng cảm lịch sử đặc biệt mà chỉ trò chơi làm được. Một cuốn sách có thể kể rằng đời sống trung cổ khắc nghiệt. Một bộ phim có thể cho thấy. Một trò chơi có thể khiến ta bực mình vì nó, và qua sự bực mình ấy, hiểu nó.
 
-Ở phần một, làng của Henry bị quân Cuman thiêu rụi. Cha mẹ anh bị giết trước mắt anh. Và Henry, một thanh niên không biết gì ngoài việc rèn sắt và uống rượu, bắt đầu một hành trình báo thù, và dần trở thành một người lính.
+## Chống lại ảo tưởng quyền lực
 
-Ở phần hai, Henry đã khác. Anh đã học cách chiến đấu, đã có danh tiếng, đã phục vụ cho các lãnh chúa. Nhưng anh vẫn là con trai của một người thợ rèn. Không phải quý tộc. Không phải anh hùng. Chỉ là một người bình thường, đã sống sót qua những điều không bình thường.
+Henry không bao giờ trở thành thần. Đến cuối trò chơi, một nhóm cướp đường đủ đông vẫn có thể giết anh nếu anh bất cẩn. Hệ thống chiến đấu, thường bị chê là gây bực bội khi đối mặt nhiều kẻ thù cùng lúc, được thiết kế đúng để giữ điều ấy: một người cầm kiếm, dù giỏi đến đâu, vẫn là một người.
 
-Game mở đầu khi Henry và người bạn của mình được cử đi làm sứ giả trong một nhiệm vụ ngoại giao. Họ bị phục kích. Henry bị thương nặng, mất gần hết những gì đã có. Và phải bắt đầu lại từ đầu.
+Bài tổng hợp trên Vietgame ghi nhận giới phê bình đón nhận khá tích cực. Và con số bán hàng nói thêm một điều: khoảng 24 giờ sau khi ra mắt ngày 4 tháng 2 năm 2025, trò chơi đã bán một triệu bản; theo Game Developer, đến giữa năm 2026 đã vượt sáu triệu. Phần một năm 2018 cần khoảng mười ngày đến hai tuần mới chạm mốc đầu tiên, tùy nguồn.
 
-## Một người bình thường
+Những con số ấy đáng chú ý không phải vì doanh thu, mà vì chúng cho thấy có một nhu cầu thật đối với điều ngược lại của ảo tưởng quyền lực. Sau hàng chục năm game nhập vai biến người chơi thành người được chọn, hàng triệu người tìm đến một trò chơi mà ở đó họ không được chọn. Có lẽ cảm giác được làm một người bình thường, ở một thế giới không xoay quanh mình, cũng là một dạng tự do.
 
-Mình nghĩ người ta mua *Kingdom Come: Deliverance II* vì nó cho một thứ mà các game nhập vai lớn khác không cho: cảm giác làm **một người bình thường**.
+## Kuttenberg: một thành phố không chờ ai
 
-Không có phép thuật. Không có rồng. Không có lời tiên tri về người được chọn. Henry không phải là người mạnh nhất thế giới. Anh chỉ là một người, với một thanh kiếm, trong một thế giới nơi một nhóm cướp đường có thể giết anh nếu anh không cẩn thận.
+Nửa sau trò chơi diễn ra ở Kuttenberg, nay là Kutná Hora, trung tâm khai thác bạc của Bohemia trung cổ. Thành phố đông đúc và ồn ào: chợ bán từ bánh mì đến vải vóc, nhà thờ đang xây với giàn giáo gỗ và thợ đá làm việc, thương nhân, ăn mày, lính gác, linh mục, hẻm nhỏ quanh co, quán rượu ồn ào, khu nhà giàu.
 
-Muốn giỏi kiếm thì phải luyện. Mỗi kỹ năng của Henry tăng lên khi anh sử dụng nó. Đánh nhau nhiều, anh đánh giỏi hơn. Cưỡi ngựa nhiều, anh cưỡi giỏi hơn. Nói chuyện nhiều, anh thuyết phục giỏi hơn. Muốn pha thuốc thì phải tự nghiền thảo dược, đọc công thức, canh lửa, đếm từng lần khuấy. Mặc đồ bẩn có máu thì người ta tránh xa, không tin tưởng. Ăn trộm bị bắt thì bị đóng dấu nung lên da, và mọi người sẽ biết anh là kẻ trộm.
+Điều làm Kuttenberg ấn tượng là nó không được xây cho người chơi. Nó được xây như thể sẽ tiếp tục vận hành dù Henry có mặt hay không. Những người thợ đá không đợi người chơi đến mới bắt đầu làm việc. Bạc dưới lòng đất đã khiến Bohemia thành một trong những vương quốc giàu nhất châu Âu, và sự giàu có ấy kéo theo những kẻ tham lam và mưu toan, như mọi thành phố giàu khác trong lịch sử. Henry chỉ là một người đi qua, và chính cảm giác nhỏ bé ấy làm thành phố trở nên thật.
 
-Muốn lưu game? Uống một loại rượu tên **Saviour Schnapps**, Rượu Cứu Rỗi. Hoặc ngủ trên giường của chính mình. Nghe thì phiền. Nhưng nó buộc bạn sống với hậu quả của mình, như một người thời ấy.
+## Hai giai cấp, một tình bạn
 
-Bài tổng hợp tiếng Việt trên Vietgame nhận xét rằng giới phê bình có ấn tượng khá tích cực, với không ít điểm chín và mười. Và OpenCritic tóm tắt điểm yếu một cách rất chính xác: tiến trình chậm và những hệ thống đòi hỏi cao không dành cho tất cả mọi người. Mình nghĩ đó vừa là điểm yếu, vừa là lý do người ta yêu game này. Những người chơi đã chán những game nhập vai mà nhân vật chính trở thành thần thánh sau vài giờ, tìm thấy ở *KCD2* một điều khác hẳn.
+Nếu những hệ thống của trò chơi nói về giới hạn của một người bình thường, thì trái tim cảm xúc của nó nói về một mối quan hệ vượt qua giới hạn ấy: tình bạn giữa Henry và Hans Capon.
 
-## Kuttenberg
+Hans là quý tộc trẻ, cháu một lãnh chúa: kiêu ngạo, nóng tính, hay khoe khoang, hay gây rắc rối, và tốt bụng theo cách của riêng anh. Ở phần một, họ bắt đầu từ hai giai cấp đối lập: Hans coi thường con trai thợ rèn, Henry ghét cậu ấm được nuông chiều. Qua những lần cứu nhau, những đêm say, họ thành bạn. Ở phần hai, họ cãi nhau, chọc nhau, cứu nhau như những người bạn thật, với những câu đùa chỉ họ hiểu và những lời trách nửa đùa nửa thật. Những đoạn hội thoại của họ thuộc loại viết tự nhiên nhất trong thể loại gần đây.
 
-Nửa sau của game diễn ra ở **Kuttenberg**, ngày nay là Kutná Hora, trung tâm khai thác bạc của Bohemia thời trung cổ. Và mình nghĩ đây là một trong những thành phố game ấn tượng nhất mình từng đi qua.
+Trong một xã hội phong kiến, nơi chỗ đứng của mỗi người được định từ khi sinh ra, tình bạn ấy không xóa được khoảng cách giai cấp. Hans vẫn coi mình là quý tộc; Henry vẫn là con thợ rèn. Nhưng giữa họ, khoảng cách ấy dần không còn quyết định mọi thứ. Trò chơi không biến nó thành một tuyên ngôn về bình đẳng; nó chỉ cho thấy một khoảng nhỏ nơi hai con người gặp nhau bất chấp cấu trúc. Đó có lẽ là thứ chân thực nhất mà một câu chuyện lịch sử có thể hứa.
 
-Kuttenberg đông đúc, ồn ào. Có chợ, nơi những người bán hàng rao bán từ bánh mì đến vải vóc. Có những nhà thờ đang được xây dựng, với giàn giáo bằng gỗ và những người thợ đá đang làm việc. Có thợ thủ công, thương nhân, ăn mày, lính gác, gái điếm, linh mục. Có những con hẻm nhỏ quanh co, những quán rượu ồn ào, những khu nhà giàu sang trọng. Đi lạc ở đó vài giờ là chuyện bình thường.
+## Đêm trước của một thời đại
 
-Và Kuttenberg giàu, vì bạc. Những mỏ bạc dưới thành phố đã làm cho Bohemia trở thành một trong những vương quốc giàu nhất châu Âu. Và sự giàu có ấy thu hút những kẻ tham lam, những kẻ âm mưu, những kẻ muốn kiểm soát nó.
+*KCD2* có cả những khẩu súng hỏa mai thời đầu: nặng, cồng kềnh, nạp đạn chậm, không chính xác, nhưng một phát có thể xuyên qua giáp tấm mà kiếm không chạm tới. Năm 1403 là thời kỳ chuyển giao giữa kiếm và súng. Và vài năm sau, chính Jan Žižka sẽ dùng thứ vũ khí ấy để tạo ra một trong những đội quân đáng sợ nhất châu Âu trong các cuộc chiến Hussite.
 
-## Henry và Hans
+Chi tiết này cho trò chơi một chiều sâu thời gian. Henry sống trong một thế giới sắp kết thúc mà anh không biết. Những kỹ năng anh rèn luyện bằng bao nhiêu giờ, kiếm thuật, cưỡi ngựa, giáp trụ, sắp bị thay thế bởi một thứ ống sắt thô kệch mà ai cũng có thể dùng. Người chơi biết điều đó; Henry thì không. Và giữa hai khoảng biết ấy, những ngày bình thường của anh, ăn, ngủ, làm việc, uống rượu với bạn, mang một nỗi buồn lặng lẽ: đó là đời sống của những người mà lịch sử sắp đi ngang qua.
 
-Nhưng trái tim của *KCD2* không phải là thành phố, hay lịch sử, hay những hệ thống phức tạp. Mà là tình bạn giữa Henry và **Hans Capon**.
-
-Hans là một quý tộc trẻ, cháu của một lãnh chúa. Kiêu ngạo, nóng tính, hay khoe khoang, hay gây rắc rối. Và tốt bụng, theo cách của riêng anh.
-
-Ở phần một, Henry và Hans bắt đầu như hai người đến từ hai giai cấp đối lập. Hans coi thường Henry, con trai thợ rèn. Henry ghét Hans, một quý tộc được nuông chiều. Nhưng qua những cuộc phiêu lưu, những lần cứu nhau, những đêm say rượu, họ trở thành bạn.
-
-Ở phần hai, họ đã là bạn thân. Họ cãi nhau, cứu nhau, chọc nhau. Hans vẫn kiêu ngạo, vẫn coi mình là quý tộc. Henry vẫn là con trai thợ rèn. Nhưng giữa họ, những khoảng cách giai cấp ấy dần không còn quan trọng. Những đoạn hội thoại của họ là những đoạn mình thấy viết tự nhiên nhất trong mọi game nhập vai gần đây. Hai người bạn, nói chuyện như những người bạn thật, với những câu đùa chỉ họ hiểu, những lời trách móc nửa đùa nửa thật.
-
-Mình nghĩ đó là lý do *KCD2* có cảm giác khác với nhiều game lịch sử khác. Nó không chỉ là về những trận chiến, những âm mưu chính trị. Nó là về hai người bạn, trong một thời đại hỗn loạn, giữ lấy nhau.
-
-## Và súng
-
-*KCD2* có cả những khẩu súng hỏa mai thời đầu. Nặng, cồng kềnh, nạp đạn chậm, không chính xác. Nhưng gây sát thương khủng khiếp. Một phát bắn có thể xuyên qua giáp tấm mà một thanh kiếm không thể chạm vào.
-
-Mình nghĩ đó là một chi tiết nhỏ cho thấy Warhorse tỉ mỉ với lịch sử đến mức nào. Năm 1403 là thời kỳ chuyển giao giữa kiếm và súng. Những vũ khí mới ấy, thô sơ, nguy hiểm, sẽ thay đổi chiến tranh mãi mãi. Và vài năm sau, chính Jan Žižka, người lính đánh thuê trẻ mà Henry gặp, sẽ dùng chúng để tạo ra một trong những đội quân đáng sợ nhất châu Âu.
-
-## Lời kết
-
-Chín điểm. *KCD2* chậm, khó ở giai đoạn đầu, không dành cho tất cả mọi người. Hệ thống chiến đấu có thể gây bực bội, đặc biệt khi đối mặt với nhiều kẻ thù cùng lúc. Có những lỗi kỹ thuật, những nhiệm vụ bị kẹt.
-
-Theo thư viện Steam của mình, mình đã dành 38 giờ cho phần một. Phần hai thì khác. Nó không chỉ là một game lớn hơn, đẹp hơn. Nó là một game tự tin hơn, biết rõ mình là gì. Một game về một người bình thường, ở một thời đại không bình thường, sống những ngày bình thường. Ăn, ngủ, làm việc, uống rượu với bạn, và đôi khi cầm kiếm lên.
-
-Sáu triệu người đã chọn sống một cuộc đời bình thường ở Bohemia năm 1403. Và mình hiểu vì sao.
+Theo thư viện Steam, mình đã dành 38 giờ cho phần một. Phần hai là một trò chơi tự tin hơn về điều nó muốn nói. Không phải một hành trình trở thành người phi thường, mà một lời mời được làm một người bình thường, ở một thời đại không bình thường, trong những ngày cuối cùng trước khi thế giới của người ấy thay đổi mãi mãi.
 
 ---
 

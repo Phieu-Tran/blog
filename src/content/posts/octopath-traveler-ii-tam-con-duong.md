@@ -1,96 +1,66 @@
 ---
 title: "Octopath Traveler II | オクトパストラベラーII | Tám Con Đường"
 description: "Phân tích — Square Enix, Acquire, Yasunori Nishiki, 2023"
-tags: ["Review", "Game"]
+tags: ["Analysis", "Game"]
 related_media: ["games:octopath-traveler-ii"]
 date: 2026-11-17
 ---
 ![Cover Octopath Traveler II](https://images.igdb.com/igdb/image/upload/t_cover_big/co7ds7.jpg)
 *Octopath Traveler II (2023) — Square Enix, Acquire. Nhạc Yasunori Nishiki.*
 
-> [!info] Bài viết có tiết lộ tiền đề của từng nhân vật, nhưng không kể cái kết.
+> [!info] Bài viết có nhắc tiền đề của từng nhân vật và một phần hành trình của Osvald và Throné, không kể cái kết.
 
-## Tám người lữ khách
+Lời chê phổ biến nhất về *Octopath Traveler*, cả phần một lẫn phần hai, là tám nhân vật đi cùng nhau mà hiếm khi thật sự là một nhóm. Mỗi người có câu chuyện riêng; khi người chơi theo câu chuyện của một người, bảy người còn lại gần như biến mất. Shacknews tóm gọn trong tựa bài: tám người thì đông quá.
 
-*Octopath Traveler II* bắt đầu bằng một lựa chọn.
+Mình muốn đọc điều ấy theo hướng ngược lại. Có lẽ *Octopath Traveler II* là một trò chơi *về* chính điều đó: về việc mỗi hành trình, rốt cuộc, là của riêng một người, ngay cả khi có những người khác đi bên cạnh. Những con đường song song không phải một lỗi thiết kế cần sửa; chúng là hình dạng thật của việc đi xa.
 
-Tám người lữ khách. Mỗi người có một câu chuyện, một quê hương, một lý do để ra đi. Và bạn chọn một người để bắt đầu.
+## Tám nỗi cô độc
 
-**Hikari**, một hoàng tử chiến binh, mang trong mình một lời nguyền đẫm máu, bị phản bội bởi chính người anh cùng cha khác mẹ. **Agnea**, một vũ công trẻ từ một làng quê nhỏ, mơ trở thành ngôi sao. **Castti**, một dược sĩ mất trí nhớ, tỉnh dậy trên một bãi biển mà không biết mình là ai. **Partitio**, một thương nhân vui tính, muốn xóa bỏ nghèo đói. **Ochette**, một thợ săn từ một hòn đảo nhỏ, đi tìm một con thú huyền thoại. **Throné**, một sát thủ muốn được tự do. **Temenos**, một tu sĩ điều tra một vụ án mạng trong giáo hội. Và **Osvald**, một học giả bị vu oan giết vợ con, đang thối rữa trong một nhà tù trên đảo tuyết.
+Trò chơi bắt đầu bằng một lựa chọn: chọn một trong tám lữ khách để khởi hành. Hikari, hoàng tử chiến binh mang trong mình một lời nguyền, bị người anh cùng cha khác mẹ phản bội. Agnea, vũ công trẻ từ một làng quê mơ thành ngôi sao. Castti, dược sĩ mất trí nhớ tỉnh dậy trên bãi biển. Partitio, thương nhân vui tính muốn xóa bỏ nghèo đói. Ochette, thợ săn từ một hòn đảo nhỏ đi tìm con thú huyền thoại. Throné, sát thủ muốn được tự do. Temenos, tu sĩ điều tra một vụ án trong giáo hội. Và Osvald, học giả bị vu oan giết vợ con, đang mục ruỗng trong một nhà tù trên đảo tuyết.
 
-Tám con đường. Tám câu chuyện. Và một thế giới tên **Solistia**, nơi những con đường ấy thỉnh thoảng gặp nhau.
+Đọc danh sách này, điều nổi bật là mỗi người đều ra đi vì một sự thiếu hụt rất riêng: một ký ức, một gia đình, một giấc mơ, một sự tự do, một sự thật. Không ai lên đường vì một sứ mệnh chung. Và trò chơi tôn trọng điều đó. Mỗi câu chuyện có giọng điệu và thể loại riêng: của Throné là phim sát thủ, của Temenos là truyện trinh thám, của Agnea là cổ tích về giấc mơ, của Osvald là bi kịch báo thù.
 
-Mình nghĩ ý tưởng ấy là cả điểm mạnh lẫn điểm yếu của *Octopath Traveler*. Điểm mạnh: mỗi câu chuyện có không gian để phát triển, có giọng điệu riêng, có thể loại riêng. Câu chuyện của Throné là phim sát thủ. Câu chuyện của Temenos là truyện trinh thám. Câu chuyện của Agnea là một câu chuyện cổ tích về giấc mơ. Điểm yếu: tám người đi cùng nhau, nhưng hiếm khi thật sự là một nhóm.
+Các trò chơi nhập vai cổ điển thường hợp nhất nhóm nhân vật quanh một kẻ thù chung, và dần biến những cá nhân thành một "đội". *Octopath Traveler II* phần lớn từ chối làm vậy. Nó để tám người giữ nguyên tám nỗi cô độc của mình, và đặt họ đi cạnh nhau. Bài review trên Vietgame nhận xét game vẫn chưa liên kết các cốt truyện một cách có ý nghĩa như một số trò chơi kinh điển. Nhận xét đúng. Nhưng sự rời rạc ấy cũng là một tuyên bố: người ta có thể đi cùng nhau mà không đi chung một con đường.
 
-## HD-2D
+## Những con đường giao nhau
 
-Điều đầu tiên mà ai cũng nhận ra ở *Octopath Traveler II* là hình ảnh.
+Phần hai thêm Crossed Paths, những câu chuyện ngắn chỉ mở ra khi hai nhân vật cụ thể đi cùng nhau: Hikari và Ochette, Agnea và Partitio, Throné và Temenos. Chúng nhỏ, đôi khi hài hước, đôi khi cảm động, và Nintendo World Report cùng nhiều trang khác gọi đây là cải tiến rõ rệt so với phần một.
 
-Square Enix gọi phong cách này là **HD-2D**. Những nhân vật được vẽ bằng pixel, như những trò chơi 16-bit những năm 1990. Nhưng họ được đặt trong một thế giới ba chiều, với ánh sáng hiện đại, với độ sâu trường ảnh, với những hiệu ứng mờ nhòe như máy ảnh. Những ngọn đuốc lập lòe trên những bức tường đá. Những tia nắng xuyên qua tán lá. Những bông tuyết rơi trên mặt hồ.
+Nhưng hãy để ý hình thức của chúng. Crossed Paths không biến tám người thành một nhóm. Chúng là những cuộc gặp gỡ ngắn, giữa hai người, trong một đoạn đường, rồi mỗi người lại tiếp tục câu chuyện của mình. Đó chính xác là cách người ta gặp nhau khi đi xa: không phải những liên minh vĩnh viễn, mà những khoảnh khắc giao nhau giữa hai đời sống riêng biệt, đủ để thay đổi nhau một chút. Trò chơi không giả vờ rằng những lữ khách thành gia đình. Nó chỉ cho thấy họ có thể là những người đã từng đi cùng nhau một đoạn.
 
-Bài viết của The Red Team, nhóm Việt hóa *Octopath Traveler II*, mô tả phong cách ấy là sự kết hợp giữa pixel cổ điển và hiệu ứng 3D hiện đại. Và bài review tiếng Việt trên Vietgame khen thế giới game đẹp và sống động.
+## Ngày và đêm: hai khuôn mặt của mỗi người
 
-Mình nghĩ HD-2D là một trong những phong cách hình ảnh đẹp nhất trong game hiện đại. Nó gợi lại nỗi nhớ về những trò chơi nhập vai cổ điển, *Final Fantasy VI*, *Chrono Trigger*, nhưng không chỉ là sự hoài niệm. Nó là một thứ mới. Và ở phần hai, nhiều reviewer đồng ý rằng phong cách ấy đã "trưởng thành" hơn hẳn phần một.
+Cơ chế mới đáng chú ý nhất là ngày và đêm, có thể chuyển đổi bất cứ lúc nào. Thị trấn ban đêm có những người khác, những nhiệm vụ khác, những kẻ thù khác: hàng quán đóng cửa, người say ra đường, kẻ trộm lẩn khuất. Và mỗi nhân vật có một cách tương tác khác vào ban ngày và ban đêm. Partitio ban ngày mua hàng, ban đêm thuê người. Osvald ban ngày tìm hiểu thông tin về người khác, ban đêm đánh gục họ và lấy đồ.
 
-## Ngày và đêm
+Cơ chế này làm Solistia sống động hơn, và nó còn nói một điều về con người. Mỗi lữ khách đều có hai cách đối xử với thế giới: một cách hợp lệ, công khai, dưới ánh sáng; một cách tối hơn, khi không ai nhìn. Học giả trầm lặng cũng có thể đánh người trong ngõ tối. Thương nhân vui tính cũng biết dùng người. Trò chơi không phán xét lựa chọn nào; nó chỉ để người chơi thấy rằng mỗi người mang cả hai khuôn mặt, và hành trình là nơi cả hai đều được dùng tới.
 
-Phần hai thêm vào một cơ chế mà mình nghĩ là bổ sung hay nhất: **ngày và đêm**.
+## Osvald: sau khi báo thù còn lại gì
 
-Bạn có thể chuyển đổi giữa ngày và đêm bất cứ lúc nào. Và mọi thứ thay đổi. Thị trấn vào ban đêm có những người khác, những nhiệm vụ khác, những kẻ thù khác. Những người bán hàng đóng cửa. Những kẻ say rượu ra đường. Những tên trộm lẩn khuất trong bóng tối.
+Trong tám câu chuyện, câu chuyện của Osvald V. Vanstein là u tối nhất. Anh tỉnh dậy trong một nhà tù trên đảo phủ tuyết, nơi tù nhân bị bắt làm việc trong mỏ đá lạnh đến chết. Anh bị kết tội giết vợ và con gái mà anh không giết. Kẻ thật sự đứng sau là một đồng nghiệp ghen tị, người đã giết gia đình anh, đánh cắp nghiên cứu của anh, và đổ tội cho anh.
 
-Và mỗi nhân vật có một kỹ năng khác vào ban ngày và ban đêm, khi tương tác với người dân. Partitio, vào ban ngày, mua đồ. Vào ban đêm, thuê người làm. Osvald, vào ban ngày, nghiên cứu thông tin về người khác. Vào ban đêm, đánh gục họ và lấy đồ. Cùng một người, cùng một thị trấn, nhưng hai cách tiếp cận hoàn toàn khác nhau.
+Đây là một câu chuyện báo thù thuần túy. Osvald không còn gì: không gia đình, không danh dự, không tương lai. Chỉ còn một mục đích. Và đoạn kết, khi anh đối mặt với kẻ thù và với chính sự căm ghét của mình, đặt ra câu hỏi mà mọi câu chuyện báo thù hay đều đặt ra: sau khi báo thù xong, còn lại gì? Chủ đề âm nhạc của anh, một giai điệu buồn và lạnh như tuyết rơi trên nhà tù, nói câu trả lời trước cả khi câu chuyện kết thúc.
 
-Mình nghĩ cơ chế ấy làm cho thế giới Solistia có cảm giác sống động hơn rất nhiều. Một thị trấn không chỉ là một nơi để mua đồ và nhận nhiệm vụ. Nó có nhịp sống riêng, có những bí mật chỉ lộ ra vào ban đêm.
+Osvald là hình ảnh rõ nhất của luận đề về sự cô độc. Một người đi một mình vì không còn ai để đi cùng, và nỗi cô độc ấy không được chữa bằng chiến thắng.
 
-## Crossed Paths
+## Throné: tự do như một khoảng trống
 
-Điểm yếu lớn nhất của phần một là tám nhân vật đi cùng nhau mà gần như không nói chuyện với nhau trong cốt truyện chính. Mỗi người có câu chuyện riêng, và khi bạn chơi câu chuyện của một người, bảy người kia biến mất, như thể họ không tồn tại.
+Throné Anguis được nuôi lớn trong Blacksnakes, một băng trộm cắp và giết người, nơi những đứa trẻ được dạy gọi kẻ cầm đầu là "Mẹ" và "Cha", và được dạy rằng không ai được rời đi. Ai cố rời đi sẽ bị giết. Throné muốn tự do, và để có nó, cô phải giết cả Mẹ lẫn Cha.
 
-Phần hai thêm **Crossed Paths**, những câu chuyện ngắn chỉ mở khi hai nhân vật cụ thể đi cùng nhau. Hikari và Ochette. Agnea và Partitio. Throné và Temenos. Những câu chuyện nhỏ, đôi khi hài hước, đôi khi cảm động, về những gì xảy ra khi hai con đường giao nhau.
+Điều làm câu chuyện của cô cảm động không phải những trận chiến, mà là câu hỏi ở cuối. Khi đã tự do, Throné không biết sống thế nào. Cả đời cô có người ra lệnh, có người quyết định cô phải làm gì. Giờ lần đầu tiên không có ai. Tự do, hóa ra, là một khoảng trống đáng sợ.
 
-Nintendo World Report và nhiều trang khác gọi đây là cải tiến rõ rệt so với phần một. Mình đồng ý. Nhưng bài review tiếng Việt trên Vietgame cũng nhận xét rằng game vẫn chưa liên kết các cốt truyện của tám nhân vật một cách có ý nghĩa như một số trò chơi nhập vai kinh điển. Và Shacknews tóm gọn bằng một câu: *"Tám người thì đông quá."* Cả hai đều đúng.
+Đặt Throné cạnh Osvald, ta thấy hai mặt của cùng một chủ đề. Osvald mất tất cả và còn lại một mục đích. Throné thoát khỏi tất cả và không còn mục đích nào. Một người bị trói vào quá khứ, một người bị thả vào tương lai mà không có bản đồ. Và cả hai, theo cách riêng, đều đang học cách đi tiếp một mình.
 
-## Osvald
+## HD-2D: quá khứ dưới ánh sáng hôm nay
 
-Trong tám câu chuyện, có hai câu chuyện mình muốn nói nhiều hơn.
+Điều đầu tiên ai cũng nhận ra ở *Octopath Traveler II* là hình ảnh. Square Enix gọi phong cách này là HD-2D: nhân vật vẽ bằng pixel như trò chơi 16-bit thập niên 1990, đặt trong một thế giới ba chiều với ánh sáng hiện đại, độ sâu trường ảnh, những vùng mờ nhòe như ống kính máy ảnh. Bài của The Red Team, nhóm Việt hóa trò chơi, mô tả đó là sự kết hợp giữa pixel cổ điển và hiệu ứng 3D hiện đại. Nhiều reviewer đồng ý rằng phong cách ấy đã chín hơn hẳn ở phần hai.
 
-**Osvald V. Vanstein**. Một học giả trầm lặng, tỉnh dậy trong một nhà tù trên một hòn đảo phủ tuyết, nơi những tù nhân bị bắt làm việc trong những mỏ đá lạnh giá cho đến chết. Anh bị kết tội giết vợ và con gái. Anh không làm. Kẻ thật sự đứng sau là một đồng nghiệp ghen tị, người đã giết gia đình anh, đánh cắp nghiên cứu của anh, và đổ tội cho anh.
+HD-2D thường được nói đến như một thứ hoài niệm, gợi nhớ *Final Fantasy VI* hay *Chrono Trigger*. Nhưng nó có một cấu trúc đáng chú ý hơn: nó là hình ảnh của trí nhớ. Những nhân vật pixel là quá khứ, được nhớ lại như ta đã từng thấy chúng. Ánh sáng, bóng đổ, độ sâu là hiện tại, thứ ta dùng để nhìn lại chúng. Một bức tranh pixel được thắp sáng bằng nến: cách ta nhìn tuổi thơ chơi game của mình, không chính xác như nó đã là, mà đẹp hơn, sâu hơn, được tô thêm bởi chính khoảng cách thời gian.
 
-Câu chuyện của Osvald là câu chuyện u tối nhất trong tám người. Một câu chuyện báo thù thuần túy. Anh không có gì để mất. Không còn gia đình, không còn danh dự, không còn tương lai. Chỉ còn một mục đích: tìm kẻ đã lấy đi tất cả của mình, và giết hắn.
+## Đi một mình, cạnh nhau
 
-Và đoạn kết của câu chuyện ấy, khi Osvald cuối cùng cũng đối mặt với kẻ thù, khi anh phải đối mặt với chính sự căm ghét của mình, là đoạn mình thấy hay nhất game. Mình sẽ không kể chi tiết. Chỉ nói rằng nó đặt ra câu hỏi mà mọi câu chuyện báo thù hay đều đặt ra: sau khi báo thù xong, còn lại gì?
+Những lời chê khác về trò chơi đều có lý: không đổi được nhân vật nhanh giữa trận, những trận đánh ngẫu nhiên và cách kể chuyện vẫn mang vấn đề cũ, và về nhạc thì giới phê bình chia hai phe, Nintendo World Report thấy kém phần một, những người khác thấy vượt trội, còn Vietgame coi nhạc nền và lồng tiếng là điểm cộng lớn. Hệ thống chiến đấu Break và Boost, tìm điểm yếu, phân bổ lượt, chọn thời điểm tung đòn, biến mỗi trận thành một câu đố về việc đánh đúng hơn là đánh mạnh.
 
-Và chủ đề âm nhạc của Osvald là bản mình thấy hay nhất game. Một giai điệu buồn và lạnh, như tuyết rơi trên một nhà tù.
-
-## Throné
-
-**Throné Anguis**. Một sát thủ được nuôi lớn trong tổ chức **Blacksnakes**, một băng đảng trộm cắp và giết người. Ở đó, những đứa trẻ được dạy gọi những kẻ cầm đầu là "Mẹ" và "Cha". Và được dạy rằng chúng không có quyền rời đi. Ai cố rời đi sẽ bị giết.
-
-Throné muốn tự do. Và để tự do, cô phải giết cả hai: Mẹ và Cha.
-
-Mình nghĩ câu chuyện của Throné là câu chuyện cảm động nhất. Không phải vì những trận chiến, dù chúng rất hay. Mà vì câu hỏi ở cuối. Khi đã tự do, Throné không biết sống thế nào. Cả đời cô đã có người ra lệnh. Cả đời cô đã biết mình phải làm gì. Và giờ, lần đầu tiên, không có ai nói cho cô biết. Tự do, hóa ra, là một thứ đáng sợ.
-
-## Nhạc
-
-Nhạc vẫn do **Yasunori Nishiki** viết. Và đây là chỗ mà các reviewer cãi nhau nhiều nhất.
-
-Nintendo World Report nói nhạc phần hai không hay bằng phần một. Một bài khác gọi nó là "hơi hụt hẫng". Nhưng một reviewer khác nói nhạc phần hai vượt phần một ở gần như mọi mặt. Bài review tiếng Việt trên Vietgame thì cho rằng nhạc nền và lồng tiếng là một điểm cộng lớn.
-
-Mình đứng phe thứ hai. Mỗi nhân vật có chủ đề riêng, mỗi vùng đất có giai điệu riêng. Và nhạc chiến đấu, đặc biệt là những trận đấu trùm cuối mỗi chương, là một trong những bản nhạc chiến đấu hay nhất của thể loại nhập vai gần đây.
-
-## Chiến đấu
-
-Chiến đấu thì vẫn là thứ mình thích nhất ở series. Mỗi kẻ thù có một số điểm yếu, với một loại vũ khí hoặc phép thuật nào đó. Đánh đúng điểm yếu đủ số lần, kẻ thù bị **Break**: mất lượt, chịu sát thương gấp đôi. Mỗi lượt bạn tích được một điểm **Boost**, và có thể dùng nhiều điểm cùng lúc để tung đòn mạnh hơn, đánh nhiều lần hơn.
-
-Phần hai thêm **Latent Power**, một sức mạnh riêng cho từng nhân vật, tích lũy khi bị đánh hoặc khi làm Break kẻ thù. Mỗi người một kiểu. Hikari có thể dùng kỹ năng của những người anh đã học được. Osvald có thể tập trung phép thuật vào một mục tiêu duy nhất.
-
-Hệ thống Break và Boost biến mỗi trận đấu thành một câu đố. Bạn phải tìm ra điểm yếu, phân bổ lượt, chọn thời điểm để tung đòn. Không phải chỉ đánh thật mạnh. Mà là đánh thật đúng.
-
-## Lời kết
-
-Chín điểm. Gần như ai cũng chê việc không đổi được nhân vật nhanh trong lúc chiến đấu. Cách kể chuyện và những trận đánh ngẫu nhiên vẫn còn những vấn đề cũ. Và tám người thì đúng là đông quá.
-
-Nhưng mình đồng ý với các reviewer rằng nó tốt hơn phần một. Không đồng ý với những ai chê nhạc. Và mình nghĩ *Octopath Traveler II* là một lá thư tình gửi những trò chơi nhập vai cổ điển, viết bằng ngôn ngữ của hiện tại. Tám con đường, tám câu chuyện, và một thế giới đẹp như một bức tranh pixel được thắp sáng bằng nến.
+Nhưng thứ ở lại sau trò chơi không phải những hệ thống ấy. Đó là hình ảnh tám người, mỗi người mang theo một sự thiếu hụt của riêng mình, đi qua cùng một thế giới, thỉnh thoảng giao nhau, rồi lại tách ra. *Octopath Traveler II* không hứa rằng những người lữ khách sẽ hết cô độc khi tìm thấy nhau. Nó chỉ cho thấy rằng có thể cô độc bên cạnh người khác, và đôi khi, như thế đã là đủ để đi tiếp.
 
 ---
 
