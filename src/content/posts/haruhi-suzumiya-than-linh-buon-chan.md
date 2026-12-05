@@ -1,7 +1,7 @@
 ---
 title: "The Melancholy of Haruhi Suzumiya (2009) | 涼宮ハルヒの憂鬱 | Thần Linh Buồn Chán"
 description: "Phân tích — Nagaru Tanigawa, Tatsuya Ishihara, Kyoto Animation, 2009"
-tags: ["Review", "Comedy"]
+tags: ["Analysis", "Comedy"]
 related_media: ["anime:the-melancholy-of-haruhi-suzumiya-2009"]
 date: 2026-11-17
 ---
@@ -104,7 +104,7 @@ Mình sẽ không kể ai đã làm điều đó, hay tại sao. Chỉ nói rằ
 
 ## Lời kết
 
-Chín điểm. Không phải vì Endless Eight hay. Mà vì không có anime nào khác dám làm điều đó. Và vì Nagato.
+Không phải vì Endless Eight hay. Mà vì không có anime nào khác dám làm điều đó. Và vì Nagato.
 
 Một trang ghi nhận rằng Endless Eight dễ chịu hơn khi xem liền một lúc trên đĩa. Mình đồng ý: xem liên tục, nó như một tác phẩm nghệ thuật trình diễn hơn là một tập phim. Và nếu bạn chưa xem *Haruhi Suzumiya*, mình khuyên xem theo thứ tự phát sóng năm 2009, xem hết Endless Eight, dù đau đớn, rồi xem *Disappearance*.
 

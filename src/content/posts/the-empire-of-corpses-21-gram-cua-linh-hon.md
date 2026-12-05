@@ -1,7 +1,7 @@
 ---
 title: "The Empire of Corpses | 屍者の帝国 | 21 Gram Của Linh Hồn"
 description: "Phân tích — Project Itoh, Toh EnJoe, Ryōtarō Makihara, Wit Studio, 2015"
-tags: ["Review", "Sci-Fi"]
+tags: ["Analysis", "Sci-Fi"]
 related_media: ["anime:the-empire-of-corpses"]
 date: 2026-11-17
 ---
@@ -66,7 +66,7 @@ Mình nghĩ đó là câu hỏi mà Project Itoh luôn hỏi trong mọi tác ph
 
 ## Phần kịch bản
 
-Phần kịch bản của phim thì gây tranh cãi. Nhiều review nhận xét phim xây dựng một thế giới hấp dẫn, rồi sụp đổ phần nào ở hồi cuối, khi quá nhiều nhân vật và ý tưởng chồng lên nhau. Một nhà phê bình gọi câu chuyện là cồng kềnh và dài lê thê. Một bài review khác gọi nó là một mớ hỗn độn, với nhịp phim quá nhanh và sự phát triển nhân vật quá đột ngột. Anime UK News chấm sáu điểm, dù vẫn gọi đây là một bộ phim giải trí.
+Phần kịch bản của phim thì gây tranh cãi. Nhiều review nhận xét phim xây dựng một thế giới hấp dẫn, rồi sụp đổ phần nào ở hồi cuối, khi quá nhiều nhân vật và ý tưởng chồng lên nhau. Một nhà phê bình gọi câu chuyện là cồng kềnh và dài lê thê. Một bài review khác gọi nó là một mớ hỗn độn, với nhịp phim quá nhanh và sự phát triển nhân vật quá đột ngột. Anime UK News, dù khắt khe, vẫn gọi đây là một bộ phim giải trí.
 
 Mình hiểu những lời chê ấy. Phim cố nén một cuốn tiểu thuyết dài vào hai tiếng, và nhiều thứ bị cắt, bị đẩy nhanh. Những nhân vật phụ xuất hiện rồi biến mất. Những ý tưởng triết học được nêu ra rồi bỏ lửng. Hồi cuối, với những cỗ máy khổng lồ và những đội quân xác chết, cảm giác như một bộ phim hành động bình thường hơn là một câu chuyện về linh hồn.
 
@@ -82,7 +82,7 @@ Cảnh cuối phim, mình sẽ không kể. Chỉ nói rằng nó là câu trả
 
 ## Lời kết
 
-Chín điểm. *The Empire of Corpses* là phim mở màn cho dự án "Project Itoh", chuyển thể cả ba cuốn tiểu thuyết của ông thành phim điện ảnh. *Harmony* và *Genocidal Organ* theo sau. Và mình nghĩ việc *The Empire of Corpses*, cuốn tiểu thuyết mà Itoh không viết xong, được chọn làm phim đầu tiên là một lựa chọn rất đẹp.
+*The Empire of Corpses* là phim mở màn cho dự án "Project Itoh", chuyển thể cả ba cuốn tiểu thuyết của ông thành phim điện ảnh. *Harmony* và *Genocidal Organ* theo sau. Và mình nghĩ việc *The Empire of Corpses*, cuốn tiểu thuyết mà Itoh không viết xong, được chọn làm phim đầu tiên là một lựa chọn rất đẹp.
 
 Phim không hoàn hảo. Nhưng nó là một bộ phim về tình bạn vượt qua cái chết. Về một người sống không chịu buông tay một người đã chết. Và về việc, có lẽ, linh hồn không nằm trong 21 gram mà cơ thể mất đi lúc qua đời. Mà nằm trong những gì người khác mang theo, sau khi ta đã đi.
 

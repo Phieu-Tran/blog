@@ -1,7 +1,7 @@
 ---
 title: "Rurouni Kenshin | るろうに剣心 Lãng Khách Kenshin | Thanh Gươm Ngược Lưỡi"
 description: "Phân tích — Nobuhiro Watsuki, Studio Gallop, 1996"
-tags: ["Review", "Historical"]
+tags: ["Analysis", "Historical"]
 related_media: ["anime:rurouni-kenshin"]
 date: 2026-11-17
 ---
@@ -104,7 +104,7 @@ Bài review tiếng Việt trên BlogAnChoi viết rằng dù đã rửa tay gá
 
 ## Lời kết
 
-Chín điểm cho bản anime gốc, chủ yếu vì arc Kyoto. Những arc tự sáng tác sau đó yếu hơn hẳn, và nhiều người dừng xem sau Shishio. Nhưng arc Kyoto là một trong những arc shounen hay nhất từng được làm.
+Sức nặng của bản anime gốc nằm chủ yếu ở arc Kyoto. Những arc tự sáng tác sau đó yếu hơn hẳn, và nhiều người dừng xem sau Shishio. Nhưng arc Kyoto là một trong những arc shounen hay nhất từng được làm.
 
 Ở Việt Nam, nhiều thế hệ biết đến Kenshin qua bộ truyện tranh, qua những cuốn băng đĩa, và gần đây là qua loạt phim người đóng của đạo diễn Keishi Ōtomo, mà một bài review trên Elle Man nhận xét là khắc họa Battōsai thời trẻ như một kẻ giết người không chớp mắt. Mình nghĩ Kenshin tồn tại lâu trong lòng nhiều người vì anh là một kiểu anh hùng hiếm hoi. Sức mạnh lớn nhất của anh không phải là tốc độ rút kiếm. Mà là lựa chọn quay lưỡi kiếm lại, mỗi ngày, mỗi trận đấu. Và học cách muốn sống, dù anh nghĩ mình không xứng đáng.
 

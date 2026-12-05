@@ -1,7 +1,7 @@
 ---
 title: "My Neighbor Totoro | となりのトトロ Hàng Xóm Của Tôi Là Totoro | Hai Cô Bé Chờ Mẹ Về"
 description: "Phân tích — Hayao Miyazaki, Studio Ghibli, 1988"
-tags: ["Review", "Ghibli", "Slice of Life"]
+tags: ["Analysis", "Ghibli", "Slice of Life"]
 related_media: ["anime:my-neighbor-totoro"]
 date: 2026-11-17
 ---
@@ -90,7 +90,7 @@ Mình nghĩ đó là triết lý của cả bộ phim. Thế giới của Totoro
 
 ## Lời kết
 
-Chín điểm. *My Neighbor Totoro* ra rạp năm 1988, chiếu cùng một suất với *Mộ đom đóm* của Isao Takahata, một trong những bộ phim buồn nhất lịch sử hoạt hình. Ban đầu nó không thành công lắm. Nhưng theo thời gian, Totoro trở thành biểu tượng của Studio Ghibli, xuất hiện trên logo của hãng, và trở thành một trong những nhân vật hoạt hình được yêu mến nhất thế giới.
+*My Neighbor Totoro* ra rạp năm 1988, chiếu cùng một suất với *Mộ đom đóm* của Isao Takahata, một trong những bộ phim buồn nhất lịch sử hoạt hình. Ban đầu nó không thành công lắm. Nhưng theo thời gian, Totoro trở thành biểu tượng của Studio Ghibli, xuất hiện trên logo của hãng, và trở thành một trong những nhân vật hoạt hình được yêu mến nhất thế giới.
 
 Bài phân tích tâm lý học về *Totoro* của Rieko Okuhara, được dịch sang tiếng Việt trên blog Chiếc Nón, đọc bộ phim như một câu chuyện về cách trẻ em xử lý nỗi sợ hãi và mất mát thông qua trí tưởng tượng. Mình nghĩ đó là điều làm *Totoro* đặc biệt. Nó không phải một bộ phim về một con thú khổng lồ dễ thương. Nó là một bộ phim về cách mà tuổi thơ tự bảo vệ mình. Khi thế giới người lớn quá đáng sợ, quá buồn, trẻ con tìm thấy một Totoro, đứng bên cạnh chúng ở trạm xe buýt trong đêm mưa, không nói gì, chỉ ở đó.
 

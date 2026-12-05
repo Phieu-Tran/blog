@@ -1,7 +1,7 @@
 ---
 title: "Red Dead Redemption 2 | Arthur Morgan Và Sự Cứu Chuộc"
 description: "Phân tích — Rockstar Games, 2018"
-tags: ["Review", "Game"]
+tags: ["Analysis", "Game"]
 related_media: ["games:red-dead-redemption-2"]
 date: 2026-11-17
 ---
@@ -94,9 +94,9 @@ Cũng phải nói thẳng: cái giá của sự chi tiết ấy còn là những
 
 ## Lời kết
 
-Chín điểm. Trừ điểm vì một số nhiệm vụ cứng nhắc, bắt người chơi làm đúng từng bước một, và nhịp độ đôi khi quá chậm. Có những giờ chơi mà Arthur chỉ cưỡi ngựa, chăm sóc ngựa, ăn uống, tắm rửa. Không phải ai cũng chịu được.
+Một số nhiệm vụ cứng nhắc, bắt người chơi làm đúng từng bước một, và nhịp độ đôi khi quá chậm. Có những giờ chơi mà Arthur chỉ cưỡi ngựa, chăm sóc ngựa, ăn uống, tắm rửa. Không phải ai cũng chịu được. Nhưng sự chậm ấy là chính nội dung: một người biết mình sắp chết được trò chơi cho thời gian để sống những ngày bình thường.
 
-Nhưng mình nghĩ *Red Dead Redemption 2* là một trong những trò chơi hay nhất từng được làm, và Arthur Morgan là nhân vật game mình nhớ lâu nhất. Một kẻ giết người, biết mình sắp chết, và cố gắng làm một điều gì đó tốt với thời gian còn lại. Không phải để được tha thứ. Không phải để lên thiên đàng. Chỉ vì đó là điều đúng, và anh đã quá muộn để làm nó sớm hơn.
+Arthur Morgan là nhân vật game mình nhớ lâu nhất. Một kẻ giết người, biết mình sắp chết, và cố gắng làm một điều gì đó tốt với thời gian còn lại. Không phải để được tha thứ. Không phải để lên thiên đàng. Chỉ vì đó là điều đúng, và anh đã quá muộn để làm nó sớm hơn.
 
 ---
 

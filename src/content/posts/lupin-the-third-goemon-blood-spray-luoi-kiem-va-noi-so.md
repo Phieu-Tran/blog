@@ -1,7 +1,7 @@
 ---
 title: "Lupin the IIIrd: Goemon's Blood Spray | 血煙の石川五ェ門 | Lưỡi Kiếm Và Nỗi Sợ"
 description: "Phân tích — Takeshi Koike, Telecom Animation Film, TMS, 2017"
-tags: ["Review", "Action"]
+tags: ["Analysis", "Action"]
 related_media: ["anime:lupin-the-third-goemons-blood-spray"]
 date: 2026-11-17
 ---
@@ -84,7 +84,7 @@ Nhưng đây là phim của Goemon. Và mình nghĩ việc Lupin và Jigen đứ
 
 ## Lời kết
 
-Chín điểm. Phim không hoàn hảo. Nhiều bài review thấy nó không chặt chẽ bằng *Jigen's Gravestone*. Fujiko có rất ít việc để làm. Cốt truyện đơn giản, và có review chê rằng nó khiến người xem muốn thêm. Có review chê phần kết chưa đủ thỏa mãn.
+Phim không hoàn hảo. Nhiều bài review thấy nó không chặt chẽ bằng *Jigen's Gravestone*. Fujiko có rất ít việc để làm. Cốt truyện đơn giản, và có review chê rằng nó khiến người xem muốn thêm. Có review chê phần kết chưa đủ thỏa mãn.
 
 Nhưng trận đấu cuối giữa Goemon và Hawk là một trong những trận đấu kiếm hay nhất mà mình từng xem trong anime. Không phải vì nó nhanh, dù nó rất nhanh. Không phải vì nó đẫm máu, dù nó rất đẫm máu. Mà vì lần này, lần đầu tiên trong hơn năm mươi năm, Goemon thật sự có thể thua. Và ta, người xem, thật sự sợ cho anh.
 

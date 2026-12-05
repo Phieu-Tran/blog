@@ -1,7 +1,7 @@
 ---
 title: "The Garden of Words | 言の葉の庭 Khu Vườn Ngôn Từ | Hai Người Chưa Biết Cách Bước Đi"
 description: "Phân tích — Makoto Shinkai, CoMix Wave Films, 2013"
-tags: ["Review", "Romance"]
+tags: ["Analysis", "Romance"]
 related_media: ["anime:the-garden-of-words"]
 date: 2026-11-17
 ---
@@ -118,7 +118,7 @@ Takao quay lại khu vườn, ngồi trong mái đình gỗ. Không có mưa. Tr
 
 ## Lời kết
 
-Chín điểm. Câu chuyện về một học sinh mười lăm tuổi và một giáo viên hai mươi bảy tuổi có thể khiến nhiều người không thoải mái, và mình hiểu. Nhưng mình nghĩ phim không phải về tình yêu theo nghĩa đó. Nó là về hai người đều chưa biết cách bước tiếp, gặp nhau ở một nơi trú mưa, và giúp nhau học lại cách đi.
+Câu chuyện về một học sinh mười lăm tuổi và một giáo viên hai mươi bảy tuổi có thể khiến nhiều người không thoải mái, và mình hiểu. Nhưng mình nghĩ phim không phải về tình yêu theo nghĩa đó. Nó là về hai người đều chưa biết cách bước tiếp, gặp nhau ở một nơi trú mưa, và giúp nhau học lại cách đi.
 
 Bốn mươi sáu phút. Hai bài thơ. Một đôi giày. Và rất nhiều mưa. Mình nghĩ *The Garden of Words* là bộ phim hoàn chỉnh nhất của Shinkai, ngắn đến mức không có chỗ cho những gì thừa thãi. Không có sao chổi, không có hoán đổi thân xác, không có thế giới song song. Chỉ có hai con người, và một nỗi buồn cô đơn cổ hơn cả tình yêu.
 

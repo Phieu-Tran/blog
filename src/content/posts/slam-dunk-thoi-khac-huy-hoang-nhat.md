@@ -1,7 +1,7 @@
 ---
 title: "Slam Dunk & The First Slam Dunk | スラムダンク | Thời Khắc Huy Hoàng Nhất"
 description: "Phân tích — Takehiko Inoue, Toei Animation, 1993 & 2022"
-tags: ["Review", "Sports"]
+tags: ["Analysis", "Sports"]
 related_media: ["anime:slam-dunk", "anime:the-first-slam-dunk"]
 date: 2026-11-17
 ---
@@ -112,7 +112,7 @@ Thời khắc huy hoàng nhất của anh đã qua. Và anh biết điều đó.
 
 ## Lời kết
 
-Chín điểm cho cả bộ anime cũ lẫn The First Slam Dunk. Hai mươi sáu năm, đáng để chờ.
+Hai mươi sáu năm nằm giữa bộ anime cũ và *The First Slam Dunk*, và khoảng chờ ấy hóa ra cũng là một phần của câu chuyện.
 
 Mình nghĩ *Slam Dunk* tồn tại lâu đến vậy vì nó hiểu một điều mà nhiều câu chuyện thể thao không hiểu: chiến thắng không phải là điều quan trọng nhất. Điều quan trọng nhất là có một khoảnh khắc trong đời mà ta trao đi tất cả. Một trận đấu, một mùa giải, một lời nói thật. Dù sau đó có thua, có chấn thương, có phải dừng lại. Khoảnh khắc ấy vẫn là của ta.
 

@@ -1,7 +1,7 @@
 ---
 title: "Mega Man X4 | ロックマンX4 | Zero Và Iris"
 description: "Phân tích — Capcom, 1997"
-tags: ["Review", "Game"]
+tags: ["Analysis", "Game"]
 related_media: ["games:mega-man-x4"]
 date: 2026-11-17
 ---
@@ -92,7 +92,7 @@ Về lối chơi, *X4* là một trong những phần hay nhất của dòng X. 
 
 ## Lời kết
 
-Chín điểm. Đồ họa 2D đẹp nhất dòng X, nhạc rock điện tử của từng màn vẫn nhớ đến giờ, và hai tuyến truyện cho hai nhân vật với hai lối chơi hoàn toàn khác nhau.
+Đồ họa 2D đẹp nhất dòng X, nhạc rock điện tử của từng màn vẫn nhớ đến giờ, và hai tuyến truyện cho hai nhân vật với hai lối chơi hoàn toàn khác nhau.
 
 Và một câu thoại mà dù có buồn cười, mình vẫn không cười được khi nhớ đến bối cảnh của nó. Một người lính đã làm đúng nhiệm vụ. Đã giết kẻ thù. Đã bảo vệ thế giới. Và đã mất người duy nhất anh muốn bảo vệ. *What am I fighting for?* Gần ba mươi năm sau, câu hỏi ấy vẫn không có câu trả lời.
 

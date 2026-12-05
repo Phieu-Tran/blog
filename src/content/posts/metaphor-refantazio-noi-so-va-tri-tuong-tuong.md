@@ -1,7 +1,7 @@
 ---
 title: "Metaphor: ReFantazio | メタファー：リファンタジオ | Nỗi Sợ Và Trí Tưởng Tượng"
 description: "Phân tích — Katsura Hashino, Shigenori Soejima, Shoji Meguro, Studio Zero, Atlus, 2024"
-tags: ["Review", "Game"]
+tags: ["Analysis", "Game"]
 related_media: ["games:metaphor-refantazio"]
 date: 2026-11-17
 ---
@@ -82,7 +82,7 @@ Nhạc của Shoji Meguro lần này khác hẳn *Persona*. Không còn acid jaz
 
 ## Lời kết
 
-Chín điểm. Nhịp độ có lúc chậm, vài hầm ngục phụ lặp lại. Bài review tiếng Việt trên XGame nhận xét rằng hoạt họa nhân vật trông hơi cũ so với bản làm lại *Persona 3 Reload* của chính Atlus. Gamehub thì lưu ý rằng nội dung phụ nhẹ hơn nhiều so với những game khác của Atlus, để tập trung vào cốt truyện chính. Vietgame Asia đánh giá game gần như hoàn hảo ở hầu hết mọi khía cạnh.
+Nhịp độ có lúc chậm, vài hầm ngục phụ lặp lại. Bài review tiếng Việt trên XGame nhận xét rằng hoạt họa nhân vật trông hơi cũ so với bản làm lại *Persona 3 Reload* của chính Atlus. Gamehub thì lưu ý rằng nội dung phụ nhẹ hơn nhiều so với những game khác của Atlus, để tập trung vào cốt truyện chính. Vietgame Asia đánh giá game gần như hoàn hảo ở hầu hết mọi khía cạnh.
 
 Mình nghĩ tám năm của Studio Zero đã cho ra một game mà những ai yêu *Persona* đều nên thử. Nhưng hơn thế, nó là một game về một điều mà mình nghĩ ngày càng quan trọng. Về việc nỗi sợ có thể bị lợi dụng như thế nào. Và về việc trí tưởng tượng, khả năng hình dung một thế giới tốt hơn, là thứ vũ khí duy nhất chống lại nó.
 

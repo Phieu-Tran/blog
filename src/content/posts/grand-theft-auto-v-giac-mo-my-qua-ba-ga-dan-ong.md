@@ -1,7 +1,7 @@
 ---
 title: "Grand Theft Auto V | Giấc Mơ Mỹ Qua Ba Gã Đàn Ông"
 description: "Phân tích — Dan Houser, Rockstar North, 2013"
-tags: ["Review", "Game"]
+tags: ["Analysis", "Game"]
 related_media: ["games:grand-theft-auto-v"]
 date: 2026-11-17
 ---
@@ -88,7 +88,7 @@ Mình nghĩ lựa chọn ấy nói lên điều mà *GTA V* muốn nói về gi�
 
 ## Lời kết
 
-Chín điểm. *GTA V* không có câu chuyện cảm động như *Red Dead Redemption 2*. Phần lớn nhân vật đáng ghét. Có những nhiệm vụ mà mình nghĩ đã đi quá xa, như một cảnh tra tấn mà người chơi phải tự tay thực hiện, gây tranh cãi lớn khi game ra mắt. Và sự châm biếm đôi khi rơi vào chính những gì nó châm biếm.
+*GTA V* không có câu chuyện cảm động như *Red Dead Redemption 2*. Phần lớn nhân vật đáng ghét. Có những nhiệm vụ mà mình nghĩ đã đi quá xa, như một cảnh tra tấn mà người chơi phải tự tay thực hiện, gây tranh cãi lớn khi game ra mắt. Và sự châm biếm đôi khi rơi vào chính những gì nó châm biếm.
 
 Nhưng không thế giới game nào sống động và hài hước như Los Santos. Và mình nghĩ *GTA V* là ví dụ hoàn hảo của một tác phẩm vừa chế giễu hệ thống, vừa là sản phẩm thành công nhất của chính hệ thống đó. Người chơi cười vào Los Santos, vào Lifeinvader, vào giáo phái Epsilon, vào những kẻ giàu có trống rỗng. Rồi mua thêm Shark Card trong GTA Online.
 

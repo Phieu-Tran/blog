@@ -1,7 +1,7 @@
 ---
 title: "Sword Art Online II | ソードアート・オンライン II | Những Vết Thương Sau Trò Chơi"
 description: "Phân tích — Reki Kawahara, Tomohiko Itō, A-1 Pictures, 2014"
-tags: ["Review", "Sci-Fi"]
+tags: ["Analysis", "Sci-Fi"]
 related_media: ["anime:sword-art-online-ii"]
 date: 2026-11-17
 ---
@@ -96,9 +96,9 @@ Mình sẽ không kể tập cuối. Chỉ nói rằng nó diễn ra dưới m�
 
 ## Lời kết
 
-Chín điểm. Không phải vì cả mùa. *Calibur* là một phần lấp chỗ trống. *Phantom Bullet* có những cảnh fan service khó chịu quanh Sinon, và một số bài review nhận xét rằng chúng đôi khi không hợp chỗ chút nào. Kirito vẫn quá mạnh. Và một số người cho rằng *Mother's Rosario* đôi khi đẩy cảm xúc hơi quá tay.
+Không phải cả mùa đều đứng vững. *Calibur* là một phần lấp chỗ trống. *Phantom Bullet* có những cảnh fan service khó chịu quanh Sinon, và một số bài review nhận xét rằng chúng đôi khi không hợp chỗ chút nào. Kirito vẫn quá mạnh. Và một số người cho rằng *Mother's Rosario* đôi khi đẩy cảm xúc hơi quá tay.
 
-Nhưng mình chấm chín điểm vì Sinon, và vì Yuuki. Hai cô gái, một mang vết thương từ một khẩu súng, một mang vết thương từ một lần truyền máu. Một dùng trò chơi để đối mặt với nỗi sợ, một dùng trò chơi để sống những ngày cuối cùng. Và sau bảy tập, cái tên Yuuki ở lại với mình lâu hơn tất cả những gì Kirito từng làm.
+Điều làm mùa này đáng nhớ là Sinon và Yuuki. Hai cô gái, một mang vết thương từ một khẩu súng, một mang vết thương từ một lần truyền máu. Một dùng trò chơi để đối mặt với nỗi sợ, một dùng trò chơi để sống những ngày cuối cùng. Và sau bảy tập, cái tên Yuuki ở lại với mình lâu hơn tất cả những gì Kirito từng làm.
 
 ---
 

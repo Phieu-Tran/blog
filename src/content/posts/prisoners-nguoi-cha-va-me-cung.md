@@ -1,7 +1,7 @@
 ---
 title: "Prisoners | Lần Theo Dấu Vết | Ai Cũng Là Tù Nhân Của Một Mê Cung"
 description: "Phân tích — Denis Villeneuve, Aaron Guzikowski, 2013"
-tags: ["Review", "Thriller", "Crime"]
+tags: ["Analysis", "Thriller", "Crime"]
 related_media: ["films:prisoners"]
 date: 2026-11-17
 ---
@@ -112,7 +112,7 @@ Không thể nói về *Prisoners* mà không nhắc đến Roger Deakins, ngư�
 
 ## Lời kết
 
-Chín điểm. *Prisoners* dài gần hai tiếng rưỡi, chậm, u ám, và đôi khi tàn nhẫn đến mức khó xem. Nhưng nó là một trong số rất ít phim trinh thám mà khi kết thúc, câu hỏi còn lại không phải là "ai là kẻ bắt cóc", mà là "mình sẽ là ai, nếu đó là con mình".
+*Prisoners* dài gần hai tiếng rưỡi, chậm, u ám, và đôi khi tàn nhẫn đến mức khó xem. Nhưng nó là một trong số rất ít phim trinh thám mà khi kết thúc, câu hỏi còn lại không phải là "ai là kẻ bắt cóc", mà là "mình sẽ là ai, nếu đó là con mình".
 
 Mình không có câu trả lời. Và mình nghĩ đó chính là điều bộ phim muốn.
 

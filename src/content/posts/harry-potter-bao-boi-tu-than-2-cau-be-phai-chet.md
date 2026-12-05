@@ -1,7 +1,7 @@
 ---
 title: "Harry Potter và Bảo Bối Tử Thần: Phần 2 | Cậu Bé Phải Chết, Và Người Đàn Ông Nói \"Luôn Luôn\""
 description: "Phân tích — David Yates, J.K. Rowling, 2011"
-tags: ["Review", "Fantasy"]
+tags: ["Analysis", "Fantasy"]
 related_media: ["films:harry-potter-v-bo-bi-t-thn-phn-2"]
 date: 2026-11-17
 ---
@@ -106,7 +106,7 @@ Mình nghĩ câu ấy không chỉ nói về Ngã Tư Vua. Nó nói về chính 
 
 ## Lời kết
 
-Chín điểm. *Bảo bối Tử thần: Phần 2* không phải bộ phim hoàn hảo. Có những thay đổi so với sách mà người hâm mộ không thích: Harry bẻ đôi Cây Đũa Phép Cơm Nguội và ném xuống vực, cái chết của Voldemort tan biến thành những mảnh vụn thay vì một xác người bình thường. Có những nhân vật quá ít đất diễn.
+*Bảo bối Tử thần: Phần 2* không phải bộ phim hoàn hảo. Có những thay đổi so với sách mà người hâm mộ không thích: Harry bẻ đôi Cây Đũa Phép Cơm Nguội và ném xuống vực, cái chết của Voldemort tan biến thành những mảnh vụn thay vì một xác người bình thường. Có những nhân vật quá ít đất diễn.
 
 Nhưng nó làm được điều quan trọng nhất: kết thúc một câu chuyện mà một thế hệ đã lớn lên cùng, với sự tôn trọng mà nó xứng đáng. Và nó cho Snape khoảnh khắc mà ông đã chờ suốt bảy bộ phim.
 

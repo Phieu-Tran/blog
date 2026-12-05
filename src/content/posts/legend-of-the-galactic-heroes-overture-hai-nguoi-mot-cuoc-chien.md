@@ -1,7 +1,7 @@
 ---
 title: "Legend of the Galactic Heroes: Overture to a New War | 銀河英雄伝説 | Khúc Dạo Đầu Của Hai Con Người"
 description: "Phân tích — Noboru Ishiguro, Yoshiki Tanaka, 1993"
-tags: ["Review", "Space Opera"]
+tags: ["Analysis", "Space Opera"]
 related_media: ["anime:legend-of-the-galactic-heroes-overture-to-a-new-war"]
 date: 2026-11-17
 ---
@@ -90,7 +90,7 @@ Một trang blog tiếng Việt về bản làm lại nhận xét rằng mỗi n
 
 ## Lời kết
 
-Mình chấm *Overture to a New War* mười điểm, vì nó là khúc dạo đầu hoàn hảo cho một trong những tác phẩm vĩ đại nhất của anime. Nó có tất cả những gì làm nên *Legend of the Galactic Heroes*: những trận chiến không gian được dàn dựng như ván cờ, những nhân vật phức tạp, âm nhạc cổ điển, và những câu hỏi chính trị không có câu trả lời dễ dàng.
+*Overture to a New War* là khúc dạo đầu hoàn hảo cho một trong những tác phẩm vĩ đại nhất của anime. Nó có tất cả những gì làm nên *Legend of the Galactic Heroes*: những trận chiến không gian được dàn dựng như ván cờ, những nhân vật phức tạp, âm nhạc cổ điển, và những câu hỏi chính trị không có câu trả lời dễ dàng.
 
 Nếu muốn bắt đầu, đây là thứ tự mà nhiều người hâm mộ khuyên: phim *My Conquest Is the Sea of Stars* (1988) để làm quen nhân vật, rồi *Overture to a New War*, rồi bộ OVA chính từ tập 3 đến tập 110, vì *Overture* đã thay thế hai tập đầu. Ngoại truyện để dành làm phần thưởng sau cùng. Bản làm lại *Die Neue These* đẹp hơn và nhịp nhanh hơn, nhưng bản gốc có thứ mà bản mới không có: âm nhạc, và cảm giác như đang đọc một cuốn sử.
 

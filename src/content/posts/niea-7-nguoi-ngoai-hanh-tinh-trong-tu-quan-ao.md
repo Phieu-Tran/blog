@@ -1,7 +1,7 @@
 ---
 title: "NieA_7 | ニア・アンダーセブン | Người Ngoài Hành Tinh Trong Tủ Quần Áo"
 description: "Phân tích — Yoshitoshi ABe, Takuya Satō, Triangle Staff, 2000"
-tags: ["Review", "Slice of Life"]
+tags: ["Analysis", "Slice of Life"]
 related_media: ["anime:niea-under-7"]
 date: 2026-11-17
 ---
@@ -82,7 +82,7 @@ Mình nghĩ đó là điều làm *NieA_7* đặc biệt. Nó không nói rằng
 
 ## Lời kết
 
-Chín điểm. *NieA_7* không phải cho tất cả mọi người. Hoạt họa không mượt mà, không chi tiết, đúng với cái tên "hoạt hình nghèo". Nhịp phim chậm, nhiều tập không có gì xảy ra. Những ai chờ đợi một *Lain* thứ hai sẽ thất vọng.
+*NieA_7* không phải cho tất cả mọi người. Hoạt họa không mượt mà, không chi tiết, đúng với cái tên "hoạt hình nghèo". Nhịp phim chậm, nhiều tập không có gì xảy ra. Những ai chờ đợi một *Lain* thứ hai sẽ thất vọng.
 
 Nhưng mình nghĩ đây là một bộ anime mà rất ít người biết, và đáng được biết nhiều hơn. Một bộ phim hài về sự nghèo, về những người nhập cư, về những người trẻ không biết mình đang đi đâu. Và về một người ngoài hành tinh sống trong tủ quần áo, người hóa ra là thứ quý giá nhất trong căn phòng nghèo nàn ấy.
 

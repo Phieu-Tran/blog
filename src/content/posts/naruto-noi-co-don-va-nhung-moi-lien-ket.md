@@ -1,7 +1,7 @@
 ---
 title: "Naruto & Naruto Shippuden | ナルト | Nỗi Cô Đơn Và Những Mối Liên Kết"
 description: "Phân tích — Masashi Kishimoto, Studio Pierrot, 2002–2017"
-tags: ["Review", "Shounen"]
+tags: ["Analysis", "Shounen"]
 related_media: ["anime:naruto", "anime:naruto-shippuden"]
 date: 2026-11-17
 ---
@@ -112,7 +112,7 @@ Sau đó, khi Naruto học cách kiểm soát Cửu Vĩ, cậu gặp **Kushina**
 
 ## Lời kết
 
-Chín điểm cho cả hai phần. *Naruto* có nhiều thứ đáng chê: filler kéo dài hàng trăm tập, những nhân vật nữ bị bỏ rơi, cái kết của Đại chiến Ninja lần thứ tư với vô số thế lực mới xuất hiện từ hư không. Nhưng mình nghĩ những arc đỉnh cao, Haku và Zabuza, Gaara, cái chết của Jiraiya, trận chiến với Pain, lần đầu Naruto gặp cha mẹ, mạnh hơn mọi khuyết điểm cộng lại.
+*Naruto* có nhiều thứ đáng chê: filler kéo dài hàng trăm tập, những nhân vật nữ bị bỏ rơi, cái kết của Đại chiến Ninja lần thứ tư với vô số thế lực mới xuất hiện từ hư không. Nhưng những arc đỉnh cao, Haku và Zabuza, Gaara, cái chết của Jiraiya, trận chiến với Pain, lần đầu Naruto gặp cha mẹ, đều cùng nói một điều về nỗi cô đơn, và chính sự nhất quán ấy làm nên sức nặng của cả bộ truyện.
 
 Và mình nghĩ *Naruto* tồn tại lâu đến vậy trong lòng một thế hệ, cả ở Việt Nam, không phải vì những trận đánh. Mà vì nhiều đứa trẻ đã từng ngồi một mình trên một chiếc xích đu nào đó. Và đã mơ về một người sẽ đến, nhìn thấy mình, và đưa mình đi ăn một bát ramen.
 

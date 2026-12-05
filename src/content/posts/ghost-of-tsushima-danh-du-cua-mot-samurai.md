@@ -1,7 +1,7 @@
 ---
 title: "Ghost of Tsushima | Danh Dự Của Một Samurai"
 description: "Phân tích — Nate Fox, Jason Connell, Sucker Punch Productions, 2020"
-tags: ["Review", "Game"]
+tags: ["Analysis", "Game"]
 related_media: ["games:ghost-of-tsushima"]
 date: 2026-11-17
 ---
@@ -98,7 +98,7 @@ Mình nghĩ đó là một trong những lựa chọn khó nhất mà một trò
 
 ## Lời kết
 
-Chín điểm. *Ghost of Tsushima* không hoàn hảo. Bài review tiếng Việt trên Herogame nhận xét rằng chế độ tàng hình còn hạn chế và trí thông minh nhân tạo của kẻ địch khá kém. Một số bài review chê Jin khá nhạt nhòa, không có nhiều cá tính ngoài việc là một samurai. Và thế giới mở có những nhiệm vụ lặp lại, những trại lính giống nhau.
+*Ghost of Tsushima* không hoàn hảo. Bài review tiếng Việt trên Herogame nhận xét rằng chế độ tàng hình còn hạn chế và trí thông minh nhân tạo của kẻ địch khá kém. Một số bài review chê Jin khá nhạt nhòa, không có nhiều cá tính ngoài việc là một samurai. Và thế giới mở có những nhiệm vụ lặp lại, những trại lính giống nhau.
 
 Nhưng mình nghĩ *Ghost of Tsushima* là một trong những trò chơi đẹp nhất từng được làm, và có một câu hỏi rất thật ở trung tâm. Một Tsushima không có thật, về những con người không có thật. Nhưng câu hỏi thì có thật: khi những quy tắc bạn tin không còn bảo vệ được ai, bạn giữ chúng hay phá bỏ? Và nếu bạn phá bỏ chúng để cứu những người bạn yêu, bạn có còn là người mà họ yêu nữa không?
 
