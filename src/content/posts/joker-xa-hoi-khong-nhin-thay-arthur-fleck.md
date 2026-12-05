@@ -1,7 +1,7 @@
 ---
 title: "Joker | Cầu Thang Ở Bronx: Đi Lên Thì Mệt, Đi Xuống Thì Nhảy Múa"
 description: "Phân tích — Todd Phillips, Joaquin Phoenix, 2019"
-tags: ["Review", "Drama", "Psychological"]
+tags: ["Analysis", "Drama", "Psychological"]
 related_media: ["films:joker"]
 date: 2026-11-17
 ---
@@ -96,7 +96,7 @@ Mình nghĩ cả hai lời chê đều có phần đúng. *Joker* đôi khi quá
 
 ## Lời kết
 
-Chín điểm. *Joker* không phải bộ phim tinh tế nhất. Nó mượn quá nhiều từ Scorsese. Nó đôi khi nói quá rõ những gì hình ảnh đã thể hiện. Nhưng nó có một trong những màn trình diễn vĩ đại nhất của thế kỷ này, và một câu hỏi mà mình nghĩ ta cần phải nghe: điều gì xảy ra với những người mà xã hội không nhìn thấy?
+*Joker* không phải bộ phim tinh tế nhất. Nó mượn quá nhiều từ Scorsese. Nó đôi khi nói quá rõ những gì hình ảnh đã thể hiện. Nhưng nó có một trong những màn trình diễn vĩ đại nhất của thế kỷ này, và một câu hỏi mà mình nghĩ ta cần phải nghe: điều gì xảy ra với những người mà xã hội không nhìn thấy?
 
 Và mình nhớ nhất không phải là cảnh bắn súng, không phải đám cháy. Mà là cầu thang. Một người đàn ông leo lên mỗi tối, mệt mỏi, cố gắng. Và một ngày, anh ngừng cố gắng, và đi xuống, nhảy múa. Mình nghĩ ai trong chúng ta cũng từng đứng trên một cầu thang như thế. Và điều may mắn là, phần lớn chúng ta có ai đó ở bậc thang bên cạnh.
 

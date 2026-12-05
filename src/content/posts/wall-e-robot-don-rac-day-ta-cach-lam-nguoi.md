@@ -1,7 +1,7 @@
 ---
 title: "WALL-E | Robot Biết Yêu | Bốn Mươi Phút Không Lời"
 description: "Phân tích — Andrew Stanton, Pixar, 2008"
-tags: ["Review", "Animation", "Sci-Fi"]
+tags: ["Analysis", "Animation", "Sci-Fi"]
 related_media: ["films:walle"]
 date: 2026-11-17
 ---
@@ -96,7 +96,7 @@ Loài người bắt đầu lại từ đầu. Và nghệ thuật cũng vậy.
 
 ## Lời kết
 
-Chín điểm. *WALL-E* thắng giải Oscar Phim hoạt hình hay nhất năm 2009, và được nhiều nhà phê bình xếp vào hàng những phim hay nhất năm 2008, không chỉ trong thể loại hoạt hình. Bài trên HTV kể rằng đạo diễn Andrew Stanton nói bộ phim ban đầu chỉ là một câu chuyện tình yêu, còn những yếu tố về môi trường và xã hội được thêm vào sau. Mình tin điều đó. Vì dù những thông điệp ấy rất mạnh mẽ, thứ mà mình nhớ nhất về *WALL-E* không phải là những núi rác, không phải những con người béo phì trên Axiom.
+*WALL-E* thắng giải Oscar Phim hoạt hình hay nhất năm 2009, và được nhiều nhà phê bình xếp vào hàng những phim hay nhất năm 2008, không chỉ trong thể loại hoạt hình. Bài trên HTV kể rằng đạo diễn Andrew Stanton nói bộ phim ban đầu chỉ là một câu chuyện tình yêu, còn những yếu tố về môi trường và xã hội được thêm vào sau. Mình tin điều đó. Vì dù những thông điệp ấy rất mạnh mẽ, thứ mà mình nhớ nhất về *WALL-E* không phải là những núi rác, không phải những con người béo phì trên Axiom.
 
 Mà là một con robot nhỏ bé, gỉ sét, cô đơn, ngồi một mình trong chiếc xe tải cũ, xem đi xem lại một cảnh phim về hai người nắm tay nhau. Và mơ rằng một ngày nào đó, nó cũng sẽ được như vậy.
 

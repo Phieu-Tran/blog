@@ -1,7 +1,7 @@
 ---
 title: "The Wind Rises | 風立ちぬ Gió Nổi | Gió Đã Nổi, Phải Cố Mà Sống"
 description: "Phân tích — Hayao Miyazaki, Studio Ghibli, 2013"
-tags: ["Review", "Ghibli", "Drama"]
+tags: ["Analysis", "Ghibli", "Drama"]
 related_media: ["anime:the-wind-rises"]
 date: 2026-11-17
 ---
@@ -104,7 +104,7 @@ Và bài hát cuối phim vang lên: *Hikōki-gumo*, "Vệt mây máy bay", củ
 
 ## Lời kết
 
-Chín điểm. *The Wind Rises* là bộ phim mà Miyazaki tuyên bố là bộ phim cuối cùng của mình, khi nó ra mắt năm 2013. Ông khóc lần đầu tiên khi xem một bộ phim của chính mình. Mười năm sau, ông quay lại với *The Boy and the Heron*. Nhưng mình nghĩ *The Wind Rises* vẫn là bộ phim cá nhân nhất của ông, gần gũi nhất với những mâu thuẫn trong tâm hồn ông.
+*The Wind Rises* là bộ phim mà Miyazaki tuyên bố là bộ phim cuối cùng của mình, khi nó ra mắt năm 2013. Ông khóc lần đầu tiên khi xem một bộ phim của chính mình. Mười năm sau, ông quay lại với *The Boy and the Heron*. Nhưng mình nghĩ *The Wind Rises* vẫn là bộ phim cá nhân nhất của ông, gần gũi nhất với những mâu thuẫn trong tâm hồn ông.
 
 Bài viết trên blog Về Tung Nét Nhỏ đặt tên phim là *"Gió nổi lên"*. Và mình nghĩ đó là cách hiểu đẹp nhất về bộ phim. Không phải một bộ phim tôn vinh chiến tranh, không phải một bộ phim lên án một người kỹ sư. Mà là một bộ phim về việc sống trong một thời đại mà những giấc mơ đẹp nhất bị biến thành vũ khí, những người ta yêu nhất chết trẻ, và mặt đất dưới chân ta có thể nhô lên bất cứ lúc nào. Và về việc, dù vậy, gió đã nổi, ta vẫn phải cố mà sống.
 

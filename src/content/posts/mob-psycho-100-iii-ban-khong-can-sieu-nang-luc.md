@@ -1,7 +1,7 @@
 ---
 title: "Mob Psycho 100 III | モブサイコ100 III | Bạn Không Cần Siêu Năng Lực"
 description: "Phân tích — ONE, Takahiro Hasui, Bones, 2022"
-tags: ["Review", "Coming-of-age"]
+tags: ["Analysis", "Coming-of-age"]
 related_media: ["anime:mob-psycho-100-iii"]
 date: 2026-11-17
 ---
@@ -98,7 +98,7 @@ Và mình nghĩ đó là lý do vì sao *Mob Psycho 100* chọn một nhân vậ
 
 ## Lời kết
 
-Chín điểm. Có người thấy mùa ba chậm và ít hành động hơn hai mùa trước. Ready Steady Cut gọi nó là *"một cái kết chậm nhưng thỏa mãn"*, và có những ý kiến cho rằng nó không giữ được sức hút của hai mùa đầu. Mình hiểu những lời nhận xét ấy. Phần cây thần ở đầu mùa hơi dài, và những người chờ đợi những trận chiến hoành tráng như mùa hai sẽ thất vọng.
+Có người thấy mùa ba chậm và ít hành động hơn hai mùa trước. Ready Steady Cut gọi nó là *"một cái kết chậm nhưng thỏa mãn"*, và có những ý kiến cho rằng nó không giữ được sức hút của hai mùa đầu. Mình hiểu những lời nhận xét ấy. Phần cây thần ở đầu mùa hơi dài, và những người chờ đợi những trận chiến hoành tráng như mùa hai sẽ thất vọng.
 
 Nhưng mình nghĩ đây là cái kết mà Mob xứng đáng. Không phải một chiến thắng. Mà là một cậu bé mười bốn tuổi, vừa bị từ chối, ngồi giữa những người bạn, buồn, và không sao cả.
 

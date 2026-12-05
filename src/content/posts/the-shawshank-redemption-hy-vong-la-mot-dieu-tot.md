@@ -1,7 +1,7 @@
 ---
 title: "The Shawshank Redemption | Nhà Tù Shawshank | Những Bức Tường Biết Ăn Thịt Người"
 description: "Phân tích — Frank Darabont, Stephen King, 1994"
-tags: ["Review", "Drama"]
+tags: ["Analysis", "Drama"]
 related_media: ["films:the-shawshank-redemption"]
 date: 2026-11-17
 ---
@@ -94,7 +94,7 @@ Red khắc thêm một dòng bên cạnh dòng chữ của Brooks: *"Red cũng �
 
 Nhiều bài review tiếng Việt về *Shawshank* gọi nó là "bài ca của tình bạn, tự do và hy vọng", và mình đồng ý. Nhưng sau nhiều năm, điều mình nhớ nhất về bộ phim không phải là cảnh mưa, cũng không phải câu thoại về hy vọng. Mà là hai dòng chữ khắc trên cùng một thanh xà nhà, một dòng của người đã đầu hàng, một dòng của người chọn đi tiếp. Cùng một căn phòng, cùng một hoàn cảnh, cùng những bức tường. Chỉ khác nhau ở một lời hứa.
 
-Mười điểm. *Shawshank* không phải bộ phim phức tạp nhất mình từng xem, cũng không phải bộ phim táo bạo nhất. Nhưng nó là bộ phim hiếm hoi dám nói một điều giản dị mà không thấy xấu hổ: những điều tốt đẹp thì không bao giờ chết.
+*Shawshank* không phải bộ phim phức tạp nhất mình từng xem, cũng không phải bộ phim táo bạo nhất. Nhưng nó là bộ phim hiếm hoi dám nói một điều giản dị mà không thấy xấu hổ: những điều tốt đẹp thì không bao giờ chết.
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "The Matrix | Ma Trận | Chào Mừng Đến Với Sa Mạc Của Hiện Thực"
 description: "Phân tích — The Wachowskis, 1999"
-tags: ["Review", "Sci-Fi", "Philosophy"]
+tags: ["Analysis", "Sci-Fi", "Philosophy"]
 related_media: ["films:the-matrix"]
 date: 2026-11-17
 ---
@@ -82,7 +82,7 @@ Một bộ phim không cần đúng lý thuyết để thay đổi người xem.
 
 ## Lời kết
 
-Mười điểm. Gần ba mươi năm sau, *The Matrix* vẫn là một trong những bộ phim hiếm hoi mà mỗi lần xem lại, mình thấy nó nói về một điều khác: lần đầu là về hành động, lần hai về triết học, lần ba về bản dạng, và lần nào cũng về cảm giác rất con người ấy, cảm giác có một mảnh dằm trong tâm trí, nói rằng thế giới này có gì đó không đúng.
+Gần ba mươi năm sau, *The Matrix* vẫn là một trong những bộ phim hiếm hoi mà mỗi lần xem lại, mình thấy nó nói về một điều khác: lần đầu là về hành động, lần hai về triết học, lần ba về bản dạng, và lần nào cũng về cảm giác rất con người ấy, cảm giác có một mảnh dằm trong tâm trí, nói rằng thế giới này có gì đó không đúng.
 
 Và nếu chưa từng đọc *Simulacra and Simulation*, hãy đọc thử. Khó, nhưng đáng. Chỉ đừng dùng nó để giấu đĩa lậu.
 

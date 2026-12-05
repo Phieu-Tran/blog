@@ -1,7 +1,7 @@
 ---
 title: "Memories of Murder | 살인의 추억 Hồi Ức Kẻ Sát Nhân | Một Gương Mặt Bình Thường"
 description: "Phân tích — Bong Joon-ho, 2003"
-tags: ["Review", "Crime", "Korean"]
+tags: ["Analysis", "Crime", "Korean"]
 related_media: ["films:memories-of-murder"]
 date: 2026-11-17
 ---
@@ -106,7 +106,7 @@ Park Doo-man và cách anh ép cung nghi phạm không phải là hư cấu.
 
 ## Lời kết
 
-Chín điểm. Nhiều năm trước khi *Parasite* thắng giải Oscar, trước khi Bong Joon-ho trở thành cái tên mà cả thế giới biết đến, ông đã làm một bộ phim mà mình nghĩ là tác phẩm hay nhất của ông. Một bộ phim trinh thám không có lời giải. Một bộ phim hài đen tối về những người đàn ông bất lực. Và một bức chân dung về một đất nước, một thời đại, mà sự thờ ơ của hệ thống đã cho phép một kẻ giết người tự do suốt nhiều năm.
+Nhiều năm trước khi *Parasite* thắng giải Oscar, trước khi Bong Joon-ho trở thành cái tên mà cả thế giới biết đến, ông đã làm một bộ phim mà mình nghĩ là tác phẩm hay nhất của ông. Một bộ phim trinh thám không có lời giải. Một bộ phim hài đen tối về những người đàn ông bất lực. Và một bức chân dung về một đất nước, một thời đại, mà sự thờ ơ của hệ thống đã cho phép một kẻ giết người tự do suốt nhiều năm.
 
 Và ánh mắt cuối cùng ấy. Hai mươi năm sau, khi kẻ giết người thật đã có tên, có mặt, có lời thú tội, mình vẫn thấy rùng mình mỗi khi Song Kang-ho quay lại nhìn vào ống kính. Vì câu hỏi trong ánh mắt ấy chưa bao giờ là "kẻ giết người là ai". Mà là: còn bao nhiêu gương mặt bình thường khác, đang đứng ở bên cạnh ta?
 

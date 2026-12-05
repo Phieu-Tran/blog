@@ -1,7 +1,7 @@
 ---
 title: "Pulp Fiction | Chuyện Tào Lao | Một Người Chết Giữa Phim Rồi Bước Ra Khỏi Quán Ăn Ở Cuối Phim"
 description: "Phân tích — Quentin Tarantino, 1994"
-tags: ["Review", "Crime"]
+tags: ["Analysis", "Crime"]
 related_media: ["films:pulp-fiction"]
 date: 2026-11-17
 ---
@@ -96,7 +96,7 @@ Và cảnh Vincent và Mia nhảy twist trong cuộc thi ở nhà hàng, trên n
 
 ## Lời kết
 
-Chín điểm. *Pulp Fiction* thắng Cành Cọ Vàng tại Liên hoan phim Cannes năm 1994, và giải Oscar Kịch bản gốc xuất sắc nhất. Với kinh phí khoảng tám triệu đô, nó thu về hơn hai trăm triệu, và thay đổi cách cả một thế hệ đạo diễn nghĩ về việc kể chuyện bằng điện ảnh.
+*Pulp Fiction* thắng Cành Cọ Vàng tại Liên hoan phim Cannes năm 1994, và giải Oscar Kịch bản gốc xuất sắc nhất. Với kinh phí khoảng tám triệu đô, nó thu về hơn hai trăm triệu, và thay đổi cách cả một thế hệ đạo diễn nghĩ về việc kể chuyện bằng điện ảnh.
 
 Bài viết trên Đại Đoàn Kết gọi Tarantino là bậc thầy điện ảnh. Một bài trên 24h Hình nhận xét rằng những câu chuyện tưởng như không liên quan đến nhau lại được gắn kết chặt chẽ. Mình nghĩ điều làm *Pulp Fiction* sống lâu đến vậy không phải là bạo lực, không phải là những câu thoại ngầu, mà là cái cách nó nhìn đời sống: một chuỗi những sự kiện ngẫu nhiên, vô nghĩa, tào lao, mà đôi khi, nếu ta đủ chú ý, có thể chứa một phép màu.
 

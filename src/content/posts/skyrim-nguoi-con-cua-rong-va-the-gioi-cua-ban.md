@@ -1,7 +1,7 @@
 ---
 title: "The Elder Scrolls V: Skyrim | Một Vùng Đất Không Chờ Ai Cả"
 description: "Phân tích — Todd Howard, Bethesda Game Studios, 2011"
-tags: ["Game", "Review", "RPG"]
+tags: ["Game", "Analysis", "RPG"]
 related_media: ["games:the-elder-scrolls-v-skyrim"]
 date: 2026-11-17
 ---
@@ -92,7 +92,7 @@ Nhưng mình nghĩ những vết xước ấy không làm *Skyrim* nhỏ đi. V�
 
 ## Lời kết
 
-Mười điểm. Không phải vì *Skyrim* là game hoàn hảo, nó còn xa mới hoàn hảo. Mà vì hiếm có tác phẩm nào, trong bất kỳ hình thức nghệ thuật nào, cho người ta cảm giác tự do như nó. Một thế giới không chờ ai cả, không bắt ai phải làm gì, chỉ ở đó, rộng lớn, lạnh lẽo, và đầy những câu chuyện chờ được tìm thấy.
+Không phải vì *Skyrim* là game hoàn hảo, nó còn xa mới hoàn hảo. Mà vì hiếm có tác phẩm nào, trong bất kỳ hình thức nghệ thuật nào, cho người ta cảm giác tự do như nó. Một thế giới không chờ ai cả, không bắt ai phải làm gì, chỉ ở đó, rộng lớn, lạnh lẽo, và đầy những câu chuyện chờ được tìm thấy.
 
 Và nếu một ngày Bethesda phát hành *Skyrim* thêm một lần nữa, có lẽ hàng triệu người lại sẽ tỉnh dậy trên chiếc xe ngựa ấy, nghe câu thoại quen thuộc, và bắt đầu một cuộc đời khác.
 

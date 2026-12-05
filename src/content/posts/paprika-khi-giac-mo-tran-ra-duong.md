@@ -1,7 +1,7 @@
 ---
 title: "Paprika | パプリカ | Cuộc Diễu Hành Của Những Giấc Mơ Không Ai Mơ"
 description: "Phân tích — Satoshi Kon, Madhouse, 2006"
-tags: ["Review", "Satoshi Kon", "Sci-Fi"]
+tags: ["Analysis", "Satoshi Kon", "Sci-Fi"]
 related_media: ["anime:paprika"]
 date: 2026-11-17
 ---
@@ -90,7 +90,7 @@ Trước khi mất, Kon viết một lá thư từ biệt, được gia đình �
 
 ## Lời kết
 
-Mười điểm. *Paprika* không phải phim sâu sắc nhất của Kon, cũng không phải phim cảm động nhất. Nhưng nó là phim *vui* nhất, phim mà ông thả mình nhiều nhất, phim mà mọi giới hạn của hoạt hình đều bị đẩy đến cực điểm. Nếu *Perfect Blue* là nỗi sợ bị mất chính mình, và *Millennium Actress* là nỗi nhớ về một người không bao giờ gặp lại, thì *Paprika* là niềm vui của việc mơ.
+*Paprika* không phải phim sâu sắc nhất của Kon, cũng không phải phim cảm động nhất. Nhưng nó là phim *vui* nhất, phim mà ông thả mình nhiều nhất, phim mà mọi giới hạn của hoạt hình đều bị đẩy đến cực điểm. Nếu *Perfect Blue* là nỗi sợ bị mất chính mình, và *Millennium Actress* là nỗi nhớ về một người không bao giờ gặp lại, thì *Paprika* là niềm vui của việc mơ.
 
 Trong phim, Paprika có hỏi rằng giấc mơ và Internet chẳng phải giống nhau sao, cả hai đều là nơi phần tâm trí bị kìm nén tìm được lối thoát. Hai mươi năm sau, câu hỏi ấy còn đúng hơn lúc Kon viết ra. Và mình nghĩ ông sẽ thêm vào danh sách ấy một thứ nữa: phim ảnh.
 

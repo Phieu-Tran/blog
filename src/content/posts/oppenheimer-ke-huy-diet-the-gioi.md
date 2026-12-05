@@ -1,7 +1,7 @@
 ---
 title: "Oppenheimer | Màu Và Đen Trắng: Hai Cách Kể Về Một Con Người"
 description: "Phân tích — Christopher Nolan, 2023"
-tags: ["Review", "Drama", "History"]
+tags: ["Analysis", "Drama", "History"]
 related_media: ["films:oppenheimer"]
 date: 2026-11-17
 ---
@@ -44,7 +44,7 @@ Năm 1942, tướng Leslie Groves (Matt Damon) chọn Oppenheimer làm giám đ�
 
 Oppenheimer chọn một địa điểm trên một cao nguyên hẻo lánh ở New Mexico, nơi ông từng cưỡi ngựa hồi trẻ. **Los Alamos**. Và ở đó, trong vài năm, ông xây dựng cả một thành phố, đưa đến hàng nghìn nhà khoa học, kỹ sư, cùng gia đình họ, sống trong bí mật hoàn toàn.
 
-Bài review trên VnExpress, chấm phim 9.2 điểm, lấy câu hỏi trung tâm của phim làm tiêu điểm: người kiến tạo tương lai, hay kẻ hủy diệt nhân loại? Và một bài trên Spiderum đặt tiêu đề rất mạnh: *"anh hùng thế chiến, tội đồ trăm năm"*. Mình nghĩ cả hai cách đặt vấn đề đều đúng, và bộ phim không chọn một.
+Bài review trên VnExpress lấy câu hỏi trung tâm của phim làm tiêu điểm: người kiến tạo tương lai, hay kẻ hủy diệt nhân loại? Và một bài trên Spiderum đặt tiêu đề rất mạnh: *"anh hùng thế chiến, tội đồ trăm năm"*. Mình nghĩ cả hai cách đặt vấn đề đều đúng, và bộ phim không chọn một.
 
 ## Trinity
 
@@ -102,7 +102,7 @@ Hình ảnh cuối cùng của phim: Oppenheimer nhắm mắt lại, và ông nh
 
 ## Lời kết
 
-Chín điểm. *Oppenheimer* thắng bảy giải Oscar năm 2024, trong đó có Phim hay nhất, Đạo diễn xuất sắc nhất cho Nolan, và Nam chính cho Cillian Murphy. Nó thu về gần một tỷ đô la trên toàn thế giới, một con số khó tin cho một bộ phim tiểu sử dài ba tiếng, phần lớn là những người đàn ông nói chuyện trong phòng kín.
+*Oppenheimer* thắng bảy giải Oscar năm 2024, trong đó có Phim hay nhất, Đạo diễn xuất sắc nhất cho Nolan, và Nam chính cho Cillian Murphy. Nó thu về gần một tỷ đô la trên toàn thế giới, một con số khó tin cho một bộ phim tiểu sử dài ba tiếng, phần lớn là những người đàn ông nói chuyện trong phòng kín.
 
 Bài viết trên báo Quảng Ninh nhìn bộ phim như một sự mỉa mai về chính trị và chiến tranh, và dùng nó để nhìn lại điện ảnh Việt. Một bài trên Afamily thì chê tiết tấu quá nhanh và quá nhiều nhân vật làm phim khó theo dõi. Mình đồng ý với cả hai. *Oppenheimer* không phải bộ phim dễ xem. Bạn có thể cần xem hai lần để nhớ hết ai là ai.
 

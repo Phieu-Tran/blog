@@ -1,7 +1,7 @@
 ---
 title: "Your Name. | 君の名は。 Tên Cậu Là Gì? | Sợi Dây Tết Giữa Hai Thế Giới"
 description: "Phân tích — Makoto Shinkai, CoMix Wave Films, 2016"
-tags: ["Review", "Romance"]
+tags: ["Analysis", "Romance"]
 related_media: ["anime:your-name"]
 date: 2026-11-17
 ---
@@ -90,7 +90,7 @@ Và cùng hỏi một câu: *"Tên cậu là gì?"*
 
 ## Lời kết
 
-Chín điểm. *Your Name.* trở thành phim anime có doanh thu cao nhất thế giới khi ra mắt, và đưa Makoto Shinkai từ một đạo diễn được giới hâm mộ anime biết đến thành một cái tên của cả thế giới.
+*Your Name.* trở thành phim anime có doanh thu cao nhất thế giới khi ra mắt, và đưa Makoto Shinkai từ một đạo diễn được giới hâm mộ anime biết đến thành một cái tên của cả thế giới.
 
 Không phải ai cũng yêu nó trọn vẹn. Bài trên Znews đặt tiêu đề thẳng thắn: phim *"thiếu một chút tiết chế để trở thành tuyệt phẩm"*. Và nhiều khán giả từng mê những cái kết dang dở của Shinkai thấy cái kết lần này quá có hậu. Mình hiểu những lời chê ấy. Những đoạn nhạc RADWIMPS chen vào như video ca nhạc, những tình tiết hài đổi thân lặp lại. Có những lúc *Your Name.* hơi "quá Shinkai".
 

@@ -1,7 +1,7 @@
 ---
 title: "Interstellar | Hố Đen Tử Thần | Bức Thư Một Trang Gửi Hans Zimmer"
 description: "Phân tích — Christopher Nolan, 2014"
-tags: ["Review", "Sci-Fi"]
+tags: ["Analysis", "Sci-Fi"]
 related_media: ["films:interstellar"]
 date: 2026-11-17
 ---
@@ -88,9 +88,9 @@ Bản nhạc ngắn mà Zimmer viết từ bức thư ban đầu, về một ng�
 
 ## Lời kết
 
-Mười điểm. *Interstellar* có những khuyết điểm. Đoạn giữa phim với hành tinh của tiến sĩ Mann hơi dài. Một số câu thoại về tình yêu nói quá rõ những gì hình ảnh đã thể hiện. Phần tesseract đòi hỏi người xem phải tin nhiều hơn mức mà một số người sẵn lòng.
+*Interstellar* có những khuyết điểm. Đoạn giữa phim với hành tinh của tiến sĩ Mann hơi dài. Một số câu thoại về tình yêu nói quá rõ những gì hình ảnh đã thể hiện. Phần tesseract đòi hỏi người xem phải tin nhiều hơn mức mà một số người sẵn lòng.
 
-Nhưng có những bộ phim mình chấm cao vì chúng hay. *Interstellar* thì mình chấm vì nó thay đổi cách mình nghĩ về một thứ rất bình thường: thời gian. Không phải thời gian trong vật lý, mà thời gian ở bên cạnh những người mình yêu. Thứ duy nhất mà không ai, kể cả người đã đi qua một hố đen, có thể mua lại được.
+Nhưng có những bộ phim đáng nhớ vì chúng hay, và có những bộ phim đáng nhớ vì chúng thay đổi cách ta nghĩ về một thứ rất bình thường. *Interstellar* thuộc loại thứ hai, và thứ bình thường ấy là thời gian. Không phải thời gian trong vật lý, mà thời gian ở bên cạnh những người mình yêu. Thứ duy nhất mà không ai, kể cả người đã đi qua một hố đen, có thể mua lại được.
 
 ---
 

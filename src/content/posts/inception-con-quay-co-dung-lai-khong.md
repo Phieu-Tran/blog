@@ -1,7 +1,7 @@
 ---
 title: "Inception | Kẻ Trộm Giấc Mơ | Bộ Phim Về Việc Làm Phim"
 description: "Phân tích — Christopher Nolan, 2010"
-tags: ["Review", "Sci-Fi", "Explained"]
+tags: ["Analysis", "Sci-Fi", "Explained"]
 related_media: ["films:inception"]
 date: 2026-11-17
 ---
@@ -98,7 +98,7 @@ Quay lại cách đọc ban đầu: nếu *Inception* là một bộ phim về v
 
 Con quay ngã hay không, đó là câu hỏi của trí óc. Nhưng trong hai tiếng rưỡi ấy, bạn đã khóc khi Cobb nhìn thấy các con, đã nín thở khi chiếc xe van rơi, đã tin. Cảm xúc ấy có thật không? Nếu có, thì việc thế giới trên màn hình là giả có quan trọng không?
 
-Mười điểm. Lần nào xem lại mình cũng nghiêng người về phía màn hình, chờ con quay ngã. Rồi nhớ ra Nolan đã nói gì, và nhìn sang những đứa trẻ.
+Lần nào xem lại mình cũng nghiêng người về phía màn hình, chờ con quay ngã. Rồi nhớ ra Nolan đã nói gì, và nhìn sang những đứa trẻ.
 
 ---
 

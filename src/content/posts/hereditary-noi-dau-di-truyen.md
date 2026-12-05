@@ -1,7 +1,7 @@
 ---
 title: "Hereditary | Di Truyền | Một Gia Đình Trong Ngôi Nhà Búp Bê"
 description: "Phân tích — Ari Aster, A24, 2018"
-tags: ["Review", "Horror"]
+tags: ["Analysis", "Horror"]
 related_media: ["films:hereditary"]
 date: 2026-11-17
 ---
@@ -100,7 +100,7 @@ Và đó, mình nghĩ, là lời ẩn dụ tàn nhẫn nhất của bộ phim v�
 
 ## Lời kết
 
-Chín điểm. *Hereditary* là phim điện ảnh đầu tay của Ari Aster, được làm với kinh phí khoảng mười triệu đô la, và thu về hơn tám mươi triệu. Nó trở thành một trong những phim kinh dị có ảnh hưởng nhất của thập niên 2010, mở đường cho làn sóng "kinh dị cao cấp" của hãng A24.
+*Hereditary* là phim điện ảnh đầu tay của Ari Aster, được làm với kinh phí khoảng mười triệu đô la, và thu về hơn tám mươi triệu. Nó trở thành một trong những phim kinh dị có ảnh hưởng nhất của thập niên 2010, mở đường cho làn sóng "kinh dị cao cấp" của hãng A24.
 
 Nó không phải bộ phim dành cho tất cả mọi người. Nó tàn nhẫn, chậm rãi, và có những hình ảnh sẽ ở lại với bạn rất lâu sau khi xem. Nhưng nếu bạn chịu được, bạn sẽ thấy rằng dưới lớp vỏ của một câu chuyện về giáo phái và quỷ dữ, *Hereditary* là một trong những bộ phim chân thật nhất từng được làm về nỗi đau mất mát, và về những gì một gia đình có thể làm với nhau khi không còn biết cách yêu thương.
 

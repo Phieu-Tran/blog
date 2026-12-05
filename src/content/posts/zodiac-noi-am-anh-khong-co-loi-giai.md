@@ -1,7 +1,7 @@
 ---
 title: "Zodiac | Tên Sát Nhân Hoàn Hảo | Bộ Phim Về Những Người Không Tìm Được Câu Trả Lời"
 description: "Phân tích — David Fincher, 2007"
-tags: ["Review", "Crime", "Mystery"]
+tags: ["Analysis", "Crime", "Mystery"]
 related_media: ["films:zodiac"]
 date: 2026-11-17
 ---
@@ -94,7 +94,7 @@ Nhưng theo thời gian, *Zodiac* được nhìn nhận lại. Ngày nay, nhiề
 
 ## Lời kết
 
-Chín điểm. *Zodiac* là một trong những bộ phim dám làm điều mà gần như mọi phim tội phạm đều né tránh: kết thúc mà không có lời giải. Không có cảnh bắt giữ, không có màn đối chất, không có lời thú tội. Chỉ có những người đã cho đi hai mươi năm cuộc đời để tìm một câu trả lời, và ra về tay trắng.
+*Zodiac* là một trong những bộ phim dám làm điều mà gần như mọi phim tội phạm đều né tránh: kết thúc mà không có lời giải. Không có cảnh bắt giữ, không có màn đối chất, không có lời thú tội. Chỉ có những người đã cho đi hai mươi năm cuộc đời để tìm một câu trả lời, và ra về tay trắng.
 
 Và mình nghĩ đó là điều làm nó đáng sợ hơn bất kỳ phim kinh dị nào. Không phải vì kẻ giết người còn ngoài kia. Mà vì có những câu hỏi mà ta sẽ không bao giờ biết được câu trả lời, dù ta có cố gắng đến đâu. Và ta phải học cách sống với điều đó.
 

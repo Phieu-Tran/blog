@@ -1,7 +1,7 @@
 ---
 title: "Owarimonogatari | 終物語 | Ougi Và Sự Thật Về Araragi"
 description: "Phân tích — NISIOISIN, Akiyuki Shinbo, Tomoyuki Itamura, Shaft, 2015"
-tags: ["Review", "Monogatari"]
+tags: ["Analysis", "Monogatari"]
 related_media: ["anime:owarimonogatari"]
 date: 2026-11-17
 ---
@@ -92,7 +92,7 @@ Araragi đã dành cả series để cứu những cô gái khác khỏi quái d
 
 ## Lời kết
 
-Chín điểm. *Owarimonogatari* phần một gồm ba arc: *Ougi Formula*, *Sodachi Lost*, và *Shinobu Mail*. Arc thứ ba là một câu chuyện phiêu lưu khác hẳn về quá khứ của Shinobu. Nhưng với mình, hai arc đầu là phần đáng nhớ nhất, và có lẽ là một trong những phần hay nhất của cả series.
+*Owarimonogatari* phần một gồm ba arc: *Ougi Formula*, *Sodachi Lost*, và *Shinobu Mail*. Arc thứ ba là một câu chuyện phiêu lưu khác hẳn về quá khứ của Shinobu. Nhưng với mình, hai arc đầu là phần đáng nhớ nhất, và có lẽ là một trong những phần hay nhất của cả series.
 
 Một arc chỉ có hai người và một căn phòng. Một cô gái mỉm cười trong bóng tối, nói rằng mình không biết gì cả. Và một chàng trai buộc phải nhớ lại ngày anh đã im lặng trước một bất công. Mình nghĩ ai cũng có một ngày như vậy trong quá khứ. Và *Owarimonogatari* là lời nhắc rằng những ngày ấy không biến mất chỉ vì ta đã quên chúng.
 

@@ -1,7 +1,7 @@
 ---
 title: "Overlord II | オーバーロード II | Khi Phản Diện Là Nhân Vật Chính"
 description: "Phân tích — Kugane Maruyama, Naoyuki Itō, Madhouse, 2018"
-tags: ["Review", "Isekai"]
+tags: ["Analysis", "Isekai"]
 related_media: ["anime:overlord-ii"]
 date: 2026-11-17
 ---
@@ -96,7 +96,7 @@ Một bài review tiếng Anh đặt ra câu hỏi mà mình nghĩ là câu hỏ
 
 ## Lời kết
 
-Chín điểm. *Overlord II* có những điểm yếu. CGI của những đội quân xác sống rất xấu. Arc người thằn lằn quá dài với nhiều người. Và một bài viết tiếng Việt khác chê rằng các trận chiến của Ainz thường quá dễ dàng: anh xuất hiện, dùng vài phép thuật hay vật phẩm cấp thế giới, và chiến thắng.
+*Overlord II* có những điểm yếu. CGI của những đội quân xác sống rất xấu. Arc người thằn lằn quá dài với nhiều người. Và một bài viết tiếng Việt khác chê rằng các trận chiến của Ainz thường quá dễ dàng: anh xuất hiện, dùng vài phép thuật hay vật phẩm cấp thế giới, và chiến thắng.
 
 Nhưng mình nghĩ mùa hai là mùa thú vị nhất của *Overlord*. Một mùa mà nhân vật chính xuất hiện ít, và chính vì thế làm ta hiểu anh ta rõ hơn. Ta nhìn Nazarick qua mắt những người thằn lằn, qua mắt Sebas, qua mắt những người dân vương đô. Và ta thấy điều mà Ainz không còn thấy: rằng anh không còn là một người chơi trong một trò chơi. Anh là một vị thần, trong một thế giới thật, với những con người thật. Và vị thần ấy không còn quan tâm.
 

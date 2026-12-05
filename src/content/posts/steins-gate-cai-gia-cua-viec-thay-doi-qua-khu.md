@@ -1,7 +1,7 @@
 ---
 title: "Steins;Gate | シュタインズ・ゲート | Cái Giá Của Việc Thay Đổi Quá Khứ"
 description: "Phân tích — White Fox, 5pb., Nitroplus, 2011"
-tags: ["Review", "Sci-Fi"]
+tags: ["Analysis", "Sci-Fi"]
 related_media: ["anime:steinsgate"]
 date: 2026-11-17
 ---
@@ -116,7 +116,7 @@ Mình nghĩ đó là cái kết đẹp nhất có thể cho *Steins;Gate*. Khôn
 
 ## Lời kết
 
-Chín điểm. *Steins;Gate* không hoàn hảo. Mười tập đầu quá chậm. Một số câu đùa về văn hóa otaku đã cũ. Và không ít người đã chơi bản visual novel gốc cho rằng anime phải cắt bớt nhiều thứ, đặc biệt ở chiều sâu của Kurisu.
+*Steins;Gate* không hoàn hảo. Mười tập đầu quá chậm. Một số câu đùa về văn hóa otaku đã cũ. Và không ít người đã chơi bản visual novel gốc cho rằng anime phải cắt bớt nhiều thứ, đặc biệt ở chiều sâu của Kurisu.
 
 Nhưng mình nghĩ không có bộ anime du hành thời gian nào khác hiểu rõ đến vậy cái giá của việc thay đổi quá khứ. Không phải cái giá vật lý, những nghịch lý, những dòng thế giới. Mà cái giá tâm lý: việc sống lại cùng một nỗi đau hàng chục lần, việc lấy đi điều ước của những người mình yêu, việc là người duy nhất nhớ.
 

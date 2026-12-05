@@ -1,7 +1,7 @@
 ---
 title: "Mushi-shi | 蟲師 | Ánh Sáng, Nước Và Những Sinh Vật Không Ai Nhìn Thấy"
 description: "Phân tích — Hiroshi Nagahama, Yuki Urushibara, Artland"
-tags: ["Review", "Iyashikei"]
+tags: ["Analysis", "Iyashikei"]
 related_media: ["anime:mushi-shi", "anime:mushi-shi-the-next-chapter-drops-of-bells", "anime:mushi-shi-the-shadow-that-devours-the-sun", "anime:mushi-shi-path-of-thorns", "anime:mushi-shi-next-passage-part-1", "anime:mushi-shi-next-passage-part-2"]
 date: 2026-11-17
 ---
@@ -81,8 +81,6 @@ Một bài review trên báo sinh viên The Flame của trường UNIS Hà Nội
 Nhiều người nói *Mushi-shi* chậm, dễ buồn ngủ, và không dành cho tất cả mọi người. Đúng vậy. Nó không dành cho những đêm muốn xem một mạch mười tập. Nó dành cho những buổi tối yên tĩnh, mỗi tối một tập, như đọc một cuốn truyện ngắn trước khi ngủ.
 
 ## Lời kết
-
-Mười điểm cho cả series, kể cả *Next Passage*, các tập đặc biệt, và bộ phim *Drops of Bells* cuối cùng.
 
 Có những bộ anime xem xong muốn kể ngay cho người khác. *Mushi-shi* thì xem xong chỉ muốn ngồi yên một lúc, nghe tiếng mưa bên ngoài, và nghĩ về những thứ đang sống mà mình không nhìn thấy. Trong một thế giới nơi mọi câu chuyện đều cần một kẻ thù, *Mushi-shi* nhắc rằng có những nỗi buồn không ai có lỗi, có những mất mát không thể tránh, và cách duy nhất để sống cùng chúng là học cách chấp nhận.
 

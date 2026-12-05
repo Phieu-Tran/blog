@@ -1,7 +1,7 @@
 ---
 title: "The Prestige | Ảo Thuật Gia Đấu Trí | Bạn Có Đang Nhìn Kỹ Không?"
 description: "Phân tích — Christopher Nolan, Christopher Priest, 2006"
-tags: ["Review", "Mystery", "Drama"]
+tags: ["Analysis", "Mystery", "Drama"]
 related_media: ["films:the-prestige"]
 date: 2026-11-17
 ---
@@ -112,7 +112,7 @@ Một nhà phê bình tiếng Anh thấy bộ phim không hoàn hảo, rằng c�
 
 ## Lời kết
 
-Chín điểm. *The Prestige* là bộ phim của Nolan mà mình nghĩ hay hơn sau mỗi lần xem lại. Lần đầu, nó là một câu đố. Lần thứ hai, khi đã biết bí mật, nó trở thành một bi kịch: về hai người đàn ông đã cho đi cả cuộc đời để được đứng trên sân khấu thêm một lần, và về những người phụ nữ đã chết vì họ.
+*The Prestige* là bộ phim của Nolan mà mình nghĩ hay hơn sau mỗi lần xem lại. Lần đầu, nó là một câu đố. Lần thứ hai, khi đã biết bí mật, nó trở thành một bi kịch: về hai người đàn ông đã cho đi cả cuộc đời để được đứng trên sân khấu thêm một lần, và về những người phụ nữ đã chết vì họ.
 
 Mình không tìm được bài phân tích tiếng Việt đáng tin cậy nào về bộ phim, nên phần nguồn bên dưới chỉ có tiếng Anh. Nếu bạn biết một bài hay, hãy gợi ý cho mình.
 

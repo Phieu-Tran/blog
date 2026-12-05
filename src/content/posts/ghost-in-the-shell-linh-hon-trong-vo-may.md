@@ -1,7 +1,7 @@
 ---
 title: "Ghost in the Shell | 攻殻機動隊 | Người Phụ Nữ Lặn Xuống Đáy Biển Để Tìm Chính Mình"
 description: "Phân tích — Mamoru Oshii, Production I.G, 1995"
-tags: ["Review", "Cyberpunk", "Philosophy"]
+tags: ["Analysis", "Cyberpunk", "Philosophy"]
 related_media: ["anime:ghost-in-the-shell"]
 date: 2026-11-17
 ---
@@ -104,7 +104,7 @@ Và còn một bản làm lại bằng người thật năm 2017, với Scarlett
 
 ## Lời kết
 
-Mười điểm. *Ghost in the Shell* chỉ dài 82 phút. Nhưng trong 82 phút ấy, nó đặt ra những câu hỏi mà ba mươi năm sau, khi trí tuệ nhân tạo đã trở thành một phần của đời sống hằng ngày, khi người ta bắt đầu thực sự hỏi liệu một chương trình máy tính có ý thức hay không, vẫn chưa ai trả lời được.
+*Ghost in the Shell* chỉ dài 82 phút. Nhưng trong 82 phút ấy, nó đặt ra những câu hỏi mà ba mươi năm sau, khi trí tuệ nhân tạo đã trở thành một phần của đời sống hằng ngày, khi người ta bắt đầu thực sự hỏi liệu một chương trình máy tính có ý thức hay không, vẫn chưa ai trả lời được.
 
 Và mình nghĩ đó là thước đo của một tác phẩm khoa học viễn tưởng vĩ đại: không phải nó đoán đúng tương lai, mà là khi tương lai đến, những câu hỏi của nó vẫn còn nguyên giá trị.
 

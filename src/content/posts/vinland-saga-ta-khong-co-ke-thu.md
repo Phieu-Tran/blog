@@ -1,7 +1,7 @@
 ---
 title: "Vinland Saga | ヴィンランド・サガ | Ta Không Có Kẻ Thù"
 description: "Phân tích — Makoto Yukimura, Wit Studio (2019), MAPPA (2023)"
-tags: ["Review", "Historical"]
+tags: ["Analysis", "Historical"]
 related_media: ["anime:vinland-saga"]
 date: 2026-11-17
 ---
@@ -102,7 +102,7 @@ Nhân vật Thorfinn được dựa khá lỏng trên **Thorfinn Karlsefni**, m�
 
 ## Lời kết
 
-Chín điểm. *Vinland Saga* có lẽ là một trong những bộ anime có sự chuyển mình táo bạo nhất mình từng xem. Mùa một là một sử thi Viking máu lửa với những trận chiến đẹp đến nghẹt thở của Wit Studio. Mùa hai là một bộ phim chậm rãi, nội tâm, về đất đai và sự chuộc lỗi, của MAPPA. Nhiều người yêu mùa một và bỏ mùa hai. Nhiều người khác chỉ hiểu mùa một sau khi xem mùa hai.
+*Vinland Saga* có lẽ là một trong những bộ anime có sự chuyển mình táo bạo nhất mình từng xem. Mùa một là một sử thi Viking máu lửa với những trận chiến đẹp đến nghẹt thở của Wit Studio. Mùa hai là một bộ phim chậm rãi, nội tâm, về đất đai và sự chuộc lỗi, của MAPPA. Nhiều người yêu mùa một và bỏ mùa hai. Nhiều người khác chỉ hiểu mùa một sau khi xem mùa hai.
 
 Mình nghĩ cả hai mùa cần nhau. Không có mười năm Thorfinn sống như một con thú, sẽ không có ý nghĩa gì khi anh đứng yên chịu một trăm cú đấm. Không có Askeladd, sẽ không có câu hỏi về việc một chiến binh thực thụ là gì.
 

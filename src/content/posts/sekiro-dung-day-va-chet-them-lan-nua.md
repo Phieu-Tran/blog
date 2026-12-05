@@ -1,7 +1,7 @@
 ---
 title: "Sekiro: Shadows Die Twice | 隻狼 | Con Sói Một Tay Và Cái Giá Của Sự Bất Tử"
 description: "Phân tích — Hidetaka Miyazaki, FromSoftware, 2019"
-tags: ["Game", "Review", "Action"]
+tags: ["Game", "Analysis", "Action"]
 related_media: ["games:sekiro-shadows-die-twice"]
 date: 2026-11-17
 ---
@@ -96,7 +96,7 @@ Mình thích việc *Sekiro* không có một cái kết "đúng". Mỗi cái l�
 
 ## Lời kết
 
-Mười điểm. *Sekiro* không phải game mà mình khuyên ai cũng chơi. Nó khó, đôi khi khó một cách tàn nhẫn, và không phải ai cũng có thời gian hay kiên nhẫn để chết hàng trăm lần trước một boss. Bài trên trang 25 Years Later gọi nó là một trò chơi xuất sắc nhưng không dành cho tất cả mọi người, và mình đồng ý.
+*Sekiro* không phải game mà mình khuyên ai cũng chơi. Nó khó, đôi khi khó một cách tàn nhẫn, và không phải ai cũng có thời gian hay kiên nhẫn để chết hàng trăm lần trước một boss. Bài trên trang 25 Years Later gọi nó là một trò chơi xuất sắc nhưng không dành cho tất cả mọi người, và mình đồng ý.
 
 Nhưng nếu chơi, hãy chơi đến Isshin. Vì ở đó, sau hàng trăm lần thấy chữ 死 hiện lên, bạn sẽ hiểu điều mà *Sekiro* muốn nói: rằng cái chết không phải kẻ thù. Kẻ thù là sự do dự. Và rằng có những thứ còn đáng sợ hơn cái chết, như việc sống mãi mãi trong khi những người xung quanh mục rữa vì mình.
 

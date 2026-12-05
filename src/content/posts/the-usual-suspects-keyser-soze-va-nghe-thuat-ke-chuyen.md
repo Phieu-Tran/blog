@@ -1,7 +1,7 @@
 ---
 title: "The Usual Suspects | Kẻ Chủ Mưu | Lời Nói Là Thứ Vũ Khí Đáng Sợ Nhất"
 description: "Phân tích — Bryan Singer, Christopher McQuarrie, 1995"
-tags: ["Review", "Crime", "Explained"]
+tags: ["Analysis", "Crime", "Explained"]
 related_media: ["films:the-usual-suspects"]
 date: 2026-11-17
 ---
@@ -88,7 +88,7 @@ Nhưng Viện Hàn lâm thì nghĩ khác. Kịch bản của Christopher McQuarr
 
 ## Lời kết
 
-Mình chấm mười điểm, và lý do không nằm ở cú twist. Twist chỉ hoạt động một lần. Mình chấm mười vì *The Usual Suspects* là một trong số rất ít bộ phim **được viết để xem lại**: lần đầu, nó là một phim tội phạm hấp dẫn; lần hai, nó là một bài học về cách người kể chuyện dẫn dắt người nghe; lần ba, ta bắt đầu thấy chính mình trong ánh mắt của Kujan, người đã tin vì muốn tin.
+Giá trị của bộ phim không nằm ở cú twist. Twist chỉ hoạt động một lần. *The Usual Suspects* đáng nhớ vì nó là một trong số rất ít bộ phim **được viết để xem lại**: lần đầu, nó là một phim tội phạm hấp dẫn; lần hai, nó là một bài học về cách người kể chuyện dẫn dắt người nghe; lần ba, ta bắt đầu thấy chính mình trong ánh mắt của Kujan, người đã tin vì muốn tin.
 
 Và nếu có một điều mình mang theo sau khi xem bộ phim này, thì đó là: lần tới khi ai đó kể cho mình một câu chuyện quá hay, có lẽ nên nhìn lên bức tường phía sau họ một chút.
 

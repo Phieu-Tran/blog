@@ -1,7 +1,7 @@
 ---
 title: "Requiem for a Dream | Lời Nguyện Cầu Cho Một Giấc Mơ | Ba Mùa, Không Có Mùa Xuân"
 description: "Phân tích — Darren Aronofsky, Hubert Selby Jr., 2000"
-tags: ["Review", "Drama", "Psychological"]
+tags: ["Analysis", "Drama", "Psychological"]
 related_media: ["films:li-nguyn-cu-cho-mt-gic-m"]
 date: 2026-11-17
 ---
@@ -88,7 +88,7 @@ Và trong khoảnh khắc cuối cùng, Sara mơ. Bà mơ mình đang ở trên 
 
 ## Một bộ phim không ai muốn xem lại
 
-Một bài trên Tinh Tế gọi *Requiem for a Dream* là một bộ phim đầy ám ảnh, tuyệt vời, nhưng không phải ai cũng muốn xem lại lần thứ hai. Một bài khác trên Chi Blog nhận xét rằng phim tương đối khó xem và khó hiểu với nhiều người. Mình đồng ý với cả hai. Đây là bộ phim mà mình chấm chín điểm, và không chắc mình sẽ xem lại.
+Một bài trên Tinh Tế gọi *Requiem for a Dream* là một bộ phim đầy ám ảnh, tuyệt vời, nhưng không phải ai cũng muốn xem lại lần thứ hai. Một bài khác trên Chi Blog nhận xét rằng phim tương đối khó xem và khó hiểu với nhiều người. Cả hai đều đúng, và có lẽ đó là dấu hiệu bộ phim đã làm được điều nó muốn: nó không được làm ra để thưởng thức, mà để không thể quên.
 
 Khi ra mắt, bộ phim bị Hiệp hội Điện ảnh Mỹ xếp hạng NC-17, mức cấm cao nhất, khiến nhiều rạp không dám chiếu. Hãng phát hành chọn ra mắt nó không có xếp hạng. Doanh thu khiêm tốn. Nhưng theo thời gian, nó trở thành một trong những bộ phim về chứng nghiện được nhắc đến nhiều nhất, và được nhiều tổ chức giáo dục dùng để cảnh báo về ma túy.
 
@@ -98,7 +98,7 @@ Và Empire, trong bài review của mình, thì chê bộ phim có phần giáo 
 
 ## Lời kết
 
-Chín điểm. *Requiem for a Dream* là một bộ phim mà mình nghĩ ai cũng nên xem một lần, và có lẽ chỉ một lần. Không phải vì nó là một bài học về ma túy. Mà vì nó là một trong những bức chân dung trung thực nhất về sự cô đơn trong xã hội hiện đại, và về những thứ mà con người sẵn sàng làm để thoát khỏi nó.
+*Requiem for a Dream* là một bộ phim mà mình nghĩ ai cũng nên xem một lần, và có lẽ chỉ một lần. Không phải vì nó là một bài học về ma túy. Mà vì nó là một trong những bức chân dung trung thực nhất về sự cô đơn trong xã hội hiện đại, và về những thứ mà con người sẵn sàng làm để thoát khỏi nó.
 
 Lần tới khi bạn nghe thấy giai điệu đàn dây ấy trong một đoạn trailer nào đó, hãy nhớ đến một bà già trong chiếc váy đỏ, mơ được lên truyền hình.
 

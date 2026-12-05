@@ -1,7 +1,7 @@
 ---
 title: "Love Letter | ラブレター Thư Tình | Bạn Có Khỏe Không? Tôi Vẫn Khỏe."
 description: "Phân tích — Shunji Iwai, 1995"
-tags: ["Review", "Romance", "Japanese"]
+tags: ["Analysis", "Romance", "Japanese"]
 related_media: ["films:love-letter"]
 date: 2026-11-17
 ---
@@ -104,7 +104,7 @@ Và giờ thì ta hiểu một điều nữa. Hiroko, người phụ nữ có c�
 
 ## Lời kết
 
-Chín điểm. *Love Letter* là phim điện ảnh đầu tay của Shunji Iwai, và nó trở thành một hiện tượng ở châu Á. Theo Wikipedia, ở Hàn Quốc, bộ phim lan truyền qua những bản sao lậu trước cả khi được chiếu rạp chính thức. Câu "O genki desu ka?" trở thành một câu nói mà nhiều thế hệ khán giả ở châu Á đều nhận ra. Một tiểu thuyết chuyển thể từ bộ phim cũng đã được dịch sang tiếng Việt với tên *Thư tình*.
+*Love Letter* là phim điện ảnh đầu tay của Shunji Iwai, và nó trở thành một hiện tượng ở châu Á. Theo Wikipedia, ở Hàn Quốc, bộ phim lan truyền qua những bản sao lậu trước cả khi được chiếu rạp chính thức. Câu "O genki desu ka?" trở thành một câu nói mà nhiều thế hệ khán giả ở châu Á đều nhận ra. Một tiểu thuyết chuyển thể từ bộ phim cũng đã được dịch sang tiếng Việt với tên *Thư tình*.
 
 Bài trên Kilala mô tả bộ phim gợi cảm giác bồi hồi về một nỗi tiếc nuối không thể bù đắp, nhưng kết thúc lại mở ra một sự mở lòng mới. Mình nghĩ đó chính xác là điều làm *Love Letter* đặc biệt. Nó không phải câu chuyện về một tình yêu được đáp lại. Nó là câu chuyện về những tình yêu đến quá muộn, những lời không bao giờ được nói, những người đã đi xa trước khi ta kịp hiểu họ. Và về việc, dù vậy, ta vẫn có thể đứng trên tuyết, hét lên về phía núi, và nói rằng ta vẫn khỏe.
 

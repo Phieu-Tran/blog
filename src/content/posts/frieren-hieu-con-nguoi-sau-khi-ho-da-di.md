@@ -1,7 +1,7 @@
 ---
 title: "Frieren | 葬送のフリーレン Pháp Sư Tiễn Táng | Hiểu Một Con Người Sau Khi Họ Đã Đi"
 description: "Phân tích — Keiichiro Saito, Madhouse, 2023"
-tags: ["Review", "Fantasy"]
+tags: ["Analysis", "Fantasy"]
 related_media: ["anime:frieren"]
 date: 2026-11-17
 ---
@@ -92,7 +92,7 @@ Và khi Frieren đối mặt với Aura, một tướng ma tộc kiêu ngạo d�
 
 ## Lời kết
 
-Chín điểm. *Frieren* là bộ anime đã lật đổ *Fullmetal Alchemist: Brotherhood* khỏi vị trí số một trên MyAnimeList, sau hơn mười năm Brotherhood giữ ngôi đầu. Trong danh sách của mình, Brotherhood vẫn là mười điểm. Nhưng mình hiểu vì sao *Frieren* leo được lên đó.
+*Frieren* là bộ anime đã lật đổ *Fullmetal Alchemist: Brotherhood* khỏi vị trí số một trên MyAnimeList, sau hơn mười năm Brotherhood giữ ngôi đầu. Hai bộ phim đứng ở hai cực của cùng một đề tài: Brotherhood kể về những người trả giá để lấy lại thứ đã mất, Frieren kể về một người học cách sống với thứ đã mất mà không đòi lại.
 
 Madhouse làm những trận chiến, khi có, đẹp đến kinh ngạc, đặc biệt ở arc thi tuyển pháp sư hạng nhất. Nhạc của Evan Call nghe như đang đi bộ qua một cánh đồng lúc chiều muộn. Nhưng mình nghĩ thứ thật sự làm nên *Frieren* là sự kiên nhẫn của nó. Nó không vội. Nó để ta ngồi với Frieren bên đống lửa, nhìn cô làm những câu thần chú vô dụng: thần chú làm sạch gỉ trên tượng, thần chú làm hoa nở cả một cánh đồng.
 

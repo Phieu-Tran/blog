@@ -1,7 +1,7 @@
 ---
 title: "Made in Abyss | メイドインアビス | Lời Nguyền Của Sự Tò Mò"
 description: "Phân tích — Akihito Tsukushi, Masayuki Kojima, Kinema Citrus, 2017"
-tags: ["Review", "Adventure"]
+tags: ["Analysis", "Adventure"]
 related_media: ["anime:made-in-abyss", "anime:made-in-abyss-dawn-of-the-deep-soul"]
 date: 2026-11-17
 ---
@@ -124,7 +124,7 @@ Và mình nghĩ đó là cảm giác mà *Made in Abyss* muốn ta có về Abys
 
 ## Lời kết
 
-Chín điểm cho cả mùa một lẫn Dawn of the Deep Soul. *Made in Abyss* không dành cho tất cả mọi người. Nó có những cảnh bạo lực với trẻ em mà nhiều người sẽ không chịu nổi, và có những cảnh mà mình nghĩ đã đi quá xa. Nhưng mình nghĩ nó là một trong những bộ anime phiêu lưu độc đáo nhất từng được làm. Nó lấy thể loại phiêu lưu, thứ thường được dùng để kể về lòng dũng cảm và sự khám phá, và hỏi: cái giá của sự khám phá là gì?
+*Made in Abyss* không dành cho tất cả mọi người. Nó có những cảnh bạo lực với trẻ em mà nhiều người sẽ không chịu nổi, và có những cảnh mà mình nghĩ đã đi quá xa. Nhưng mình nghĩ nó là một trong những bộ anime phiêu lưu độc đáo nhất từng được làm. Nó lấy thể loại phiêu lưu, thứ thường được dùng để kể về lòng dũng cảm và sự khám phá, và hỏi: cái giá của sự khám phá là gì?
 
 Khi Anime News Network phỏng vấn đạo diễn và biên kịch về mùa hai, tiêu đề bài viết gói gọn bằng hai chữ: "nỗi kinh hoàng" và "kỳ quan". Mình nghĩ đó là cách đọc cả bộ: *Made in Abyss* đẹp đến mức bạn muốn đi tiếp, và tàn nhẫn đến mức bạn hối hận vì đã đi.
 

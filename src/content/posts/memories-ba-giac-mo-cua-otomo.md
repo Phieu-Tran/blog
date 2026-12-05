@@ -1,7 +1,7 @@
 ---
 title: "Memories | メモリーズ | Ba Giấc Mơ Của Otomo"
 description: "Phân tích — Katsuhiro Otomo, Koji Morimoto, Tensai Okamura, Satoshi Kon, 1995"
-tags: ["Review", "Sci-Fi"]
+tags: ["Analysis", "Sci-Fi"]
 related_media: ["anime:memories"]
 date: 2026-11-17
 ---
@@ -100,7 +100,7 @@ Và cậu bé, ở cuối ngày, nằm trên giường, nói với bố rằng c
 
 ## Lời kết
 
-Chín điểm cho cả tuyển tập. Nếu xếp hạng, mình đặt Magnetic Rose lên đầu, một trong những phim ngắn anime hay nhất từng làm. Stink Bomb ở giữa, buồn cười và đáng sợ. Cannon Fodder ở cuối, một bài tập kỹ thuật xuất sắc mà mình ngưỡng mộ nhiều hơn là yêu.
+Ba phim ngắn đi theo ba hướng khác nhau. Magnetic Rose, một trong những phim ngắn anime đẹp nhất từng làm, là ký ức như một cái bẫy. Stink Bomb, buồn cười và đáng sợ, là bộ máy quan liêu như một tai họa. Cannon Fodder, một bài tập kỹ thuật xuất sắc đáng ngưỡng mộ hơn là để yêu, là một xã hội sống chỉ để bắn đi.
 
 Nhưng mình nghĩ *Memories* cần được xem như một tổng thể. Ba phim, ba cách nhìn về ký ức. Một người phụ nữ sống trong ký ức để không phải đối mặt với mất mát. Một đất nước sống với ký ức về những vũ khí do chính mình tạo ra. Một thành phố sống mà không còn ký ức về lý do mình chiến đấu.
 

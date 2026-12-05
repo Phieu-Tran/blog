@@ -1,7 +1,7 @@
 ---
 title: "The Godfather | Bố Già | Cánh Cửa Đóng Lại Trước Mặt Kay"
 description: "Phân tích — Francis Ford Coppola, Mario Puzo, 1972"
-tags: ["Review", "Crime", "Drama"]
+tags: ["Analysis", "Crime", "Drama"]
 related_media: ["films:the-godfather"]
 date: 2026-11-17
 ---
@@ -106,7 +106,7 @@ Mình nghĩ đó là một trong những cái kết hay nhất lịch sử đi�
 
 ## Lời kết
 
-Chín điểm. Một bài review trên YBOX đặt tiêu đề rằng gia đình luôn là điều quan trọng nhất. Một bài trên Elle Man nói về những giá trị nhân văn gia đình. Mình hiểu những cách đọc ấy. Nhưng mình nghĩ *The Godfather* là một bộ phim về cái giá của gia đình. Về việc lòng trung thành với gia đình có thể biến một người tốt thành một con quái vật, từng bước một, mỗi bước đều có lý do chính đáng.
+Một bài review trên YBOX đặt tiêu đề rằng gia đình luôn là điều quan trọng nhất. Một bài trên Elle Man nói về những giá trị nhân văn gia đình. Mình hiểu những cách đọc ấy. Nhưng mình nghĩ *The Godfather* là một bộ phim về cái giá của gia đình. Về việc lòng trung thành với gia đình có thể biến một người tốt thành một con quái vật, từng bước một, mỗi bước đều có lý do chính đáng.
 
 *The Godfather* thắng ba giải Oscar, trong đó có Phim hay nhất. Marlon Brando thắng Nam chính, và từ chối nhận giải, gửi một nhà hoạt động người Mỹ bản địa lên sân khấu thay mình để phản đối cách Hollywood đối xử với người bản địa. Năm mươi năm sau, bộ phim vẫn thường xuyên được xếp vào những bộ phim vĩ đại nhất từng được làm.
 

@@ -1,7 +1,7 @@
 ---
 title: "Perfect Blue | パーフェクトブルー | Màu Xanh Ảo Giác Và Những Tấm Gương Không Chịu Nói Thật"
 description: "Phân tích — Satoshi Kon, Madhouse, 1997"
-tags: ["Review", "Psychological", "Satoshi Kon"]
+tags: ["Analysis", "Psychological", "Satoshi Kon"]
 related_media: ["anime:perfect-blue"]
 date: 2026-11-17
 ---
@@ -86,7 +86,7 @@ Lần đầu nghe, câu ấy đáng sợ, kiểu "khoan, cô ấy có thật kh�
 
 *Perfect Blue* là phim đầu tay của Satoshi Kon, và trong 81 phút, ông đã đặt ra gần như toàn bộ những câu hỏi mà ông sẽ theo đuổi suốt quãng đời làm phim ngắn ngủi của mình: ranh giới giữa ký ức và hiện thực trong *Millennium Actress*, giữa giấc mơ và thế giới thật trong *Paprika*, giữa con người và hình ảnh mà người khác gán cho họ trong *Paranoia Agent*. Ông mất năm 2010, ở tuổi 46, để lại bốn bộ phim điện ảnh và một bộ phim truyền hình. Mỗi tác phẩm đều như một tấm gương khác nhau soi vào cùng một câu hỏi.
 
-Mười điểm. Không phải vì nó dễ chịu. Nó khó chịu từ đầu đến cuối, và nhiều cảnh mình không muốn xem lại. Mà vì đây là một trong số rất ít bộ phim thay đổi cách mình nhìn một thứ ngoài đời: sau *Perfect Blue*, mình không còn nhìn những gương mặt rạng rỡ trên sân khấu, hay những trang cá nhân hoàn hảo trên mạng, theo cách cũ được nữa.
+Không phải vì nó dễ chịu. Nó khó chịu từ đầu đến cuối, và nhiều cảnh mình không muốn xem lại. Mà vì đây là một trong số rất ít bộ phim thay đổi cách mình nhìn một thứ ngoài đời: sau *Perfect Blue*, mình không còn nhìn những gương mặt rạng rỡ trên sân khấu, hay những trang cá nhân hoàn hảo trên mạng, theo cách cũ được nữa.
 
 ---
 

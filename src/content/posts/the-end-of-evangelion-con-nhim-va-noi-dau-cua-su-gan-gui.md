@@ -1,7 +1,7 @@
 ---
 title: "The End of Evangelion | 新世紀エヴァンゲリオン劇場版 | Con Nhím Chọn Bị Đau"
 description: "Phân tích — Hideaki Anno, Gainax, 1997"
-tags: ["Review", "Psychological", "Evangelion"]
+tags: ["Analysis", "Psychological", "Evangelion"]
 related_media: ["anime:neon-genesis-evangelion-the-end-of-evangelion", "anime:neon-genesis-evangelion-death-rebirth"]
 date: 2026-11-17
 ---
@@ -98,7 +98,7 @@ Và đó chính là thứ Shinji đã chọn. Một thế giới mà người kh
 
 ## Lời kết
 
-Mười điểm. Không phải vì nó dễ xem. *The End of Evangelion* là một bộ phim tàn nhẫn, có những cảnh mình không muốn xem lại, và một cái kết mà đến giờ mình vẫn không chắc mình hiểu hết.
+Không phải vì nó dễ xem. *The End of Evangelion* là một bộ phim tàn nhẫn, có những cảnh mình không muốn xem lại, và một cái kết mà đến giờ mình vẫn không chắc mình hiểu hết.
 
 Nhưng nó là một trong số rất ít tác phẩm nghệ thuật dám nói một điều mà mình nghĩ là thật sâu sắc: rằng cách thoát khỏi nỗi đau của sự cô đơn không phải là xóa bỏ ranh giới giữa mình và người khác. Mà là chấp nhận rằng ranh giới ấy sẽ luôn ở đó, và vẫn chọn bước lại gần.
 

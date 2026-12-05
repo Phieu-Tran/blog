@@ -1,7 +1,7 @@
 ---
 title: "Princess Mononoke | もののけ姫 Công Chúa Mononoke | Nhìn Bằng Đôi Mắt Không Bị Hận Thù Che Mờ"
 description: "Phân tích — Hayao Miyazaki, Studio Ghibli, 1997"
-tags: ["Review", "Ghibli", "Fantasy"]
+tags: ["Analysis", "Ghibli", "Fantasy"]
 related_media: ["anime:princess-mononoke"]
 date: 2026-11-17
 ---
@@ -106,7 +106,7 @@ Miramax không cắt. Nhà văn Neil Gaiman được mời viết lời thoại 
 
 ## Lời kết
 
-Chín điểm. *Princess Mononoke* là phim có doanh thu cao nhất lịch sử Nhật Bản khi ra mắt năm 1997, cho đến khi bị *Titanic* vượt qua vài tháng sau. Nó là bộ phim đen tối nhất, bạo lực nhất, tham vọng nhất mà Miyazaki từng làm.
+*Princess Mononoke* là phim có doanh thu cao nhất lịch sử Nhật Bản khi ra mắt năm 1997, cho đến khi bị *Titanic* vượt qua vài tháng sau. Nó là bộ phim đen tối nhất, bạo lực nhất, tham vọng nhất mà Miyazaki từng làm.
 
 Và gần ba mươi năm sau, trong một thế giới mà con người vẫn đang chặt phá những khu rừng cuối cùng, vẫn đang chia phe, vẫn đang căm ghét nhau vì những câu chuyện đơn giản về ai đúng, ai sai, mình nghĩ câu trả lời của Ashitaka vẫn là thứ ta cần nghe nhất.
 

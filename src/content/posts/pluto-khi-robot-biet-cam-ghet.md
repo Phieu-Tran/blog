@@ -1,7 +1,7 @@
 ---
 title: "Pluto | プルートウ | Khi Robot Biết Căm Ghét"
 description: "Phân tích — Osamu Tezuka, Naoki Urasawa, Studio M2, 2023"
-tags: ["Review", "Sci-Fi"]
+tags: ["Analysis", "Sci-Fi"]
 related_media: ["anime:pluto"]
 date: 2026-11-17
 ---
@@ -94,7 +94,7 @@ Atom và Gesicht là hai mặt của cùng một câu hỏi. Gesicht là một r
 
 ## Lời kết
 
-Chín điểm. Trừ một điểm vì nửa sau dồn dập hơn và cái kết hơi vội so với nhịp chậm rãi của những tập đầu, điều mà vài bài review tiếng Anh cũng nhận xét. Nhưng *Pluto* là một trong những bộ anime khoa học viễn tưởng hay nhất mình từng xem. /Film gọi nó là *"Astro Boy gặp Watchmen"*, và mình nghĩ đó là một cách mô tả chính xác: lấy những nhân vật của một câu chuyện siêu anh hùng thiếu nhi, đặt vào một thế giới trưởng thành, u tối, và hỏi những câu hỏi mà câu chuyện gốc không dám hỏi.
+Nửa sau của *Pluto* dồn dập hơn và cái kết hơi vội so với nhịp chậm rãi của những tập đầu, điều mà vài bài review tiếng Anh cũng nhận xét. Nhưng nhịp chậm ấy mới là nơi bộ phim nói được điều quan trọng nhất của nó. /Film gọi nó là *"Astro Boy gặp Watchmen"*, và mình nghĩ đó là một cách mô tả chính xác: lấy những nhân vật của một câu chuyện siêu anh hùng thiếu nhi, đặt vào một thế giới trưởng thành, u tối, và hỏi những câu hỏi mà câu chuyện gốc không dám hỏi.
 
 Studio M2 trung thành với manga đến từng khung hình, giữ cả nhịp chậm của Urasawa, điều mà nhiều anime chuyển thể khác không dám làm. Và tập North No. 2 thì nên xem, kể cả nếu bạn không định xem gì khác.
 

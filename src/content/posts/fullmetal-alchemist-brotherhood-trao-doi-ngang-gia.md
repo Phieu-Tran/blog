@@ -1,7 +1,7 @@
 ---
 title: "Fullmetal Alchemist: Brotherhood | 鋼の錬金術師 | Bài Học Không Có Nỗi Đau Thì Vô Nghĩa"
 description: "Phân tích — Yasuhiro Irie, Hiromu Arakawa, Bones, 2009"
-tags: ["Review", "Shounen", "Fantasy"]
+tags: ["Analysis", "Shounen", "Fantasy"]
 related_media: ["anime:fullmetal-alchemist-brotherhood", "anime:fullmetal-alchemist"]
 date: 2026-11-17
 ---
@@ -86,7 +86,7 @@ Hiromu Arakawa lớn lên trên một trang trại bò sữa ở Hokkaido, và b
 
 ## Lời kết
 
-Mười điểm cho *Brotherhood*. Tám điểm cho bản 2003. Bản 2003 hay, buồn, táo bạo, nhưng *Brotherhood* là câu chuyện trọn vẹn: sáu mươi tư tập không có một tập độn, một thế giới với chính trị, chiến tranh, tôn giáo, khoa học, một dàn nhân vật mà ai cũng có câu chuyện riêng, và một cái kết khép lại mọi thứ một cách đẹp đẽ đến mức hiếm có bộ anime nào sánh được.
+Bản 2003 hay, buồn, táo bạo, nhưng *Brotherhood* là câu chuyện trọn vẹn: sáu mươi tư tập không có một tập độn, một thế giới với chính trị, chiến tranh, tôn giáo, khoa học, một dàn nhân vật mà ai cũng có câu chuyện riêng, và một cái kết khép lại mọi thứ một cách đẹp đẽ đến mức hiếm có bộ anime nào sánh được.
 
 Mười mấy năm sau khi xem, mình vẫn nhớ một cô bé bốn tuổi nói "Anh ơi, chơi với em". Vẫn nhớ một người đàn ông nói trời đang mưa dưới bầu trời không có mây. Và vẫn nhớ một chàng trai trẻ đứng trước Chân Lý, mỉm cười, và đưa ra thứ quý giá nhất của mình để đổi lấy em trai.
 

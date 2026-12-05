@@ -1,7 +1,7 @@
 ---
 title: "Oregairu Zoku | やはり俺の青春ラブコメはまちがっている。続 | Một Thứ Gì Đó Thật"
 description: "Phân tích — Wataru Watari, Kei Oikawa, feel., 2015"
-tags: ["Review", "Romance"]
+tags: ["Analysis", "Romance"]
 related_media: ["anime:my-teen-romantic-comedy-snafu-too"]
 date: 2026-11-17
 ---
@@ -104,7 +104,7 @@ Mình nghĩ đó là một cái kết dũng cảm. Nhiều bộ anime học đư
 
 ## Lời kết
 
-Chín điểm. Có người không thích nét vẽ mới của studio feel. so với Brain's Base ở mùa một, và đúng là nhân vật trông khác hẳn. Có những bài review cho rằng tác giả đứng sau Hachiman nhiều quá, rằng ta được mời đồng ý với mọi quan sát của cậu mà ít khi thấy cậu bị thử thách.
+Có người không thích nét vẽ mới của studio feel. so với Brain's Base ở mùa một, và đúng là nhân vật trông khác hẳn. Có những bài review cho rằng tác giả đứng sau Hachiman nhiều quá, rằng ta được mời đồng ý với mọi quan sát của cậu mà ít khi thấy cậu bị thử thách.
 
 Nhưng mình nghĩ mùa hai là nơi *Oregairu* ngừng là một bộ hài học đường châm biếm, và trở thành một câu chuyện nghiêm túc về việc ba người trẻ học cách nói thật với nhau. Mà như Hachiman phát hiện, đó là yêu cầu khó nhất mà câu lạc bộ từng nhận. Khó hơn mọi lời tỏ tình giả, mọi cuộc bầu cử, mọi sự kiện Giáng sinh. Bởi vì người nhờ, lần này, là chính cậu.
 

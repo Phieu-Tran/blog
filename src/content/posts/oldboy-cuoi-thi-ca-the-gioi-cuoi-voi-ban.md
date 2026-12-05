@@ -1,7 +1,7 @@
 ---
 title: "Oldboy | 올드보이 | Cười Thì Cả Thế Giới Cười Cùng Bạn, Khóc Thì Bạn Khóc Một Mình"
 description: "Phân tích — Park Chan-wook, 2003"
-tags: ["Review", "Thriller", "Korean"]
+tags: ["Analysis", "Thriller", "Korean"]
 related_media: ["films:oldboy"]
 date: 2026-11-17
 ---
@@ -118,7 +118,7 @@ Mình nghĩ đó là một trong những cái kết mơ hồ hay nhất của đ
 
 ## Lời kết
 
-Chín điểm. *Oldboy* thắng giải Grand Prix tại Liên hoan phim Cannes năm 2004, với Quentin Tarantino làm chủ tịch ban giám khảo. Theo VnExpress, sau chiến thắng ấy, tên tuổi Choi Min-sik dần được công chúng quốc tế biết đến. Bộ phim cùng với nó mở đường cho làn sóng điện ảnh Hàn Quốc đến với thế giới, một con đường mà mười sáu năm sau dẫn đến chiến thắng Oscar của *Parasite*. Hollywood làm lại *Oldboy* năm 2013, và gần như không ai nhớ đến bản làm lại ấy.
+*Oldboy* thắng giải Grand Prix tại Liên hoan phim Cannes năm 2004, với Quentin Tarantino làm chủ tịch ban giám khảo. Theo VnExpress, sau chiến thắng ấy, tên tuổi Choi Min-sik dần được công chúng quốc tế biết đến. Bộ phim cùng với nó mở đường cho làn sóng điện ảnh Hàn Quốc đến với thế giới, một con đường mà mười sáu năm sau dẫn đến chiến thắng Oscar của *Parasite*. Hollywood làm lại *Oldboy* năm 2013, và gần như không ai nhớ đến bản làm lại ấy.
 
 *Oldboy* không phải bộ phim dễ xem. Nó tàn nhẫn, đau đớn, và cú twist của nó là một trong những thứ khó chịu nhất mà điện ảnh từng làm. Nhưng nó là một trong số ít phim báo thù dám đi đến tận cùng câu hỏi của chính mình. Và câu trả lời của nó vẫn ám ảnh mình: rằng những lời nói vô tình nhất có thể là những tội ác nặng nhất, và rằng báo thù, khi đã hoàn tất, chỉ để lại hai người đàn ông khóc một mình.
 

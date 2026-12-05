@@ -1,7 +1,7 @@
 ---
 title: "The Lord of the Rings: The Return of the King | Sự Trở Lại Của Nhà Vua | Người Làm Vườn Cõng Cả Trung Địa"
 description: "Phân tích — Peter Jackson, J.R.R. Tolkien, 2003"
-tags: ["Review", "Fantasy"]
+tags: ["Analysis", "Fantasy"]
 related_media: ["films:the-lord-of-the-rings-the-return-of-the-king"]
 date: 2026-11-17
 ---
@@ -106,7 +106,7 @@ Câu chuyện vĩ đại nhất của văn học giả tưởng thế kỷ 20 k�
 
 ## Lời kết
 
-Mười điểm. *The Return of the King* có những khuyết điểm mà người hâm mộ sách hay chỉ ra: đạo quân xác chết giải quyết trận Pelennor quá dễ, đoạn Saruman bị cắt khỏi bản chiếu rạp, những cái kết nối tiếp nhau. Mình thấy tất cả những điều đó đúng, và không cái nào quan trọng.
+*The Return of the King* có những khuyết điểm mà người hâm mộ sách hay chỉ ra: đạo quân xác chết giải quyết trận Pelennor quá dễ, đoạn Saruman bị cắt khỏi bản chiếu rạp, những cái kết nối tiếp nhau. Mình thấy tất cả những điều đó đúng, và không cái nào quan trọng.
 
 Vì sau hai mươi năm, thứ mình nhớ về bộ phim này không phải là những đạo quân. Mà là một hobbit hát trong lúc người khác phi ngựa đi chết. Một cô gái tháo mũ. Một người làm vườn quay lại leo cầu thang. Và một câu thoại giản dị đến mức gần như không phải câu thoại: *Chà, tôi về rồi.*
 

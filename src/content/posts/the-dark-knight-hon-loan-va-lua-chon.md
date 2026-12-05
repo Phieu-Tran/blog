@@ -1,7 +1,7 @@
 ---
 title: "The Dark Knight | Kỵ Sĩ Bóng Đêm | Thí Nghiệm Của Thằng Hề"
 description: "Phân tích — Christopher Nolan, 2008"
-tags: ["Review", "Crime", "Analysis"]
+tags: ["Analysis", "Crime", "Analysis"]
 related_media: ["films:the-dark-knight"]
 date: 2026-11-17
 ---
@@ -98,7 +98,7 @@ Phần sau, *The Dark Knight Rises*, sẽ phải trả giá cho đúng lời nó
 
 ## Lời kết
 
-Mười điểm. *The Dark Knight* là phim siêu anh hùng hay nhất mà mình từng xem, và nghĩ kỹ thì nó chẳng giống phim siêu anh hùng mấy. Nó giống một bộ phim tội phạm của Michael Mann, một vở bi kịch Hy Lạp về sự sa ngã của một người tốt, và một cuộc tranh luận triết học về bản chất con người, được khoác lên bộ áo choàng đen.
+*The Dark Knight* là phim siêu anh hùng hay nhất mà mình từng xem, và nghĩ kỹ thì nó chẳng giống phim siêu anh hùng mấy. Nó giống một bộ phim tội phạm của Michael Mann, một vở bi kịch Hy Lạp về sự sa ngã của một người tốt, và một cuộc tranh luận triết học về bản chất con người, được khoác lên bộ áo choàng đen.
 
 Và câu trả lời của nó cho cuộc tranh luận ấy không đơn giản. Joker đúng về Harvey Dent. Joker sai về những con người trên hai chiếc phà. Con người có thể sa ngã, và con người cũng có thể từ chối. Cả hai đều thật. Thứ quyết định không phải là bản chất, mà là lựa chọn, trong một khoảnh khắc, khi cầm kíp nổ trên tay.
 

@@ -1,7 +1,7 @@
 ---
 title: "Love, Death & Robots | Ba Lăng Kính Cho Một Thế Giới Đang Thay Đổi"
 description: "Phân tích — Tim Miller, David Fincher, Netflix"
-tags: ["Review", "Animation", "Sci-Fi"]
+tags: ["Analysis", "Animation", "Sci-Fi"]
 related_media: ["films:love-death-robots"]
 date: 2026-11-17
 ---
@@ -72,7 +72,7 @@ Cách Mielgo dựng tập phim cũng đáng nói. Máy quay rung lắc, lấy n�
 
 ## Lời kết
 
-Mười điểm cho cả series. Không phải vì mọi tập đều hay, mà vì những tập hay nhất của nó là những phim ngắn hay nhất mình từng xem, ở bất kỳ hình thức nào.
+Không phải tập nào cũng hay. Nhưng một tuyển tập được đo bằng những đỉnh cao của nó, và những tập hay nhất ở đây thuộc về những phim ngắn đáng nhớ nhất ở bất kỳ hình thức nào.
 
 Và nếu phải chọn một hình ảnh để nhớ về *Love, Death & Robots*, mình sẽ chọn một ô màu xanh nhỏ ở cuối một bức tranh khổng lồ. Thứ mà một cỗ máy biết suy nghĩ, sau khi đã đi khắp vũ trụ, chọn để quay về.
 

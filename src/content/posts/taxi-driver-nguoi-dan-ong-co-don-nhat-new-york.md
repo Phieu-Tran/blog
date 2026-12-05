@@ -1,7 +1,7 @@
 ---
 title: "Taxi Driver | Tài Xế Taxi | Kẻ Cô Đơn Của Chúa"
 description: "Phân tích — Martin Scorsese, Paul Schrader, 1976"
-tags: ["Review", "Drama", "Psychological"]
+tags: ["Analysis", "Drama", "Psychological"]
 related_media: ["films:taxi-driver"]
 date: 2026-11-17
 ---
@@ -94,7 +94,7 @@ Mình kể điều này không phải để nói rằng *Taxi Driver* có lỗi.
 
 ## Lời kết
 
-Chín điểm. *Taxi Driver* thắng giải Cành Cọ Vàng tại Cannes năm 1976. Đó là bộ phim cuối cùng mà nhà soạn nhạc huyền thoại Bernard Herrmann, người làm nhạc cho *Psycho* và *Vertigo* của Hitchcock, hoàn thành. Ông mất chỉ một ngày sau khi thu âm xong. Tiếng saxophone buồn của ông vang lên suốt bộ phim, như tiếng than của một thành phố về đêm.
+*Taxi Driver* thắng giải Cành Cọ Vàng tại Cannes năm 1976. Đó là bộ phim cuối cùng mà nhà soạn nhạc huyền thoại Bernard Herrmann, người làm nhạc cho *Psycho* và *Vertigo* của Hitchcock, hoàn thành. Ông mất chỉ một ngày sau khi thu âm xong. Tiếng saxophone buồn của ông vang lên suốt bộ phim, như tiếng than của một thành phố về đêm.
 
 Spiderum có cả một loạt bài về Travis Bickle, và một bài khác gọi bộ phim là câu chuyện về sự cô lập. Mình nghĩ đúng vậy. Gần năm mươi năm sau, trong một thế giới mà ta kết nối với nhau nhiều hơn bao giờ hết qua những màn hình, *Taxi Driver* vẫn là một lời nhắc rằng ta có thể ở giữa một thành phố tám triệu người, và vẫn chỉ nói chuyện với chính mình trong gương.
 

@@ -1,7 +1,7 @@
 ---
 title: "Persona 5 Royal | ペルソナ5 ザ・ロイヤル | Đánh Cắp Trái Tim"
 description: "Phân tích — Katsura Hashino, Shoji Meguro, Atlus, P Studio, 2019"
-tags: ["Review", "Game"]
+tags: ["Analysis", "Game"]
 related_media: ["games:persona-5-royal"]
 date: 2026-11-17
 ---
@@ -90,7 +90,7 @@ Slant Magazine coi Maruki là nhân vật mới quan trọng nhất, và nhận 
 
 ## Lời kết
 
-Chín điểm. *Persona 5 Royal* dài, có những đoạn chậm, có những phần cốt truyện mà mình nghĩ có thể cắt bớt. Một số nhân vật được viết hời hợt hơn những người khác. Và có những chi tiết trong cách game đối xử với một số nhân vật phụ mà đến nay vẫn gây tranh cãi.
+*Persona 5 Royal* dài, có những đoạn chậm, có những phần cốt truyện mà mình nghĩ có thể cắt bớt. Một số nhân vật được viết hời hợt hơn những người khác. Và có những chi tiết trong cách game đối xử với một số nhân vật phụ mà đến nay vẫn gây tranh cãi.
 
 Nhưng phong cách thì không ai sánh được. Và học kỳ thứ ba biến một trò chơi về việc đánh bại những kẻ xấu thành một trò chơi về việc lựa chọn giữa sự thật và hạnh phúc. Một câu hỏi mà mình nghĩ ai cũng có lúc phải trả lời.
 

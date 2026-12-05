@@ -1,7 +1,7 @@
 ---
 title: "The Butterfly Effect | Hiệu Ứng Cánh Bướm | Buông Tay Để Cứu Người Mình Yêu"
 description: "Phân tích — Eric Bress, J. Mackye Gruber, 2004"
-tags: ["Review", "Sci-Fi", "Thriller"]
+tags: ["Analysis", "Sci-Fi", "Thriller"]
 related_media: ["films:the-butterfly-effect"]
 date: 2026-11-17
 ---
@@ -96,7 +96,7 @@ Mình hiểu những lời chê ấy. Phim có những đoạn thô, những đo
 
 ## Lời kết
 
-Chín điểm. *The Butterfly Effect* không phải bộ phim hoàn hảo. Nhưng nó là một trong những bộ phim hiếm hoi về du hành thời gian mà câu hỏi trung tâm không phải là khoa học, mà là tình yêu. Không phải "làm sao để thay đổi quá khứ", mà là "khi nào thì nên ngừng cố thay đổi nó".
+*The Butterfly Effect* không phải bộ phim hoàn hảo. Nhưng nó là một trong những bộ phim hiếm hoi về du hành thời gian mà câu hỏi trung tâm không phải là khoa học, mà là tình yêu. Không phải "làm sao để thay đổi quá khứ", mà là "khi nào thì nên ngừng cố thay đổi nó".
 
 Ai trong chúng ta cũng từng muốn quay lại một khoảnh khắc nào đó, nói một câu khác, làm một điều khác. *The Butterfly Effect* nhắc rằng mỗi cánh bướm ta cố sửa có thể gây ra một cơn bão ở nơi khác. Và rằng đôi khi, điều tốt nhất ta có thể làm cho người mình yêu là để họ đi ngang qua mình trên vỉa hè, và tiếp tục bước.
 
