@@ -3,8 +3,9 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import ShelfCard from '../components/ShelfCard.astro';
 import { getCollection } from 'astro:content';
 import { firstMarkdownImage } from '../lib/mediaRelations';
-import { songStats } from '../lib/spotifyTracks';
+import { songs, songStats } from '../lib/spotifyTracks';
 import coverColors from '../data/cover-colors.json';
+import '../styles/shelf.css';
 import '../styles/home.css';
 
 const allAnime = await getCollection('anime');
@@ -58,7 +59,8 @@ const active: ActiveItem[] = [
     detail: b.data.author,
     time: activeTime(b.data),
   })),
-  ...allMusic.filter(m => m.data.status === 'listening').map(m => ({
+  // Personal playlists are never shown as cards (see /music/); only real albums can appear here.
+  ...allMusic.filter(m => m.data.status === 'listening' && m.data.kind !== 'playlist').map(m => ({
     collection: 'music' as const, slug: m.id, title: m.data.title, cover: m.data.cover,
     label: 'Đang nghe',
     detail: m.data.artist,
@@ -75,6 +77,24 @@ const featuredPosts = byDate(allPosts).slice(0, 3).map(post => ({
   date: post.data.date,
   image: post.data.cover || firstMarkdownImage(post.body),
 }));
+
+// ─── Music shelf: songs (most played first), not the personal playlists ───
+const largerSongCover = (url?: string) => url
+  ?.replace('ab67616d00004851', 'ab67616d00001e02') // Spotify 64px → 300px
+  .replace(/(i\.ytimg\.com\/vi\/[^/]+)\/default\.jpg/, '$1/mqdefault.jpg');
+const shelfSongs = [...songs]
+  .filter(song => song.spotify_id || song.youtube_id)
+  .sort((a, b) => b.plays - a.plays || a.name.localeCompare(b.name, 'vi'))
+  .slice(0, SHELF_SIZE)
+  .map(song => ({
+    key: song.key,
+    title: song.name,
+    cover: largerSongCover(song.cover),
+    meta: song.plays > 0 ? `${song.artists} — ${song.plays.toLocaleString('vi-VN')} lượt` : song.artists,
+    href: song.spotify_id
+      ? `https://open.spotify.com/track/${song.spotify_id}`
+      : `https://music.youtube.com/watch?v=${song.youtube_id}`,
+  }));
 
 // ─── Shelves ───
 const shelves = [
@@ -100,7 +120,8 @@ const shelves = [
   },
   {
     key: 'music', label: 'Nhạc', href: 'music/', count: allMusic.length, color: 'var(--music-color)',
-    // Music is never scored: both views show the newest entries and the tabs are hidden.
+    // Music is never scored, so the tabs are hidden; the shelf renders shelfSongs and only
+    // falls back to these playlist entries when there is no song data yet.
     recent: byDate(allMusic).slice(0, SHELF_SIZE), top: byDate(allMusic).slice(0, SHELF_SIZE),
     meta: (e: (typeof allMusic)[number]) => `${e.data.artist} — ${e.data.year}`,
   },
@@ -415,7 +436,9 @@ const socials = [
           <button type="button" class="shelf-arrow prev" aria-label="Cuộn trái" data-dir="-1">‹</button>
           {(['recent', 'top'] as const).map(view => (
             <div class="shelf-track" data-track={view}>
-              {shelf[view].map(entry => (
+              {shelf.key === 'music' && shelfSongs.length > 0 ? shelfSongs.map(song => (
+                <ShelfCard collection="music" slug={song.key} title={song.title} cover={song.cover} rating={0} meta={song.meta} href={song.href} />
+              )) : shelf[view].map(entry => (
                 <ShelfCard
                   collection={shelf.key}
                   slug={entry.id}
@@ -425,7 +448,7 @@ const socials = [
                   meta={(shelf.meta as (e: typeof entry) => string)(entry)}
                 />
               ))}
-              <a href={`${base}${shelf.key === 'music' && songStats.songs ? 'music/bai-hat/' : shelf.href}`} class="shelf-more">
+              <a href={`${base}${shelf.href}`} class="shelf-more">
                 <span>{shelf.key === 'music' && songStats.songs ? 'Tất cả bài hát' : 'Xem tất cả'}</span>
                 <strong>{shelf.key === 'music' && songStats.songs ? songStats.songs.toLocaleString('vi-VN') : shelf.count}</strong>
               </a>
@@ -478,54 +501,8 @@ const socials = [
   </section>
 
   <script>
-    function initShelves() {
-      document.querySelectorAll<HTMLElement>('.shelf').forEach(shelf => {
-        if (shelf.dataset.shelfBound === 'true') return;
-        shelf.dataset.shelfBound = 'true';
+    import { initShelves } from '../lib/shelfClient';
 
-        const tracks = [...shelf.querySelectorAll<HTMLElement>('.shelf-track')];
-        const prev = shelf.querySelector<HTMLButtonElement>('.shelf-arrow.prev');
-        const next = shelf.querySelector<HTMLButtonElement>('.shelf-arrow.next');
-        const activeTrack = () => shelf.querySelector<HTMLElement>(`.shelf-track[data-track="${shelf.dataset.view}"]`);
-
-        const syncArrows = () => {
-          const track = activeTrack();
-          if (!track || !prev || !next) return;
-          const max = track.scrollWidth - track.clientWidth - 2;
-          prev.disabled = track.scrollLeft <= 2;
-          next.disabled = track.scrollLeft >= max;
-          shelf.classList.toggle('at-start', track.scrollLeft <= 2);
-          shelf.classList.toggle('at-end', track.scrollLeft >= max);
-        };
-
-        [prev, next].forEach(button => button?.addEventListener('click', () => {
-          const track = activeTrack();
-          if (!track) return;
-          const step = Math.max(track.clientWidth * 0.85, 200) * Number(button.dataset.dir || 1);
-          track.scrollBy({ left: step, behavior: 'smooth' });
-        }));
-
-        tracks.forEach(track => track.addEventListener('scroll', syncArrows, { passive: true }));
-
-        shelf.querySelectorAll<HTMLButtonElement>('.shelf-tab').forEach(tab => {
-          tab.addEventListener('click', () => {
-            const view = tab.dataset.view || 'recent';
-            shelf.dataset.view = view;
-            shelf.querySelectorAll<HTMLButtonElement>('.shelf-tab').forEach(t => {
-              const on = t === tab;
-              t.classList.toggle('active', on);
-              t.setAttribute('aria-selected', String(on));
-            });
-            const track = activeTrack();
-            if (track) track.scrollLeft = 0;
-            syncArrows();
-          });
-        });
-
-        syncArrows();
-        window.addEventListener('resize', syncArrows, { passive: true });
-      });
-    }
     // 10/10 halo: depth parallax that follows the pointer, and the covers drift apart on scroll.
     let haloCleanup: (() => void) | undefined;
     function initPerfectHalo() {

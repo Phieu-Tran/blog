@@ -1,0 +1,178 @@
+/* Horizontal poster shelves: homepage collections and the "Mới thêm" row on list pages.
+   Markup: .shelf > .shelf-head + .shelf-frame > .shelf-track > ShelfCard. Behaviour: src/lib/shelfClient.ts. */
+.shelf-head {
+  display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+.shelf-name {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 18px; font-weight: 700;
+}
+.shelf-dot {
+  width: 9px; height: 9px; border-radius: 50%;
+  background: var(--shelf-color);
+  box-shadow: 0 0 12px var(--shelf-color);
+}
+.shelf-count {
+  font-family: 'Space Mono', monospace;
+  font-size: 12px; font-weight: 400; color: var(--text-muted);
+}
+.shelf-tabs {
+  display: inline-flex; padding: 3px; gap: 2px;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid var(--glass-border);
+}
+.shelf-tab {
+  border: 0; background: transparent; cursor: pointer;
+  font: inherit; font-size: 12px; color: var(--text-secondary);
+  padding: 4px 12px; border-radius: 999px;
+  transition: background 0.2s, color 0.2s;
+}
+.shelf-tab.active {
+  background: color-mix(in srgb, var(--shelf-color) 18%, transparent);
+  color: var(--shelf-color);
+}
+.shelf-frame { position: relative; }
+.shelf-track {
+  display: flex; gap: 14px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding-left: 2px;
+  padding: 6px 2px 10px;
+  scrollbar-width: none;
+  -webkit-mask-image: linear-gradient(90deg, #000 0, #000 calc(100% - 56px), transparent);
+  mask-image: linear-gradient(90deg, #000 0, #000 calc(100% - 56px), transparent);
+}
+.shelf-track::-webkit-scrollbar { display: none; }
+.shelf.at-end .shelf-track { -webkit-mask-image: none; mask-image: none; }
+.shelf:not(.at-start) .shelf-track {
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 56px, #000 calc(100% - 56px), transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 56px, #000 calc(100% - 56px), transparent);
+}
+.shelf:not(.at-start).at-end .shelf-track {
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 56px);
+  mask-image: linear-gradient(90deg, transparent, #000 56px);
+}
+.shelf[data-view="recent"] .shelf-track[data-track="top"],
+.shelf[data-view="top"] .shelf-track[data-track="recent"] { display: none; }
+
+.shelf-card {
+  --glow: var(--shelf-color);
+  flex: 0 0 152px;
+  width: 152px;
+  /* long no-wrap titles must not widen the card */
+  min-width: 0;
+  scroll-snap-align: start;
+  display: block;
+}
+.shelf-cover {
+  position: relative;
+  aspect-ratio: 2 / 3;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #1a1a2e;
+  border: 1px solid var(--glass-border);
+  transition: transform 0.35s cubic-bezier(0.2,0.8,0.2,1), box-shadow 0.35s, border-color 0.35s;
+}
+.shelf-cover img {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  object-fit: cover; z-index: 1;
+  transition: transform 0.5s cubic-bezier(0.2,0.8,0.2,1);
+}
+.shelf-cover img[hidden] { display: none; }
+.shelf-card:hover .shelf-cover {
+  transform: translateY(-5px);
+  border-color: color-mix(in srgb, var(--glow) 55%, transparent);
+  box-shadow: 0 16px 36px rgba(0,0,0,0.45), 0 0 34px color-mix(in srgb, var(--glow) 32%, transparent);
+}
+.shelf-card:hover .shelf-cover img { transform: scale(1.06); }
+.shelf-score {
+  position: absolute; top: 8px; right: 8px; z-index: 2;
+  font-family: 'Space Mono', monospace; font-size: 12px; font-weight: 700;
+  color: var(--star-color);
+  background: rgba(10,10,20,0.78);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 7px;
+  padding: 2px 7px;
+}
+.shelf-score.is-empty { color: var(--text-muted); }
+.shelf-title {
+  margin-top: 9px;
+  font-size: 13px; font-weight: 600;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  transition: color 0.2s;
+}
+.shelf-card:hover .shelf-title { color: var(--glow); }
+.shelf-meta {
+  font-size: 11px; color: var(--text-muted); margin-top: 2px;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.shelf-more {
+  flex: 0 0 120px;
+  scroll-snap-align: start;
+  aspect-ratio: 2 / 3;
+  align-self: flex-start;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px;
+  border-radius: 12px;
+  border: 1px dashed color-mix(in srgb, var(--shelf-color) 45%, transparent);
+  color: var(--text-secondary); font-size: 12px;
+  transition: background 0.25s, color 0.25s;
+}
+.shelf-more strong { font-family: 'Space Mono', monospace; font-size: 22px; color: var(--shelf-color); }
+.shelf-more:hover { background: color-mix(in srgb, var(--shelf-color) 10%, transparent); color: var(--text-primary); }
+
+.shelf-arrow {
+  position: absolute; top: calc(50% - 30px); z-index: 4;
+  width: 38px; height: 38px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px; line-height: 1; cursor: pointer;
+  color: var(--text-primary);
+  background: rgba(16,16,30,0.85);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--glass-border-hover);
+  box-shadow: 0 8px 22px rgba(0,0,0,0.45);
+  opacity: 0;
+  transition: opacity 0.25s, transform 0.25s, border-color 0.25s;
+}
+.shelf-arrow.prev { left: -14px; }
+.shelf-arrow.next { right: -14px; }
+.shelf-frame:hover .shelf-arrow:not(:disabled) { opacity: 1; }
+.shelf-arrow:hover { border-color: var(--shelf-color); transform: scale(1.06); }
+.shelf-arrow:disabled { pointer-events: none; }
+@media (hover: none), (max-width: 760px) {
+  .shelf-arrow { display: none; }
+}
+
+.shelf-empty {
+  display: flex; align-items: center; gap: 18px;
+  padding: 22px 24px;
+  border-radius: 16px;
+  border: 1px dashed color-mix(in srgb, var(--shelf-color) 45%, transparent);
+  background: radial-gradient(90% 140% at 0% 50%, color-mix(in srgb, var(--shelf-color) 10%, transparent), transparent 70%);
+  transition: background 0.3s;
+}
+.shelf-empty:hover {
+  background: radial-gradient(90% 140% at 0% 50%, color-mix(in srgb, var(--shelf-color) 16%, transparent), transparent 70%);
+}
+.shelf-empty strong { display: block; font-size: 15px; margin-bottom: 2px; }
+.shelf-empty small { font-size: 12px; color: var(--text-secondary); }
+.shelf-empty-books { display: flex; align-items: flex-end; gap: 4px; height: 52px; flex-shrink: 0; }
+.shelf-empty-books span {
+  width: 11px; border-radius: 3px;
+  background: color-mix(in srgb, var(--shelf-color) 55%, transparent);
+}
+.shelf-empty-books span:nth-child(1) { height: 70%; }
+.shelf-empty-books span:nth-child(2) { height: 100%; opacity: 0.8; }
+.shelf-empty-books span:nth-child(3) { height: 82%; opacity: 0.6; }
+.shelf-empty-books span:nth-child(4) { height: 60%; opacity: 0.45; transform: rotate(14deg); transform-origin: bottom left; }
+
+@media (max-width: 600px) {
+  .shelf-card { flex-basis: 124px; width: 124px; }
+  .shelf-head { gap: 10px; }
+  .shelf-all { display: none; }
+}
+
+/* Music shelf: album art is square */
+.shelf-card[data-collection="music"] .shelf-cover { aspect-ratio: 1; }

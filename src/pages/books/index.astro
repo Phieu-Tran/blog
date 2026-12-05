@@ -1,14 +1,42 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import MediaCard from '../../components/MediaCard.astro';
 import { getCollection } from 'astro:content';
 import { searchText } from '../../lib/altTitles';
+import coverColors from '../../data/cover-colors.json';
 
 const allBooks = (await getCollection('books')).sort(
   (a, b) => new Date(b.data.date).getTime() - new Date(a.data.date).getTime()
 );
 const top10 = [...allBooks].filter(b => b.data.rating > 0).sort((a, b) => b.data.rating - a.data.rating).slice(0, 10);
-const genres = [...new Set(allBooks.flatMap(b => b.data.genre.split(',').map(g => g.trim())).filter(Boolean))].sort();
+
+// ─── Bookcase: books grouped behind a divider, by author (default) or by main genre ───
+type Book = (typeof allBooks)[number];
+function groupBooks(keyOf: (book: Book) => string) {
+  const map = new Map<string, Book[]>();
+  for (const book of allBooks) {
+    const key = keyOf(book) || 'Khác';
+    map.set(key, [...(map.get(key) || []), book]);
+  }
+  return [...map.entries()]
+    .map(([name, books]) => ({
+      name,
+      // Oldest first inside a group, so a series reads left to right.
+      books: books.sort((a, b) => a.data.year - b.data.year || a.data.title.localeCompare(b.data.title, 'vi')),
+    }))
+    // Biggest groups first, then alphabetical.
+    .sort((a, b) => b.books.length - a.books.length || a.name.localeCompare(b.name, 'vi'));
+}
+const shelfViews = [
+  { key: 'author', groups: groupBooks(book => book.data.author.trim()) },
+  { key: 'genre', groups: groupBooks(book => book.data.genre.split(',')[0].trim()) },
+];
+const statusLabel: Record<string, string> = { reading: 'Đang đọc', plan: 'Muốn đọc', dropped: 'Bỏ dở' };
+// Hover glow in the cover's own accent, same source as the homepage shelves.
+const glowFor = (book: Book) => {
+  const stored = (coverColors as Record<string, { cover: string; color: string | null }>)[`books/${book.id}`];
+  return stored?.color && stored.cover === book.data.cover ? stored.color : undefined;
+};
+
 const reading = allBooks.filter(b => b.data.status === 'reading');
 const readCount = allBooks.filter(b => b.data.status === 'read').length;
 const totalPages = allBooks
@@ -65,13 +93,9 @@ const base = import.meta.env.BASE_URL;
         </section>
       )}
 
-      <section style="margin-bottom: 24px;">
+      <section style="margin-bottom: 18px;">
         <div class="filter-bar">
           <input type="text" id="search" class="filter-input" placeholder="Tìm sách, tác giả..." autocomplete="off" />
-          <select id="genre-filter" class="filter-select">
-            <option value="">Tất cả thể loại</option>
-            {genres.map(g => <option value={g}>{g}</option>)}
-          </select>
           <select id="status-filter" class="filter-select">
             <option value="">Tất cả trạng thái</option>
             <option value="reading">Đang đọc</option>
@@ -79,89 +103,105 @@ const base = import.meta.env.BASE_URL;
             <option value="plan">Muốn đọc</option>
             <option value="dropped">Bỏ dở</option>
           </select>
-          <select id="sort-filter" class="filter-select">
-            <option value="rating">Điểm ↓</option>
-            <option value="date">Mới nhất</option>
-            <option value="title">A → Z</option>
-            <option value="year">Năm ↓</option>
-            <option value="pages">Số trang ↓</option>
-          </select>
+        </div>
+        <div class="quick-filters" aria-label="Cách xếp kệ sách">
+          <button type="button" class="quick-filter active" data-group="author">Theo tác giả</button>
+          <button type="button" class="quick-filter" data-group="genre">Theo thể loại</button>
         </div>
         <p class="section-label" style="margin-top: 16px;">
           Kệ sách — <span id="count">{allBooks.length}</span> cuốn
         </p>
       </section>
 
-      <div class="media-grid" id="media-grid" data-filter-page="books">
-        {allBooks.map((item, i) => (
-          <div class="filter-item"
-            data-title={item.data.title.toLowerCase()}
-            data-search={searchText(item.data.title, item.data, item.data.author)}
-            data-genre={item.data.genre.toLowerCase()}
-            data-status={item.data.status}
-            data-rating={item.data.rating}
-            data-pages={item.data.pages || 0}
-            data-year={item.data.year}
-            data-date={new Date(item.data.date).getTime()}>
-            <MediaCard
-              title={item.data.title}
-              type="book"
-              rating={item.data.rating}
-              genre={item.data.author}
-              year={item.data.year}
-              cover={item.data.cover}
-              status={item.data.status}
-              slug={item.id}
-              index={i}
-            />
+      <div class="bookcase" id="bookcase" data-filter-page="books" data-group="author">
+        {shelfViews.map(view => (
+          <div class="bookcase-view" data-view={view.key}>
+            {view.groups.map(group => (
+              <div class="book-group">
+                {group.books.map((item, i) => (
+                  <div class="book-slot">
+                  {/* The divider shares a slot with the group's first book, so a row never ends on a lone label. */}
+                  {i === 0 && (
+                    <span class="book-divider" title={`${group.name} — ${group.books.length} cuốn`}>
+                      <strong>{group.name}</strong>
+                      <small>{group.books.length}</small>
+                    </span>
+                  )}
+                  <a
+                    href={`${base}books/${item.id}/`}
+                    class="book"
+                    data-search={searchText(item.data.title, item.data, item.data.author, item.data.genre)}
+                    data-status={item.data.status}
+                    style={glowFor(item) ? `--glow: ${glowFor(item)}` : undefined}
+                    aria-label={`${item.data.title} — ${item.data.author}`}
+                  >
+                    <span class="book-fallback">{item.data.title}</span>
+                    {item.data.cover && <img src={item.data.cover} alt="" loading="lazy" decoding="async" onerror="this.hidden=true" />}
+                    {item.data.status !== 'read' && <span class="book-status">{statusLabel[item.data.status]}</span>}
+                    {item.data.rating > 0 && <span class="book-score">{item.data.rating}</span>}
+                    <span class="book-tip">
+                      <strong>{item.data.title}</strong>
+                      <small>{view.key === 'author' ? item.data.year : item.data.author}</small>
+                    </span>
+                  </a>
+                  </div>
+                ))}
+              </div>
+            ))}
           </div>
         ))}
+        <p class="bookcase-empty" id="bookcase-empty" hidden>Không có cuốn nào khớp.</p>
       </div>
     </>
   )}
 
   <script>
-    function initBookFilters() {
+    function initBookcase() {
       const search = document.getElementById('search') as HTMLInputElement | null;
-      const genre = document.getElementById('genre-filter') as HTMLSelectElement | null;
       const status = document.getElementById('status-filter') as HTMLSelectElement | null;
-      const sort = document.getElementById('sort-filter') as HTMLSelectElement | null;
-      const grid = document.getElementById('media-grid');
+      const bookcase = document.getElementById('bookcase');
       const count = document.getElementById('count');
-      if (!search || !genre || !status || !sort || !grid || !count) return;
-      if (grid.dataset.filterPage !== 'books' || grid.dataset.filterBound === 'books') return;
-      grid.dataset.filterBound = 'books';
+      const empty = document.getElementById('bookcase-empty');
+      if (!search || !status || !bookcase || !count) return;
+      if (bookcase.dataset.filterPage !== 'books' || bookcase.dataset.filterBound === 'books') return;
+      bookcase.dataset.filterBound = 'books';
+
+      const groupButtons = [...document.querySelectorAll<HTMLButtonElement>('.quick-filter[data-group]')];
+      const groups = [...bookcase.querySelectorAll<HTMLElement>('.book-group')];
 
       const params = new URLSearchParams(window.location.search);
       search.value = params.get('q') || '';
-      for (const [select, key] of [[genre, 'genre'], [status, 'status'], [sort, 'sort']] as const) {
-        const value = params.get(key);
-        if (value && [...select.options].some(o => o.value === value)) select.value = value;
-      }
+      const wantedStatus = params.get('status');
+      if (wantedStatus && [...status.options].some(o => o.value === wantedStatus)) status.value = wantedStatus;
+      if (params.get('group') === 'genre') bookcase.dataset.group = 'genre';
 
       function apply(updateAddress = true) {
-        const q = search!.value.toLowerCase();
-        const g = genre!.value.toLowerCase();
+        const q = search!.value.trim().toLowerCase();
         const s = status!.value;
-        const sv = sort!.value;
-        const items = [...grid!.querySelectorAll('.filter-item')] as HTMLElement[];
-        items.sort((a, b) => {
-          if (sv === 'rating') return parseFloat(b.dataset.rating!) - parseFloat(a.dataset.rating!);
-          if (sv === 'title') return a.dataset.title!.localeCompare(b.dataset.title!);
-          if (sv === 'year') return parseInt(b.dataset.year!) - parseInt(a.dataset.year!);
-          if (sv === 'pages') return parseInt(b.dataset.pages!) - parseInt(a.dataset.pages!);
-          return parseFloat(b.dataset.date!) - parseFloat(a.dataset.date!);
-        });
-        items.forEach(el => grid!.appendChild(el));
+        const view = bookcase!.dataset.group || 'author';
+        groupButtons.forEach(button => button.classList.toggle('active', button.dataset.group === view));
+
         let visible = 0;
-        items.forEach(el => {
-          const ok = (!q || el.dataset.search!.includes(q)) &&
-            (!g || el.dataset.genre!.includes(g)) &&
-            (!s || el.dataset.status === s);
-          el.style.display = ok ? '' : 'none';
-          if (ok) visible++;
+        groups.forEach(group => {
+          let shown = 0;
+          const slots = [...group.querySelectorAll<HTMLElement>('.book-slot')];
+          slots.forEach(slot => {
+            const book = slot.querySelector<HTMLElement>('.book')!;
+            const ok = (!q || book.dataset.search!.includes(q)) && (!s || book.dataset.status === s);
+            slot.hidden = !ok;
+            if (ok) shown++;
+          });
+          // Keep the group's divider in front of its first visible book.
+          const divider = group.querySelector<HTMLElement>('.book-divider');
+          const lead = slots.find(slot => !slot.hidden);
+          if (divider && lead && divider.parentElement !== lead) lead.prepend(divider);
+          // A divider with no books left behind it would be an empty label on the shelf.
+          group.hidden = shown === 0;
+          if ((group.parentElement as HTMLElement).dataset.view === view) visible += shown;
         });
         count!.textContent = String(visible);
+        if (empty) empty.hidden = visible > 0;
+
         if (!updateAddress) return;
         const url = new URL(window.location.href);
         const setParam = (key: string, value: string, fallback = '') => {
@@ -169,20 +209,216 @@ const base = import.meta.env.BASE_URL;
           else url.searchParams.set(key, value);
         };
         setParam('q', search!.value.trim());
-        setParam('genre', genre!.value);
-        setParam('status', status!.value);
-        setParam('sort', sort!.value, 'rating');
+        setParam('status', s);
+        setParam('group', view, 'author');
         window.history.replaceState({}, '', `${url.pathname}${url.search}${url.hash}`);
       }
 
       apply(false);
       search.addEventListener('input', () => apply());
-      [genre, status, sort].forEach(el => el.addEventListener('change', () => apply()));
+      status.addEventListener('change', () => apply());
+      groupButtons.forEach(button => button.addEventListener('click', () => {
+        bookcase.dataset.group = button.dataset.group || 'author';
+        apply();
+      }));
     }
-    initBookFilters();
-    if (document.documentElement.dataset.bookFiltersEventsBound !== 'true') {
-      document.documentElement.dataset.bookFiltersEventsBound = 'true';
-      document.addEventListener('astro:page-load', initBookFilters);
+    initBookcase();
+    if (document.documentElement.dataset.bookcaseEventsBound !== 'true') {
+      document.documentElement.dataset.bookcaseEventsBound = 'true';
+      document.addEventListener('astro:page-load', initBookcase);
     }
   </script>
+
+  <style>
+    /* Bookcase: every wrapped row of books stands on its own plank. The planks are one background
+       tile repeated per row (book height + gap), so they follow the wrapping at any width. */
+    .bookcase {
+      --book-h: 176px;
+      --book-w: 118px;
+      --row-gap: 44px;
+      --plank: 12px;
+      background:
+        linear-gradient(
+          to bottom,
+          transparent var(--book-h),
+          #5a4334 var(--book-h),
+          #3a2a20 calc(var(--book-h) + 3px),
+          #261a13 calc(var(--book-h) + var(--plank)),
+          rgba(0, 0, 0, 0.5) calc(var(--book-h) + var(--plank)),
+          transparent calc(var(--book-h) + var(--plank) + 16px)
+        ) 0 22px / 100% calc(var(--book-h) + var(--row-gap)) repeat-y,
+        linear-gradient(180deg, rgba(244, 114, 182, 0.035), rgba(255, 255, 255, 0.015));
+      border: 1px solid var(--glass-border);
+      border-left: 10px solid #2b1e16;
+      border-right: 10px solid #2b1e16;
+      border-radius: 10px;
+      box-shadow: inset 0 0 60px rgba(0, 0, 0, 0.45);
+      margin-bottom: 40px;
+      padding: 22px 20px 0;
+    }
+
+    .bookcase-view {
+      align-items: flex-end;
+      column-gap: 8px;
+      display: flex;
+      flex-wrap: wrap;
+      padding-bottom: var(--row-gap);
+      row-gap: var(--row-gap);
+    }
+
+    .bookcase[data-group="author"] .bookcase-view[data-view="genre"],
+    .bookcase[data-group="genre"] .bookcase-view[data-view="author"] { display: none; }
+
+    /* Groups dissolve into the row so an author's books can wrap across planks. */
+    .book-group { display: contents; }
+    .book-group[hidden] { display: none; }
+    .book-slot { align-items: flex-end; column-gap: 8px; display: flex; }
+    .book-slot[hidden] { display: none; }
+
+    .book-divider {
+      align-items: center;
+      background: linear-gradient(180deg, color-mix(in srgb, var(--book-color) 30%, #15131c), #15131c 85%);
+      border: 1px solid var(--book-border);
+      border-radius: 3px 3px 2px 2px;
+      box-shadow: 3px 0 8px rgba(0, 0, 0, 0.35);
+      color: var(--text-primary);
+      display: flex;
+      flex: 0 0 34px;
+      gap: 8px;
+      height: var(--book-h);
+      justify-content: space-between;
+      margin-left: 10px;
+      padding: 10px 0;
+      /* Reads bottom-to-top, like a book spine. */
+      transform: rotate(180deg);
+      writing-mode: vertical-rl;
+    }
+    .book-group:first-child .book-divider { margin-left: 0; }
+    .book-divider strong {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      min-height: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .book-divider small {
+      color: var(--book-color);
+      font-family: 'Space Mono', monospace;
+      font-size: 11px;
+      /* keep the count upright */
+      transform: rotate(180deg);
+      writing-mode: horizontal-tb;
+    }
+
+    .book {
+      --glow: var(--book-color);
+      background: #1a1a2e;
+      border-radius: 2px 5px 5px 2px;
+      box-shadow: 4px 0 10px rgba(0, 0, 0, 0.45);
+      display: block;
+      flex: 0 0 var(--book-w);
+      height: var(--book-h);
+      position: relative;
+      transform-origin: bottom center;
+      transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.3s;
+    }
+    .book img {
+      border-radius: inherit;
+      height: 100%;
+      inset: 0;
+      object-fit: cover;
+      position: absolute;
+      width: 100%;
+    }
+    .book img[hidden] { display: none; }
+    /* Spine crease along the left edge. */
+    .book::after {
+      background: linear-gradient(90deg, rgba(0, 0, 0, 0.4), rgba(255, 255, 255, 0.2) 3px, rgba(0, 0, 0, 0.12) 6px, transparent 11px);
+      border-radius: inherit;
+      content: '';
+      inset: 0;
+      pointer-events: none;
+      position: absolute;
+    }
+    .book-fallback {
+      align-items: center;
+      color: var(--book-color);
+      display: flex;
+      font-size: 12px;
+      font-weight: 700;
+      height: 100%;
+      justify-content: center;
+      padding: 10px;
+      text-align: center;
+    }
+    .book:hover,
+    .book:focus-visible {
+      box-shadow: 0 18px 34px rgba(0, 0, 0, 0.55), 0 0 30px color-mix(in srgb, var(--glow) 40%, transparent);
+      transform: translateY(-12px) rotate(-1.5deg);
+      z-index: 3;
+    }
+
+    .book-score,
+    .book-status {
+      backdrop-filter: blur(6px);
+      background: rgba(10, 10, 20, 0.8);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 6px;
+      font-size: 10px;
+      padding: 1px 6px;
+      position: absolute;
+      z-index: 2;
+    }
+    .book-score {
+      color: var(--star-color);
+      font-family: 'Space Mono', monospace;
+      font-size: 11px;
+      font-weight: 700;
+      right: 6px;
+      top: 6px;
+    }
+    .book-status { color: var(--book-color); left: 8px; top: 6px; }
+
+    .book-tip {
+      background: linear-gradient(transparent, rgba(0, 0, 0, 0.92) 45%);
+      border-radius: 0 0 5px 2px;
+      bottom: 0;
+      display: grid;
+      gap: 1px;
+      left: 0;
+      opacity: 0;
+      padding: 26px 8px 7px 10px;
+      position: absolute;
+      right: 0;
+      transition: opacity 0.25s;
+      z-index: 2;
+    }
+    .book:hover .book-tip,
+    .book:focus-visible .book-tip { opacity: 1; }
+    .book-tip strong {
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 3;
+      display: -webkit-box;
+      font-size: 11px;
+      line-height: 1.25;
+      overflow: hidden;
+    }
+    .book-tip small { color: var(--text-secondary); font-size: 10px; }
+
+    .bookcase-empty { color: var(--text-muted); font-size: 13px; padding: 0 0 28px; text-align: center; }
+
+    @media (max-width: 600px) {
+      .bookcase { --book-h: 138px; --book-w: 92px; --row-gap: 36px; border-left-width: 6px; border-right-width: 6px; padding: 18px 10px 0; }
+      .bookcase { background-position: 0 18px, 0 0; }
+      .book-divider { flex-basis: 28px; margin-left: 6px; }
+      .book-divider strong { font-size: 11px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .book { transition: none; }
+      .book:hover, .book:focus-visible { transform: none; }
+    }
+  </style>
 </BaseLayout>

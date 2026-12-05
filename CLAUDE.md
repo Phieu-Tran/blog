@@ -131,7 +131,7 @@ manual run) then run `sync-imdb --enrich-existing`, `extract-cover-colors` and a
 - **Card covers**: `MediaCard` swaps Steam landscape `header.jpg` for the portrait `library_600x900.jpg` and falls back to the original on error. Unrated items (`rating: 0`) show "Chưa chấm" instead of empty stars. The "Thiếu ảnh bìa" quick filter only renders when some entry lacks a cover.
 - **Cover accent colors**: `npm run cover-colors` (`extract-cover-colors.mjs`, also run by the weekly sync) samples one accent per cover into `src/data/cover-colors.json`, keyed by `collection/id` and re-fetched only when the cover URL changes. Detail pages apply it as `--accent` via `src/lib/coverColors.ts`; near-monochrome covers store `null` and fall back to the section color.
 - **Cover morph transition**: the detail poster has `view-transition-name: media-cover`; `BaseLayout` assigns the same name to the clicked card image on demand (and to the matching card when navigating back), because a title can appear twice on one page and duplicate names cancel the transition.
-- **Homepage layout**: hero (title, 5 stat cards incl. Books, cover crowd) is fixed; below it come the "Đang theo dõi" strip, 3 featured posts (lead card + 2), then one horizontal shelf per collection (Anime/Games/Films/Sách) with a "Mới thêm / Điểm cao" toggle, then projects + contact. Shelf cards (`ShelfCard.astro`) glow with the cover's accent from `cover-colors.json`. Homepage-only styles live in `src/styles/home.css`.
+- **Homepage layout**: hero (title, 5 stat cards incl. Books, cover crowd) is fixed; below it come the "Đang theo dõi" strip, 3 featured posts (lead card + 2), then one horizontal shelf per collection (Anime/Games/Films/Sách) with a "Mới thêm / Điểm cao" toggle plus a "Nhạc" shelf of most-played songs (no toggle), then projects + contact. Shelf cards (`ShelfCard.astro`) glow with the cover's accent from `cover-colors.json`. Homepage-only styles live in `src/styles/home.css`; the shelf styles are shared in `src/styles/shelf.css`.
 - **10/10 halo**: on screens ≥1320px the hero margins hold up to 12 floating covers picked automatically from every `rating: 10` anime/film/game/book (one per franchise, round-robin across collections, reshuffled each build week). Each card glows with its `cover-colors.json` accent, has a gold "10" badge, a periodic light sweep, pointer parallax and scatters on scroll; it links to the detail page. Slots and breakpoints are `haloSlots` in `index.astro` and the `.perfect-*` rules in `home.css`; hidden on narrow screens and static under reduced motion. Cards are soft-focused (slight blur, low glow) and sharpen on hover.
 - **Crowd lanes**: behind the 7 handpicked front-row characters (`public/crowd/*.webp`), two blurred lanes of 22 covers each scroll endlessly in opposite directions across the full width. They are filled automatically from `rating ≥ 9` entries (excluding the halo picks, one per franchise, small thumbnail URLs) and fade out on scroll.
 - **Books collection**: `src/content/books/` (kept in git via `.gitkeep`; the empty-collection build warning is expected until the first book is added). Status `reading|read|plan|dropped`; `goodreads_id` is the reserved identity anchor for a future Goodreads CSV/RSS import. Books join search, OG images, cover colors and `related_media` (`books:slug`).
@@ -146,7 +146,10 @@ manual run) then run `sync-imdb --enrich-existing`, `extract-cover-colors` and a
 - **Alternate titles**: every collection accepts `original_title`, `en_title` and `aka` (manual, names separated by `;`); the schema coerces numbers to strings. Sync fills them only when they differ from `title`: MAL romaji `anime_title` → anime `original_title`; TMDB `original_title/name` + English translation (`append_to_response=translations`) → films; IMDb CSV "Original Title" → films. Helpers: `src/scripts/alt-titles.mjs` (sync) and `src/lib/altTitles.ts` (site). Global search, list filters (`data-search`) and the "Also known as" meta card all use them, so "Love Letter" finds "Thư Tình".
 - **Post reading aids**: post pages show "N phút đọc" (~220 words/min) and, when a post has ≥3 h2 headings, a table of contents: sticky sidebar with scroll-spy at ≥1180px, collapsible block between header and body on smaller screens.
 - **Back buttons**: every detail page has a `.detail-back` / `.back-link` pill ("← Về …", styled in `global.css`). A capture-phase click handler in `BaseLayout` calls `history.back()` when the page was reached by an in-site click (marker set on `astro:before-preparation` with `navigationType: push`), so lists keep their `?q=…` filters and scroll; opened directly, it follows the link to the list.
-- **Music counts songs**: the homepage "Songs" stat, the music shelf count and the Nhạc summary use the song library in `src/lib/spotifyTracks.ts`: every song in Spotify playlists / Liked Songs / saved albums **plus** every song in the listening log (YouTube Music import, Last.fm), deduped by `songKey()` = cleaned title (drops Official MV, lyrics, remaster, live, `| …`, `prod.`, "Artist - Title" prefixes) + main artist (drops channel suffixes like Official/VEVO). Each song carries `plays` from the log. `/music/bai-hat/` lists them all with play counts and a source filter. YouTube Music is a one-off import; from now on Last.fm covers new plays.
+- **Music section shows songs, not albums**: `/music/` is the full song list (most played first) with search, source, playlist and sort filters in the URL (`q`, `source`, `playlist`, `sort`). The user's playlists are personal groupings, so they are never shown as cards: they only appear as the playlist filter and as chips on each song, which link to the playlist detail page (`/music/<slug>/`, still built). The homepage "Nhạc" shelf shows the most-played songs (linking out to Spotify / YouTube Music) and falls back to playlist entries only when there is no song data. `/music/bai-hat/` 301s to `/music/`.
+- **Bookcase** (`/books/`): books stand on wooden shelves grouped behind a spine-style divider, by author (default) or by first genre (`?group=genre`); biggest groups first, oldest book first inside a group. Each wrapped row gets its plank from one repeating background tile (`--book-h` + `--row-gap`), so planks follow the wrapping at any width. The divider shares a `.book-slot` with the group's first visible book so a row never ends on a lone label. Search and status filters hide books in place; there is no grid or sort.
+- **"Mới thêm" row**: Anime, Games and Films list pages show the 16 most recently added entries (by `date`) under the Top 10, using the same poster shelf as the homepage (`RecentShelf.astro` → `ShelfCard`, styles in `src/styles/shelf.css`, arrows/tabs in `src/lib/shelfClient.ts`, shared with the homepage).
+- **Music counts songs**: the homepage "Songs" stat, the music shelf count and the Nhạc summary use the song library in `src/lib/spotifyTracks.ts`: every song in Spotify playlists / Liked Songs / saved albums **plus** every song in the listening log (YouTube Music import, Last.fm), deduped by `songKey()` = cleaned title (drops Official MV, lyrics, remaster, live, `| …`, `prod.`, "Artist - Title" prefixes) + main artist (drops channel suffixes like Official/VEVO). Each song carries `plays` from the log. `/music/` lists them all with play counts and source / playlist filters. YouTube Music is a one-off import; from now on Last.fm covers new plays.
 - **Frontmatter title always quoted** — prevents YAML numeric title parsing.
 - **sync-all includes build check** — exits with error code if build fails.
 - **on_hold status** separated from watching for anime.
@@ -171,11 +174,12 @@ src/
 │                         artist-tags.json, listening/<year>.jsonl
 ├── components/
 │   ├── MediaCard.astro
-│   ├── ShelfCard.astro       ← homepage shelf card with cover-accent glow
+│   ├── ShelfCard.astro       ← poster shelf card with cover-accent glow (homepage + list pages)
+│   ├── RecentShelf.astro     ← "Mới thêm" row on anime/games/films list pages
 │   └── SoundtrackLinks.astro ← "Nhạc phim" block on anime/game/film/book detail
 ├── layouts/
 │   └── BaseLayout.astro  ← SEO, OG tags, nav (9 items), global search, back buttons, cover morph
-├── lib/                  ← altTitles, coverColors, listening, mediaRelations, musicIndex,
+├── lib/                  ← altTitles, coverColors, listening, mediaRelations, musicIndex, shelfClient,
 │                           og, spotifyTracks, remarkCallouts, rehypeLazyImages
 ├── pages/
 │   ├── index.astro       ← home (hero + halo + crowd, active strip, posts, shelves)
@@ -186,8 +190,8 @@ src/
 │   ├── anime/            ← list + detail (dual score, progress, MAL link)
 │   ├── games/            ← list + detail (IGN-style, playtime, Steam link)
 │   ├── films/            ← list + detail (3 scores, IMDB+TMDB links)
-│   ├── books/            ← list + detail (My Score + Goodreads score)
-│   ├── music/            ← list + detail, bai-hat (all songs), top (play counts + Spotify top)
+│   ├── books/            ← bookcase by author/genre + detail (My Score + Goodreads score)
+│   ├── music/            ← index (all songs), playlist/album detail, top (play counts + Spotify top)
 │   └── posts/            ← list + detail (tags, prose, TOC)
 ├── scripts/
 │   ├── sync-all.mjs      ← main sync (MAL + TMDB + Steam + IGDB + Spotify + Last.fm + covers + build)
@@ -198,5 +202,6 @@ src/
 │   └── check-site-guards.mjs
 └── styles/
     ├── global.css
-    └── home.css          ← homepage-only styles
+    ├── home.css          ← homepage-only styles
+    └── shelf.css         ← poster shelves (homepage + "Mới thêm" rows)
 ```

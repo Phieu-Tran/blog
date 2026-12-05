@@ -1,31 +1,42 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import MediaCard from '../../components/MediaCard.astro';
 import { getCollection } from 'astro:content';
-import { searchText } from '../../lib/altTitles';
-import { songStats } from '../../lib/spotifyTracks';
+import { songs, songStats } from '../../lib/spotifyTracks';
 
-const allMusic = (await getCollection('music')).sort(
-  (a, b) => new Date(b.data.date).getTime() - new Date(a.data.date).getTime()
-);
-const genres = [...new Set(allMusic.flatMap(m => m.data.genre.split(',').map(g => g.trim())).filter(Boolean))].sort();
-// Song-level numbers come from the playlist tracklists; shelf entries are playlists/albums.
-const playlistCount = allMusic.filter(m => m.data.kind === 'playlist').length;
-const albumCount = allMusic.length - playlistCount;
-const ostCount = allMusic.filter(m => m.data.kind === 'ost').length;
-const fmt = (n: number) => n.toLocaleString('vi-VN');
+// The music section lists songs, not playlists/albums: the playlists are personal groupings,
+// so they only appear as a filter and as small chips on each song.
 const base = import.meta.env.BASE_URL;
-const kindLabel = { album: 'Album', ep: 'EP', single: 'Single', ost: 'OST', compilation: 'Tuyển tập', playlist: 'Playlist' } as const;
+const music = await getCollection('music');
+// Playlist / album names and links keyed by spotify_id, for the filter and the chips.
+const lists = new Map(music.filter(m => m.data.spotify_id).map(m => [m.data.spotify_id!, { title: m.data.title, href: `${base}music/${m.id}/` }]));
+const listOptions = [...lists.entries()]
+  .map(([id, list]) => ({ id, title: list.title }))
+  .sort((a, b) => a.title.localeCompare(b.title, 'vi'));
+
+const fmt = (n: number) => n.toLocaleString('vi-VN');
+const fmtDuration = (ms?: number) => (ms ? `${Math.floor(ms / 60000)}:${String(Math.round((ms % 60000) / 1000)).padStart(2, '0')}` : '');
+const fold = (value: string) => value.toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'd');
+type ListLink = { title: string; href: string };
+const rows = [...songs]
+  .sort((a, b) => b.plays - a.plays || a.name.localeCompare(b.name, 'vi'))
+  .map(song => ({
+    ...song,
+    inLists: song.playlists.map(id => lists.get(id)).filter((l): l is ListLink => Boolean(l)),
+    href: song.spotify_id
+      ? `https://open.spotify.com/track/${song.spotify_id}`
+      : song.youtube_id ? `https://music.youtube.com/watch?v=${song.youtube_id}` : undefined,
+    source: song.playlists.length && song.plays ? 'both' : song.playlists.length ? 'playlist' : 'played',
+  }));
+const onlyPlayed = rows.filter(r => r.source === 'played').length;
 ---
 
-<BaseLayout title="Nhạc" description="Những album, EP và nhạc phim mình nghe" activeNav="music">
+<BaseLayout title="Nhạc" description="Mọi bài hát mình có trong playlist hoặc đã từng nghe" activeNav="music">
   <h1 class="sr-only">Nhạc</h1>
   <nav class="music-subnav" aria-label="Nhạc">
-    <a href={`${base}music/bai-hat/`} class="music-subnav-link">Tất cả bài hát →</a>
     <a href={`${base}music/top/`} class="music-subnav-link">Top nghe nhiều →</a>
   </nav>
 
-  {allMusic.length === 0 ? (
+  {rows.length === 0 ? (
     <section class="books-empty music-theme reveal">
       <div class="books-empty-icon" aria-hidden="true">
         <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
@@ -34,146 +45,185 @@ const kindLabel = { album: 'Album', ep: 'EP', single: 'Single', ost: 'OST', comp
           <circle cx="18" cy="16" r="3"/>
         </svg>
       </div>
-      <p class="books-empty-title">Kệ nhạc đang được sắp xếp</p>
-      <p class="books-empty-desc">Album và nhạc phim sẽ sớm có mặt ở đây.</p>
+      <p class="books-empty-title">Chưa có bài hát</p>
+      <p class="books-empty-desc">Danh sách sẽ có sau lần sync đầu tiên.</p>
     </section>
   ) : (
     <>
-      <section class="reveal" style="margin-bottom: 28px;">
+      <section class="reveal" style="margin-bottom: 14px;">
         <div class="books-summary music-theme">
-          {songStats.songs > 0 && <a href={`${base}music/bai-hat/`} class="books-summary-item"><strong>{fmt(songStats.songs)}</strong><span>Bài hát</span></a>}
+          <a href={`${base}music/`} class="books-summary-item"><strong>{fmt(songStats.songs)}</strong><span>Bài hát</span></a>
           {/* Two parts that add up to the total: "listened" alone was misleading, since Spotify plays before Last.fm was connected are not recorded. */}
-          {songStats.inPlaylists > 0 && <a href={`${base}music/bai-hat/?source=playlist`} class="books-summary-item"><strong>{fmt(songStats.inPlaylists)}</strong><span>Trong playlist</span></a>}
-          {songStats.songs - songStats.inPlaylists > 0 && <a href={`${base}music/bai-hat/?source=played`} class="books-summary-item"><strong>{fmt(songStats.songs - songStats.inPlaylists)}</strong><span>Nghe ngoài playlist</span></a>}
+          {songStats.inPlaylists > 0 && <a href={`${base}music/?source=playlist`} class="books-summary-item"><strong>{fmt(songStats.inPlaylists)}</strong><span>Trong playlist</span></a>}
+          {onlyPlayed > 0 && <a href={`${base}music/?source=played`} class="books-summary-item"><strong>{fmt(onlyPlayed)}</strong><span>Nghe ngoài playlist</span></a>}
           {songStats.artists > 0 && <div class="books-summary-item"><strong>{fmt(songStats.artists)}</strong><span>Nghệ sĩ</span></div>}
           {songStats.hours > 0 && <div class="books-summary-item"><strong>{fmt(songStats.hours)}</strong><span>Giờ nhạc trong playlist</span></div>}
-          <div class="books-summary-item"><strong>{playlistCount}</strong><span>Playlist</span></div>
-          {albumCount > 0 && <div class="books-summary-item"><strong>{albumCount}</strong><span>Album</span></div>}
-          {ostCount > 0 && <div class="books-summary-item"><strong>{ostCount}</strong><span>Nhạc phim</span></div>}
         </div>
       </section>
 
+      <p class="songs-note">
+        Lượt nghe được ghi từ YouTube Music (từ 7/2025) và Last.fm (từ 19/11/2026); lượt nghe Spotify trước đó chưa có nên không hiện số lượt.
+        Một bài có nhiều bản (single, album, MV, remaster…) chỉ tính một lần.
+      </p>
 
-      <section style="margin-bottom: 24px;">
-        <div class="filter-bar">
-          <input type="text" id="search" class="filter-input" placeholder="Tìm album, nghệ sĩ, bài hát..." autocomplete="off" />
-          <select id="genre-filter" class="filter-select">
-            <option value="">Tất cả thể loại</option>
-            {genres.map(g => <option value={g}>{g}</option>)}
+      <div class="filter-bar songs-filter">
+        <input type="text" id="song-search" class="filter-input" placeholder="Tìm bài, nghệ sĩ, album..." autocomplete="off" />
+        <select id="song-source" class="filter-select">
+          <option value="">Tất cả nguồn</option>
+          <option value="playlist">Có trong playlist</option>
+          <option value="listened">Có lượt nghe ghi nhận</option>
+          <option value="played">Nghe ngoài playlist</option>
+        </select>
+        {listOptions.length > 0 && (
+          <select id="song-list" class="filter-select">
+            <option value="">Tất cả playlist</option>
+            {listOptions.map(list => <option value={list.id}>{list.title}</option>)}
           </select>
-          <select id="kind-filter" class="filter-select">
-            <option value="">Tất cả loại</option>
-            {Object.entries(kindLabel).map(([value, label]) => <option value={value}>{label}</option>)}
-          </select>
-          <select id="status-filter" class="filter-select">
-            <option value="">Tất cả trạng thái</option>
-            <option value="listening">Đang nghe</option>
-            <option value="listened">Đã nghe</option>
-            <option value="plan">Muốn nghe</option>
-          </select>
-          <select id="sort-filter" class="filter-select">
-            <option value="date">Mới nhất</option>
-            <option value="title">A → Z</option>
-            <option value="year">Năm ↓</option>
-          </select>
-        </div>
-        <p class="section-label" style="margin-top: 16px;">
-          Playlist & album — <span id="count">{allMusic.length}</span> mục
-        </p>
-      </section>
-
-      <div class="media-grid music-grid" id="media-grid" data-filter-page="music">
-        {allMusic.map((item, i) => (
-          <div class="filter-item"
-            data-title={item.data.title.toLowerCase()}
-            data-search={searchText(item.data.title, item.data, item.data.artist, item.data.favorite_tracks?.replace(/;/g, ' '))}
-            data-genre={item.data.genre.toLowerCase()}
-            data-kind={item.data.kind}
-            data-status={item.data.status}
-            data-year={item.data.year}
-            data-date={new Date(item.data.date).getTime()}>
-            <MediaCard
-              title={item.data.title}
-              type="music"
-              rating={0}
-              genre={item.data.artist}
-              year={item.data.year}
-              cover={item.data.cover}
-              status={item.data.status}
-              slug={item.id}
-              index={i}
-            />
-          </div>
-        ))}
+        )}
+        <select id="song-sort" class="filter-select">
+          <option value="plays">Nghe nhiều nhất</option>
+          <option value="name">Tên A → Z</option>
+          <option value="artist">Nghệ sĩ A → Z</option>
+          <option value="lists">Có trong nhiều playlist nhất</option>
+        </select>
       </div>
+      <p class="section-label songs-count">Bài hát — <span id="song-count">{fmt(rows.length)}</span> bài</p>
+
+      <ol class="songs-list" id="songs-list">
+        {rows.map(song => (
+          <li
+            data-search={fold(`${song.name} ${song.artists} ${song.album || ''}`)}
+            data-name={fold(song.name)}
+            data-artist={fold(song.artists)}
+            data-lists={song.playlists.length}
+            data-in={song.playlists.join(' ')}
+            data-plays={song.plays}
+            data-source={song.source}
+          >
+            <a href={song.href} target="_blank" rel="noopener noreferrer" class="song-main">
+              <span class="mt-cover">{song.cover && <img src={song.cover} alt="" loading="lazy" decoding="async" />}</span>
+              <span class="mt-copy">
+                <strong>{song.name}</strong>
+                <small>{song.artists}{song.album ? ` · ${song.album}` : ''}</small>
+              </span>
+            </a>
+            <span class="song-lists" title={song.inLists.map(l => l.title).join(', ')}>
+              {song.inLists.slice(0, 2).map(list => <a href={list.href}>{list.title}</a>)}
+              {song.inLists.length > 2 && <span>+{song.inLists.length - 2}</span>}
+              {song.inLists.length === 0 && song.youtube_id && <span class="song-yt">YouTube</span>}
+            </span>
+            <span class="song-plays">{song.plays > 0 ? <>{fmt(song.plays)} <small>lượt</small></> : ''}</span>
+            <span class="mt-time">{fmtDuration(song.duration_ms)}</span>
+          </li>
+        ))}
+      </ol>
     </>
   )}
-
-  <script>
-    function initMusicFilters() {
-      const search = document.getElementById('search') as HTMLInputElement | null;
-      const genre = document.getElementById('genre-filter') as HTMLSelectElement | null;
-      const kind = document.getElementById('kind-filter') as HTMLSelectElement | null;
-      const status = document.getElementById('status-filter') as HTMLSelectElement | null;
-      const sort = document.getElementById('sort-filter') as HTMLSelectElement | null;
-      const grid = document.getElementById('media-grid');
-      const count = document.getElementById('count');
-      if (!search || !genre || !kind || !status || !sort || !grid || !count) return;
-      if (grid.dataset.filterPage !== 'music' || grid.dataset.filterBound === 'music') return;
-      grid.dataset.filterBound = 'music';
-
-      const params = new URLSearchParams(window.location.search);
-      search.value = params.get('q') || '';
-      for (const [select, key] of [[genre, 'genre'], [kind, 'kind'], [status, 'status'], [sort, 'sort']] as const) {
-        const value = params.get(key);
-        if (value && [...select.options].some(o => o.value === value)) select.value = value;
-      }
-
-      function apply(updateAddress = true) {
-        const q = search!.value.toLowerCase();
-        const g = genre!.value.toLowerCase();
-        const k = kind!.value;
-        const s = status!.value;
-        const sv = sort!.value;
-        const items = [...grid!.querySelectorAll('.filter-item')] as HTMLElement[];
-        items.sort((a, b) => {
-          if (sv === 'title') return a.dataset.title!.localeCompare(b.dataset.title!);
-          if (sv === 'year') return parseInt(b.dataset.year!) - parseInt(a.dataset.year!);
-          return parseFloat(b.dataset.date!) - parseFloat(a.dataset.date!);
-        });
-        items.forEach(el => grid!.appendChild(el));
-        let visible = 0;
-        items.forEach(el => {
-          const ok = (!q || el.dataset.search!.includes(q)) &&
-            (!g || el.dataset.genre!.includes(g)) &&
-            (!k || el.dataset.kind === k) &&
-            (!s || el.dataset.status === s);
-          el.style.display = ok ? '' : 'none';
-          if (ok) visible++;
-        });
-        count!.textContent = String(visible);
-        if (!updateAddress) return;
-        const url = new URL(window.location.href);
-        const setParam = (key: string, value: string, fallback = '') => {
-          if (!value || value === fallback) url.searchParams.delete(key);
-          else url.searchParams.set(key, value);
-        };
-        setParam('q', search!.value.trim());
-        setParam('genre', genre!.value);
-        setParam('kind', kind!.value);
-        setParam('status', status!.value);
-        setParam('sort', sort!.value, 'date');
-        window.history.replaceState({}, '', `${url.pathname}${url.search}${url.hash}`);
-      }
-
-      apply(false);
-      search.addEventListener('input', () => apply());
-      [genre, kind, status, sort].forEach(el => el.addEventListener('change', () => apply()));
-    }
-    initMusicFilters();
-    if (document.documentElement.dataset.musicFiltersEventsBound !== 'true') {
-      document.documentElement.dataset.musicFiltersEventsBound = 'true';
-      document.addEventListener('astro:page-load', initMusicFilters);
-    }
-  </script>
 </BaseLayout>
+
+<script>
+  function initSongs() {
+    const list = document.getElementById('songs-list');
+    const search = document.getElementById('song-search') as HTMLInputElement | null;
+    const source = document.getElementById('song-source') as HTMLSelectElement | null;
+    const playlist = document.getElementById('song-list') as HTMLSelectElement | null;
+    const sort = document.getElementById('song-sort') as HTMLSelectElement | null;
+    const count = document.getElementById('song-count');
+    if (!list || !search || !source || !sort || !count || list.dataset.bound === 'true') return;
+    list.dataset.bound = 'true';
+    const items = [...list.children] as HTMLElement[];
+    const fold = (v: string) => v.toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'd');
+    const params = new URLSearchParams(location.search);
+    search.value = params.get('q') || '';
+    const selects: Array<[HTMLSelectElement | null, string]> = [[source, 'source'], [playlist, 'playlist'], [sort, 'sort']];
+    for (const [select, key] of selects) {
+      const value = params.get(key);
+      if (select && value && [...select.options].some(o => o.value === value)) select.value = value;
+    }
+
+    const matchesSource = (item: HTMLElement, wanted: string) => {
+      const s = item.dataset.source;
+      if (!wanted) return true;
+      if (wanted === 'playlist') return s === 'playlist' || s === 'both';
+      if (wanted === 'listened') return s === 'played' || s === 'both';
+      return s === 'played';
+    };
+
+    const apply = (updateUrl = true) => {
+      const q = fold(search.value.trim());
+      const wanted = source.value;
+      const inList = playlist?.value || '';
+      const s = sort.value;
+      items.sort((a, b) => {
+        if (s === 'name') return a.dataset.name!.localeCompare(b.dataset.name!);
+        if (s === 'artist') return a.dataset.artist!.localeCompare(b.dataset.artist!) || a.dataset.name!.localeCompare(b.dataset.name!);
+        if (s === 'lists') return Number(b.dataset.lists) - Number(a.dataset.lists) || a.dataset.name!.localeCompare(b.dataset.name!);
+        return Number(b.dataset.plays) - Number(a.dataset.plays) || a.dataset.name!.localeCompare(b.dataset.name!);
+      });
+      let visible = 0;
+      items.forEach(item => {
+        const ok = (!q || item.dataset.search!.includes(q)) &&
+          matchesSource(item, wanted) &&
+          (!inList || item.dataset.in!.split(' ').includes(inList));
+        item.hidden = !ok;
+        if (ok) visible++;
+        list.appendChild(item);
+      });
+      count.textContent = visible.toLocaleString('vi-VN');
+      if (!updateUrl) return;
+      const url = new URL(location.href);
+      const setParam = (key: string, value: string) => (value ? url.searchParams.set(key, value) : url.searchParams.delete(key));
+      setParam('q', search.value.trim());
+      setParam('source', wanted);
+      setParam('playlist', inList);
+      setParam('sort', s !== 'plays' ? s : '');
+      history.replaceState(history.state, '', url);
+    };
+    search.addEventListener('input', () => apply());
+    [source, playlist, sort].forEach(select => select?.addEventListener('change', () => apply()));
+    apply(false);
+  }
+  initSongs();
+  if (document.documentElement.dataset.songListEventsBound !== 'true') {
+    document.documentElement.dataset.songListEventsBound = 'true';
+    document.addEventListener('astro:page-load', initSongs);
+  }
+</script>
+
+<style>
+  .songs-note { color: var(--text-muted); font-size: 12px; line-height: 1.6; margin: 0 auto 18px; max-width: 960px; }
+  .songs-filter { margin: 0 auto 8px; max-width: 960px; }
+  .songs-count { margin: 0 auto 8px; max-width: 960px; }
+  .songs-list { display: grid; gap: 2px; list-style: none; margin: 0 auto; max-width: 960px; padding: 0; }
+  .songs-list li {
+    align-items: center;
+    border-radius: 8px;
+    display: grid;
+    gap: 12px;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 220px) 64px 44px;
+    padding: 4px 8px;
+  }
+  .songs-list li[hidden] { display: none; }
+  .songs-list li:hover { background: rgba(255, 255, 255, 0.04); }
+  .song-main { align-items: center; color: var(--text-primary); display: grid; gap: 10px; grid-template-columns: 36px minmax(0, 1fr); min-width: 0; }
+  .song-lists { display: flex; flex-wrap: wrap; gap: 4px; justify-content: flex-end; min-width: 0; }
+  .song-lists a, .song-lists span {
+    border: 1px solid var(--music-border);
+    border-radius: 6px;
+    color: var(--text-secondary);
+    font-size: 11px;
+    max-width: 120px;
+    overflow: hidden;
+    padding: 2px 6px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .song-lists a:hover { color: var(--music-color); }
+  .song-lists .song-yt { border-color: rgba(255, 80, 100, 0.35); color: #FF6B81; }
+  .song-plays { color: var(--music-color); font-family: 'Space Mono', monospace; font-size: 13px; font-weight: 700; text-align: right; }
+  .song-plays small { color: var(--text-muted); font-size: 10px; font-weight: 400; }
+  @media (max-width: 640px) {
+    .songs-list li { grid-template-columns: minmax(0, 1fr) 56px; }
+    .song-lists, .songs-list .mt-time { display: none; }
+  }
+</style>

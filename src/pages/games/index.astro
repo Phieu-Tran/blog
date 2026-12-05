@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import MediaCard from '../../components/MediaCard.astro';
+import RecentShelf from '../../components/RecentShelf.astro';
 import { getCollection } from 'astro:content';
 import { searchText } from '../../lib/altTitles';
 
@@ -36,6 +37,9 @@ const base = import.meta.env.BASE_URL;
       ))}
     </div>
   </section>
+
+  {/* Mới thêm: same shelf as the homepage */}
+  <RecentShelf collection="games" color="var(--game-color)" entries={allGames} />
 
   {/* Search + Filter */}
   <section style="margin-bottom: 24px;">

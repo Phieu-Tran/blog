@@ -1,0 +1,53 @@
+---
+// "Mới thêm" row for the Anime / Games / Films list pages: the same poster shelf as the homepage,
+// showing the entries most recently added to the site.
+import ShelfCard from './ShelfCard.astro';
+import '../styles/shelf.css';
+
+interface Props {
+  collection: 'anime' | 'games' | 'films' | 'books';
+  /** CSS color for the dot, arrows and default glow, e.g. `var(--anime-color)`. */
+  color: string;
+  entries: Array<{ id: string; data: { title: string; cover?: string; rating: number; genre: string; year: number; date: Date } }>;
+  size?: number;
+}
+const { collection, color, entries, size = 16 } = Astro.props;
+
+const recent = [...entries]
+  .sort((a, b) => new Date(b.data.date).getTime() - new Date(a.data.date).getTime())
+  .slice(0, size);
+---
+
+{recent.length > 0 && (
+  <section class="shelf list-shelf reveal" data-shelf={collection} data-view="recent" style={`--shelf-color: ${color}`}>
+    <p class="section-label">Mới thêm</p>
+    <hr class="section-divider" />
+    <div class="shelf-frame">
+      <button type="button" class="shelf-arrow prev" aria-label="Cuộn trái" data-dir="-1">‹</button>
+      <div class="shelf-track" data-track="recent">
+        {recent.map(entry => (
+          <ShelfCard
+            collection={collection}
+            slug={entry.id}
+            title={entry.data.title}
+            cover={entry.data.cover}
+            rating={Number(entry.data.rating) || 0}
+            meta={`${entry.data.genre.split(',')[0]} — ${entry.data.year}`}
+          />
+        ))}
+      </div>
+      <button type="button" class="shelf-arrow next" aria-label="Cuộn phải" data-dir="1">›</button>
+    </div>
+  </section>
+)}
+
+<script>
+  import { initShelves } from '../lib/shelfClient';
+
+  initShelves();
+  document.addEventListener('astro:page-load', initShelves);
+</script>
+
+<style>
+  .list-shelf { margin-bottom: 32px; }
+</style>
