@@ -17,6 +17,6 @@ igdb_id: 1020
 igdb_slug: grand-theft-auto-v
 igdb_url: "https://www.igdb.com/games/grand-theft-auto-v"
 igdb_score: 8.9
-igdb_updated_at: 2026-12-01
+igdb_updated_at: 2026-12-08
 ---
 

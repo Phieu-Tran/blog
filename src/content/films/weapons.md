@@ -5,7 +5,7 @@ tmdb_id: 1078605
 tmdb_type: movie
 rating: 6
 imdb_score: 7.4
-tmdb_score: 7.3
+tmdb_score: 7.2
 genre: "Phim Kinh Dị, Phim Bí Ẩn"
 year: 2025
 director: "Zach Cregger"

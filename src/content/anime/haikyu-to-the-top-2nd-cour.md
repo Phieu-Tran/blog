@@ -12,7 +12,7 @@ date: 2026-03-30
 mal_score: 8.56
 episodes_watched: 12
 episodes_total: 12
-updated_at: 2023-07-15
+updated_at: 2026-06-27
 original_title: "Haikyuu!! To the Top Part 2"
 ---
 

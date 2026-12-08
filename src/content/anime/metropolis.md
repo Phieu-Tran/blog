@@ -9,7 +9,8 @@ studio: Madhouse
 status: completed
 episodes_watched: 1
 episodes_total: 1
-cover: "https://cdn.myanimelist.net/images/anime/4/75601.jpg"
+cover: "https://cdn.myanimelist.net/images/anime/1843/160607.jpg"
 date: 2026-08-04
+updated_at: 2026-08-02
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "Norimono Oukoku BuBu ChaCha"
+title: "BuBu ChaCha"
 mal_id: 4054
 rating: 6
 genre: "Slice of Life"

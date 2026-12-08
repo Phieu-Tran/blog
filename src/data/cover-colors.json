@@ -403,6 +403,10 @@
   "cover": "https://cdn.myanimelist.net/images/anime/1818/126435.jpg",
   "color": "#81dac1"
  },
+ "anime/cyberpunk-edgerunners-2": {
+  "cover": "https://cdn.myanimelist.net/images/anime/1431/160542.jpg",
+  "color": "#f06a91"
+ },
  "anime/d-frag": {
   "cover": "https://cdn.myanimelist.net/images/anime/1662/112108.jpg",
   "color": "#81bada"
@@ -596,8 +600,8 @@
   "color": "#dabf81"
  },
  "anime/ef-a-tale-of-melodies": {
-  "cover": "https://cdn.myanimelist.net/images/anime/1675/131993.jpg",
-  "color": "#81c3da"
+  "cover": "https://cdn.myanimelist.net/images/anime/1633/160583.jpg",
+  "color": "#81c2da"
  },
  "anime/ef-a-tale-of-memories": {
   "cover": "https://cdn.myanimelist.net/images/anime/1246/107820.jpg",
@@ -895,6 +899,10 @@
   "cover": "https://cdn.myanimelist.net/images/anime/1768/93291.jpg",
   "color": "#da9481"
  },
+ "anime/im-getting-married-to-a-girl-i-hate-in-my-class": {
+  "cover": "https://cdn.myanimelist.net/images/anime/1775/147330.jpg",
+  "color": "#da9881"
+ },
  "anime/in-another-world-with-my-smartphone": {
   "cover": "https://cdn.myanimelist.net/images/anime/7/86794.jpg",
   "color": "#dab781"
@@ -1140,8 +1148,8 @@
   "color": "#da9181"
  },
  "anime/metropolis": {
-  "cover": "https://cdn.myanimelist.net/images/anime/4/75601.jpg",
-  "color": "#81c1da"
+  "cover": "https://cdn.myanimelist.net/images/anime/1843/160607.jpg",
+  "color": "#7dc5de"
  },
  "anime/millennium-actress": {
   "cover": "https://cdn.myanimelist.net/images/anime/1648/93626.jpg",
@@ -2339,6 +2347,10 @@
   "cover": "https://image.tmdb.org/t/p/w500/aByfQOQBNa4CMFwIgq3QrqY2ZHh.jpg",
   "color": "#da9b81"
  },
+ "films/clayface": {
+  "cover": "https://image.tmdb.org/t/p/w500/vyQJ8ER4DYKVrCeraQ1VGQf7Olt.jpg",
+  "color": "#f0756b"
+ },
  "films/cng-cha-tc-x": {
   "cover": "https://image.tmdb.org/t/p/w500/iexNj6uxbTG0zz6TLuzwKetFxr7.jpg",
   "color": "#79c7e2"
@@ -2612,8 +2624,8 @@
   "color": "#e5767a"
  },
  "films/inception": {
-  "cover": "https://image.tmdb.org/t/p/w500/eBtqGWtR5KUiNl6OXHLR3ri6nVm.jpg",
-  "color": "#81beda"
+  "cover": "https://image.tmdb.org/t/p/w500/bhX2wFzkbKU2cTGuhDbaUww5BDm.jpg",
+  "color": "#81bfda"
  },
  "films/interstellar": {
   "cover": "https://image.tmdb.org/t/p/w500/if4TI9LbqNIrzkoOgWjX5PZYDYe.jpg",
@@ -2952,8 +2964,8 @@
   "color": "#da9c81"
  },
  "films/one-flew-over-the-cuckoos-nest": {
-  "cover": "https://image.tmdb.org/t/p/w500/kjWsMh72V6d8KRLV4EOoSJLT1H7.jpg",
-  "color": "#da818c"
+  "cover": "https://image.tmdb.org/t/p/w500/plsE0GBF4iZbmdnadWiomZLsy87.jpg",
+  "color": "#81a2da"
  },
  "films/one-year-to-live-buy-a-man": {
   "cover": "https://image.tmdb.org/t/p/w500/lkEQXQ1YpMCzCrLOBxHLGdCHLVb.jpg",
@@ -3787,6 +3799,10 @@
   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7sly.jpg",
   "color": "#dabf81"
  },
+ "games/epic-seven": {
+  "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocses.jpg",
+  "color": "#81a5da"
+ },
  "games/final-fantasy-ix": {
   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2unc.jpg",
   "color": "#dab981"
@@ -4240,7 +4256,7 @@
   "color": "#81b7da"
  },
  "music/a-love-for-taylor-swift": {
-  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8433d4c4ea9cf43b21107fc49e",
+  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8433d4c4ea9cf43b21107fc49e",
   "color": "#eb8370"
  },
  "music/bai-hat-da-thich": {
@@ -4260,7 +4276,7 @@
   "color": "#927cdf"
  },
  "music/ckam-kam": {
-  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da848f87ee5428a4a9d78c23ec31",
+  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da848f87ee5428a4a9d78c23ec31",
   "color": null
  },
  "music/ckam-kam-playlist": {
@@ -4340,11 +4356,11 @@
   "color": "#daa081"
  },
  "music/suy-rap": {
-  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84db519b28e81e279390533b46",
+  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84db519b28e81e279390533b46",
   "color": "#daa081"
  },
  "music/suy-xiu-luon": {
-  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da842718e8720adcd3ef2628c91c",
+  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da842718e8720adcd3ef2628c91c",
   "color": "#8198da"
  },
  "music/viet-king": {

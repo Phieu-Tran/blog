@@ -15,6 +15,6 @@ date: 2026-11-19
 igdb_id: 325602
 igdb_slug: onimusha-way-of-the-sword
 igdb_url: "https://www.igdb.com/games/onimusha-way-of-the-sword"
-igdb_score: 8.6
-igdb_updated_at: 2026-12-01
+igdb_score: 8.5
+igdb_updated_at: 2026-12-08
 ---

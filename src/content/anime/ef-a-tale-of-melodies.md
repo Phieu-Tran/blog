@@ -7,11 +7,11 @@ year: 2008
 studio: Shaft
 status: completed
 episodes: 12
-cover: "https://cdn.myanimelist.net/images/anime/1675/131993.jpg"
+cover: "https://cdn.myanimelist.net/images/anime/1633/160583.jpg"
 date: 2026-03-30
 mal_score: 7.98
 episodes_watched: 12
 episodes_total: 12
-updated_at: 2021-02-01
+updated_at: 2026-06-27
 ---
 

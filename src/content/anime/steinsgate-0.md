@@ -12,6 +12,6 @@ date: 2026-03-30
 mal_score: 8.56
 episodes_watched: 23
 episodes_total: 23
-updated_at: 2021-01-31
+updated_at: 2026-06-26
 ---
 

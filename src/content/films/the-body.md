@@ -4,7 +4,7 @@ imdb_id: tt8014982
 tmdb_id: 291507
 tmdb_type: tv
 rating: 6
-tmdb_score: 8
+tmdb_score: 8.1
 genre: "Phim Bí Ẩn, Phim Chính Kịch"
 year: 2026
 director: "Quinn Shephard"

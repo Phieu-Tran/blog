@@ -12,5 +12,6 @@ episodes_total: 1
 cover: "https://cdn.myanimelist.net/images/anime/1249/117182.jpg"
 date: 2026-07-13
 original_title: "Youjo Senki Movie"
+updated_at: 2026-07-07
 ---
 

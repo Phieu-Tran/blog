@@ -11,7 +11,7 @@ year: 1975
 director: "Miloš Forman"
 status: watched
 date: 2025-10-15
-cover: "https://image.tmdb.org/t/p/w500/kjWsMh72V6d8KRLV4EOoSJLT1H7.jpg"
+cover: "https://image.tmdb.org/t/p/w500/plsE0GBF4iZbmdnadWiomZLsy87.jpg"
 original_title: "One Flew Over the Cuckoo's Nest"
 ---
 

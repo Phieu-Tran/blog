@@ -4,7 +4,7 @@ imdb_id: tt3606756
 tmdb_id: 260513
 tmdb_type: movie
 rating: 5
-tmdb_score: 7.5
+tmdb_score: 7.4
 genre: "Phim Hành Động, Phim Phiêu Lưu, Phim Hoạt Hình, Phim Gia Đình"
 year: 2018
 director: "Brad Bird"

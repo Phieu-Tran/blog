@@ -15,6 +15,6 @@ date: 2026-11-19
 igdb_id: 250618
 igdb_slug: phantom-blade-zero
 igdb_url: "https://www.igdb.com/games/phantom-blade-zero"
-igdb_score: 8.6
-igdb_updated_at: 2026-12-01
+igdb_score: 8.7
+igdb_updated_at: 2026-12-08
 ---

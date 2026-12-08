@@ -8,10 +8,10 @@ studio: "Asahi Production"
 status: completed
 cover: "https://cdn.myanimelist.net/images/anime/1768/156339.jpg"
 date: 2026-03-30
-mal_score: 8.17
+mal_score: 8.16
 episodes_watched: 12
 episodes_total: 12
-updated_at: 2026-01-19
+updated_at: 2026-11-30
 original_title: "Super no Ura de Yani Suu Futari"
 ---
 

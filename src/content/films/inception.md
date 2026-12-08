@@ -11,7 +11,7 @@ year: 2010
 director: "Christopher Nolan"
 status: watched
 date: 2025-04-25
-cover: "https://image.tmdb.org/t/p/w500/eBtqGWtR5KUiNl6OXHLR3ri6nVm.jpg"
+cover: "https://image.tmdb.org/t/p/w500/bhX2wFzkbKU2cTGuhDbaUww5BDm.jpg"
 original_title: Inception
 ---
 

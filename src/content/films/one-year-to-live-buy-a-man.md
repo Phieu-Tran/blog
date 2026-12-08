@@ -4,7 +4,7 @@ imdb_id: tt39400541
 tmdb_id: 1654940
 tmdb_type: movie
 rating: 5
-tmdb_score: 7.1
+tmdb_score: 6.9
 genre: "Phim Lãng Mạn, Phim Chính Kịch, Phim Hài"
 year: 2026
 director: "Hiroki Kazama"

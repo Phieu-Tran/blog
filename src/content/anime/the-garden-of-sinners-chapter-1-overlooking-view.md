@@ -12,5 +12,6 @@ episodes_watched: 1
 episodes_total: 1
 cover: "https://cdn.myanimelist.net/images/anime/12/21741.jpg"
 date: 2026-11-24
+updated_at: 2026-11-19
 ---
 

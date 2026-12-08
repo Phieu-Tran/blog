@@ -12,7 +12,7 @@ date: 2026-03-30
 mal_score: 7.41
 episodes_watched: 1
 episodes_total: 1
-updated_at: 2021-02-01
+updated_at: 2026-06-27
 original_title: "Kumo no Mukou, Yakusoku no Basho"
 ---
 

@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01",
-  "previous_updated": "2026-11-24",
+  "updated": "2026-12-08",
+  "previous_updated": "2026-12-01",
   "tracks": {
     "short_term": [
       {
@@ -12,6 +12,30 @@
         "prev": 1
       },
       {
+        "id": "09tAAWWRoH4Q4fJZdwAFNr",
+        "name": "SUPERCAR",
+        "artists": "Sơn Tùng M-TP",
+        "album": "SUPERCAR",
+        "cover": "https://i.scdn.co/image/ab67616d00004851fdecc480169adcc0fddeea54",
+        "prev": null
+      },
+      {
+        "id": "6swee7kAjUlfclXjUdqfmE",
+        "name": "Xin Đừng Rời Xa Anh - Truzg Remix",
+        "artists": "Lê Gia Bảo, Truzg",
+        "album": "Xin Đừng Rời Xa Anh (Truzg Remix)",
+        "cover": "https://i.scdn.co/image/ab67616d00004851a81eab735d1652209504dfea",
+        "prev": 3
+      },
+      {
+        "id": "4lueVOHishNERmtS3GDLfQ",
+        "name": "Mashup Hoạ Phận Ái Lưu x Chữ Vấn Chữ Vương - HPAL x CVOV Remix",
+        "artists": "Ca Sĩ Giấu Mặt, HPAL, CVOV",
+        "album": "Mashup Hoạ Phận Ái Lưu x Chữ Vấn Chữ Vương (HPAL x CVOV Remix)",
+        "cover": "https://i.scdn.co/image/ab67616d00004851bfdcefbecd4429118cb26150",
+        "prev": null
+      },
+      {
         "id": "7CoOFEoC3xg3iJ2srBsizf",
         "name": "Muốn anh đau",
         "artists": "Winno, Hustlang Robber",
@@ -20,20 +44,12 @@
         "prev": 2
       },
       {
-        "id": "6swee7kAjUlfclXjUdqfmE",
-        "name": "Xin Đừng Rời Xa Anh - Truzg Remix",
-        "artists": "Lê Gia Bảo, Truzg",
-        "album": "Xin Đừng Rời Xa Anh (Truzg Remix)",
-        "cover": "https://i.scdn.co/image/ab67616d00004851a81eab735d1652209504dfea",
-        "prev": null
-      },
-      {
         "id": "4Q9Vi3NqzpmGHImi6EWR5M",
         "name": "Xin Anh Đừng",
         "artists": "Emily, LK, JustaTee",
         "album": "Xin Anh Đừng",
         "cover": "https://i.scdn.co/image/ab67616d0000485107471c375790cc9f54fa443e",
-        "prev": 3
+        "prev": 4
       },
       {
         "id": "4hdOYl6xm8ry6hZzn9pBqw",
@@ -41,7 +57,7 @@
         "artists": "RAP VIỆT, Hustlang Robber, Ngắn",
         "album": "RAP VIỆT 2024, Tập 9",
         "cover": "https://i.scdn.co/image/ab67616d000048519089b8f7822a55f2f3ec46ca",
-        "prev": 4
+        "prev": 5
       },
       {
         "id": "5VTQEGo9gl0YmXtDrMKtAw",
@@ -49,7 +65,15 @@
         "artists": "Dab, sy",
         "album": "Lying to myself",
         "cover": "https://i.scdn.co/image/ab67616d0000485167e28082aac7d46f2f834c2d",
-        "prev": 5
+        "prev": 6
+      },
+      {
+        "id": "67RdpQIzE0o5E2FMISeZ8O",
+        "name": "d0n pku0nq ckj d3 s4u nku ck0 rack",
+        "artists": "phineas iu be, Xoliez, ferb iu em",
+        "album": "d0n pku0nq ckj d3 s4u nku ck0 rack",
+        "cover": "https://i.scdn.co/image/ab67616d00004851b3fb0ae594eac4cb361e6a61",
+        "prev": null
       },
       {
         "id": "1RNkETQqy5xosPUg4i5aiY",
@@ -57,7 +81,7 @@
         "artists": "YoungPuppy, Dangrangto",
         "album": "Wrong Times",
         "cover": "https://i.scdn.co/image/ab67616d00004851f895701ff726ef3750766572",
-        "prev": 9
+        "prev": 7
       },
       {
         "id": "0NbEWzChj7p6A6ZiyPvEot",
@@ -65,7 +89,7 @@
         "artists": "Obito",
         "album": "Soju Love",
         "cover": "https://i.scdn.co/image/ab67616d00004851cfc8b399be18d02e800435df",
-        "prev": 6
+        "prev": 8
       },
       {
         "id": "0oLdpAqSgmSyqzXJo4XHig",
@@ -73,7 +97,7 @@
         "artists": "MONO",
         "album": "Ôm Em Thật Lâu",
         "cover": "https://i.scdn.co/image/ab67616d000048514a7655026a9e80a95afba515",
-        "prev": 7
+        "prev": 9
       },
       {
         "id": "1ApIGNgp1azc0qB61x4GzG",
@@ -81,7 +105,7 @@
         "artists": "Hngle, Ari",
         "album": "Không Buông",
         "cover": "https://i.scdn.co/image/ab67616d000048518e2436033be92c06e4afee32",
-        "prev": 8
+        "prev": 10
       },
       {
         "id": "23sYWCrSmJ6LlYb1yZx6wB",
@@ -89,7 +113,7 @@
         "artists": "kidsai",
         "album": "YẾT",
         "cover": "https://i.scdn.co/image/ab67616d000048514276dd2e7c7ab8ff56b93007",
-        "prev": 24
+        "prev": 11
       },
       {
         "id": "27Z9T0mSWHYWSj9SNOGvyt",
@@ -97,7 +121,7 @@
         "artists": "JustaTee, Phương Ly",
         "album": "Thằng Điên",
         "cover": "https://i.scdn.co/image/ab67616d0000485102dc41ad81138aa3c53d2b98",
-        "prev": 10
+        "prev": 12
       },
       {
         "id": "27lfAtyr8kbML8L4woIeEH",
@@ -105,7 +129,7 @@
         "artists": "Shiki, Obito",
         "album": "Lặng",
         "cover": "https://i.scdn.co/image/ab67616d000048512b24d375b83af2cd46c6946c",
-        "prev": 11
+        "prev": 13
       },
       {
         "id": "3DLtPObflLQBodZN8qGODT",
@@ -113,7 +137,7 @@
         "artists": "JustaTee, BigDaddy",
         "album": "2AM",
         "cover": "https://i.scdn.co/image/ab67616d000048510b97a73cab024885e9819a9e",
-        "prev": 12
+        "prev": 14
       },
       {
         "id": "3J3nv18iIrOhca1ZWNeuyW",
@@ -121,7 +145,7 @@
         "artists": "JustaTee",
         "album": "Đã Lỡ Yêu Em Nhiều",
         "cover": "https://i.scdn.co/image/ab67616d00004851636bd3e9f31e1ea1e7bb389e",
-        "prev": 13
+        "prev": 15
       },
       {
         "id": "3MlvHVRytWiXpSHEeZVF0I",
@@ -129,7 +153,7 @@
         "artists": "RAP VIỆT, Hustlang Robber",
         "album": "RAP VIỆT 2024, Tập 13",
         "cover": "https://i.scdn.co/image/ab67616d0000485134b5ce56463eef0bec0955c9",
-        "prev": 14
+        "prev": 16
       },
       {
         "id": "4gaxEUZE4z9pJAVTSFwgQI",
@@ -137,7 +161,7 @@
         "artists": "14 Casper, Bon Nghiêm, buitruonglinh",
         "album": "SỐ KHÔNG",
         "cover": "https://i.scdn.co/image/ab67616d0000485170cb943c9a67b7eda3414366",
-        "prev": 15
+        "prev": 17
       },
       {
         "id": "5PqOLQsTBcupqI9BBUuKvd",
@@ -145,7 +169,7 @@
         "artists": "Hustlang Robber",
         "album": "IKIGAI",
         "cover": "https://i.scdn.co/image/ab67616d00004851e4b40e365bb80afa50bf2291",
-        "prev": 16
+        "prev": 18
       },
       {
         "id": "5SECCTlj48vpQarQBlwCZE",
@@ -153,7 +177,7 @@
         "artists": "Obito, Shiki",
         "album": "Đánh Đổi",
         "cover": "https://i.scdn.co/image/ab67616d00004851304f7051a18033cb3fd4524e",
-        "prev": 17
+        "prev": 19
       },
       {
         "id": "5U30iZBlmxkpHqzb1OSnBS",
@@ -161,7 +185,7 @@
         "artists": "Rhymastic",
         "album": "Yêu 5",
         "cover": "https://i.scdn.co/image/ab67616d00004851d085c32d050bc832a8075ce6",
-        "prev": 18
+        "prev": 20
       },
       {
         "id": "5wOpabdhyumRX782o8J4rS",
@@ -169,7 +193,7 @@
         "artists": "Phương Ly",
         "album": "Mặt Trời Của Em",
         "cover": "https://i.scdn.co/image/ab67616d00004851608d3c2ea187db30ea605596",
-        "prev": 19
+        "prev": 21
       },
       {
         "id": "6Ha8RlNwCXyQRWQeocHjqq",
@@ -177,7 +201,7 @@
         "artists": "SOOBIN, JustaTee",
         "album": "Vụt Tan",
         "cover": "https://i.scdn.co/image/ab67616d00004851b7826a757394f1632450d249",
-        "prev": 20
+        "prev": 22
       },
       {
         "id": "7FvtXQhi9UcSmHuUisbdzN",
@@ -185,7 +209,7 @@
         "artists": "SIVAN, Kai Đinh",
         "album": "OXO",
         "cover": "https://i.scdn.co/image/ab67616d00004851f5f34d0bcfd1f5f8166bb0d3",
-        "prev": 21
+        "prev": 23
       },
       {
         "id": "7J9l9ebYB3IEs5ea5J1M7a",
@@ -193,7 +217,7 @@
         "artists": "Da LAB, Tóc Tiên",
         "album": "Nước Mắt Em Lau Bằng Tình Yêu Mới",
         "cover": "https://i.scdn.co/image/ab67616d00004851a8841feab76e269590320623",
-        "prev": 22
+        "prev": 24
       },
       {
         "id": "7uUuftbcr94tzGOCJSM25u",
@@ -201,7 +225,7 @@
         "artists": "Low G, JustaTee",
         "album": "L2K",
         "cover": "https://i.scdn.co/image/ab67616d0000485123cf61113b6f831989e68725",
-        "prev": 23
+        "prev": 25
       },
       {
         "id": "3PJbFJImi0QMxDCUKFBfbU",
@@ -209,7 +233,39 @@
         "artists": "Winno, SpideyBoy",
         "album": "TO LOVE AND BE LOVED",
         "cover": "https://i.scdn.co/image/ab67616d00004851e81fed8af71a99406f8da772",
-        "prev": 25
+        "prev": 26
+      },
+      {
+        "id": "2trlDaxC44q00XbmQSaRII",
+        "name": "Chẳng Cần Ngày Mai - AnhVu Remix",
+        "artists": "Trungg I.U, Star Online, AnhVu",
+        "album": "Chẳng Cần Ngày Mai (AnhVu Remix)",
+        "cover": "https://i.scdn.co/image/ab67616d00004851fde43676104c2c985e87bde1",
+        "prev": null
+      },
+      {
+        "id": "5ouxRyInSdRBQubu3KTd97",
+        "name": "nếu lúc đó",
+        "artists": "tlinh, 2Pillz",
+        "album": "ái",
+        "cover": "https://i.scdn.co/image/ab67616d00004851484c56addba0e4dad8be48c9",
+        "prev": 32
+      },
+      {
+        "id": "5pZ8Kli2wnkKAxlAjtRIoa",
+        "name": "Gái Tây Gốc Việt - Air Remix",
+        "artists": "Nicole Nguyễn, Tommy Tèo, BILLY100",
+        "album": "Gái Tây Gốc Việt (Air Remix)",
+        "cover": "https://i.scdn.co/image/ab67616d00004851ce592080b580473d6c895e48",
+        "prev": null
+      },
+      {
+        "id": "6CTdPSNvUYw7UjerVIkUia",
+        "name": "xương rồng (intro)",
+        "artists": "Dangrangto, DONAL",
+        "album": "trái tim băng bó",
+        "cover": "https://i.scdn.co/image/ab67616d00004851f5ccda42421dd2d34cef2480",
+        "prev": 33
       },
       {
         "id": "72DoSwhL22gngThjKqzoYr",
@@ -217,7 +273,15 @@
         "artists": "VSTRA, TGSN, Tyronee",
         "album": "VSTRA",
         "cover": "https://i.scdn.co/image/ab67616d00004851f112c9159814c1a3376125c8",
-        "prev": 26
+        "prev": 27
+      },
+      {
+        "id": "7gpCVj0hbPn29WHNMkW3eC",
+        "name": "Họa Phận Ái Lưu - OGry Remix",
+        "artists": "Ca Sĩ Giấu Mặt, OGry",
+        "album": "Họa Phận Ái Lưu (OGry Remix)",
+        "cover": "https://i.scdn.co/image/ab67616d000048518be0be1f04a85ac4d69d8cfb",
+        "prev": null
       },
       {
         "id": "1N1YYPQ9KBEnTKNqeRsk1N",
@@ -225,7 +289,7 @@
         "artists": "Parys, Ivy",
         "album": "PARACHUTE",
         "cover": "https://i.scdn.co/image/ab67616d00004851d96e5756a19fd8a2238078bd",
-        "prev": 34
+        "prev": 28
       },
       {
         "id": "2X1uydVgHTHSJfVZ43TZUW",
@@ -241,7 +305,7 @@
         "artists": "Winno",
         "album": "Say Đắm Trong Lần Đầu",
         "cover": "https://i.scdn.co/image/ab67616d00004851cf93f409a5a7faa694d01464",
-        "prev": 43
+        "prev": 30
       },
       {
         "id": "51xTfNH5RGQania6ZJNIXm",
@@ -249,23 +313,7 @@
         "artists": "Shayda",
         "album": "iu bạn mình",
         "cover": "https://i.scdn.co/image/ab67616d00004851a6f10c1a440ada3cae1c4199",
-        "prev": null
-      },
-      {
-        "id": "5ouxRyInSdRBQubu3KTd97",
-        "name": "nếu lúc đó",
-        "artists": "tlinh, 2Pillz",
-        "album": "ái",
-        "cover": "https://i.scdn.co/image/ab67616d00004851484c56addba0e4dad8be48c9",
-        "prev": null
-      },
-      {
-        "id": "6CTdPSNvUYw7UjerVIkUia",
-        "name": "xương rồng (intro)",
-        "artists": "Dangrangto, DONAL",
-        "album": "trái tim băng bó",
-        "cover": "https://i.scdn.co/image/ab67616d00004851f5ccda42421dd2d34cef2480",
-        "prev": 27
+        "prev": 31
       },
       {
         "id": "6sIWcLjuMvOcxAfMOx1kbB",
@@ -273,7 +321,7 @@
         "artists": "Coldzy, Minsicko, tlinh",
         "album": "MEDICINE",
         "cover": "https://i.scdn.co/image/ab67616d0000485196614bf6a93e28886132e4ef",
-        "prev": null
+        "prev": 34
       },
       {
         "id": "6xVI30DUktRteCJev4bX7X",
@@ -281,23 +329,7 @@
         "artists": "Karik, Orange",
         "album": "Vô Thường",
         "cover": "https://i.scdn.co/image/ab67616d00004851779d339a9d687ecb4b924344",
-        "prev": 28
-      },
-      {
-        "id": "2D5qKyUXNK6j3UFQt7lac0",
-        "name": "Cần Gì Hơn - Teddy Doox Remix",
-        "artists": "Tiên Tiên, JustaTee",
-        "album": "Cần Gì Hơn (The Remixes)",
-        "cover": "https://i.scdn.co/image/ab67616d0000485181b4a71b8fc8974345deb125",
-        "prev": 42
-      },
-      {
-        "id": "2ppLwHSMgDGEQ5c8o6nAX2",
-        "name": "Simp Gái 808",
-        "artists": "Low G",
-        "album": "Simp Gái 808",
-        "cover": "https://i.scdn.co/image/ab67616d000048511d66c4676b09e84c90333a14",
-        "prev": 47
+        "prev": 35
       },
       {
         "id": "7Ap1JyVKsS8dWQgyKUCUwy",
@@ -305,6 +337,46 @@
         "artists": "SIVAN",
         "album": "Để Dành Khi Thức Giấc",
         "cover": "https://i.scdn.co/image/ab67616d000048519a0ff03474080bc4e58f2fda",
+        "prev": 38
+      },
+      {
+        "id": "2D5qKyUXNK6j3UFQt7lac0",
+        "name": "Cần Gì Hơn - Teddy Doox Remix",
+        "artists": "Tiên Tiên, JustaTee",
+        "album": "Cần Gì Hơn (The Remixes)",
+        "cover": "https://i.scdn.co/image/ab67616d0000485181b4a71b8fc8974345deb125",
+        "prev": 36
+      },
+      {
+        "id": "2ppLwHSMgDGEQ5c8o6nAX2",
+        "name": "Simp Gái 808",
+        "artists": "Low G",
+        "album": "Simp Gái 808",
+        "cover": "https://i.scdn.co/image/ab67616d000048511d66c4676b09e84c90333a14",
+        "prev": 37
+      },
+      {
+        "id": "3BYHTCmFiFESQr7ln8vKmx",
+        "name": "Mở Lòng Vì Ai - Em Thua Cô Ta - Remix",
+        "artists": "Ngoc Han, Truzg, 1988s Entertainment",
+        "album": "Mở Lòng Vì Ai - Em Thua Cô Ta (Remix)",
+        "cover": "https://i.scdn.co/image/ab67616d00004851f9baa01ac6f3c0dbb21d3adf",
+        "prev": null
+      },
+      {
+        "id": "6h3zw6yLZQl8Fbykzuj6vD",
+        "name": "Nắng Dưới Chân Mây - HuyPT Remix",
+        "artists": "Nguyễn Hữu Kha",
+        "album": "Nắng Dưới Chân Mây (HuyPT Remix)",
+        "cover": "https://i.scdn.co/image/ab67616d0000485163f415beb85d53f87547ba8f",
+        "prev": null
+      },
+      {
+        "id": "7MhwiWsdunQaWuGjarvfJV",
+        "name": "Em Thua Cô Ta - ACV Remix",
+        "artists": "Min Quỳnh Anh, ACV",
+        "album": "Em Thua Cô Ta",
+        "cover": "https://i.scdn.co/image/ab67616d00004851dfc98e24e99a68aa114fc82e",
         "prev": null
       },
       {
@@ -313,7 +385,7 @@
         "artists": "Wxrdie",
         "album": "THE WXRDIES",
         "cover": "https://i.scdn.co/image/ab67616d00004851f3b9c8061be9fc0bdebad64e",
-        "prev": 32
+        "prev": 39
       },
       {
         "id": "0tGmDUHDoT8pxYhgAT3yNG",
@@ -321,7 +393,7 @@
         "artists": "Wren Evans, itsnk",
         "album": "LOI CHOI: The Neo Pop Punk",
         "cover": "https://i.scdn.co/image/ab67616d0000485171d5ffe4407f913393ecdd11",
-        "prev": 33
+        "prev": 40
       },
       {
         "id": "265hQASPY3HFmUH38zZrSK",
@@ -329,79 +401,7 @@
         "artists": "Dangrangto, DONAL",
         "album": "MOIEM",
         "cover": "https://i.scdn.co/image/ab67616d000048517e97b87560a9ec3e4168ee91",
-        "prev": 39
-      },
-      {
-        "id": "354swDEk1Zdo9y57fEqmRg",
-        "name": "ĐOÁ HOA",
-        "artists": "TeuYungBoy, BIG WIND, DONAL",
-        "album": "ĐOÁ HOA",
-        "cover": "https://i.scdn.co/image/ab67616d000048519fe6dad2fc0f6a780edd1462",
-        "prev": 48
-      },
-      {
-        "id": "3Xxv7R3kgi4ahSvmCHqhE3",
-        "name": "If You Said So - Remix",
-        "artists": "Coldzy, tlinh, 2Pillz",
-        "album": "If You Said So (Remix)",
-        "cover": "https://i.scdn.co/image/ab67616d000048510367b3273da9ee5398a3eaee",
-        "prev": null
-      },
-      {
-        "id": "3eJr9Z8KZuOTRblAeJi2zB",
-        "name": "The One For Me",
-        "artists": "KayC, VSTRA, Machiot",
-        "album": "THE ONE",
-        "cover": "https://i.scdn.co/image/ab67616d000048517e8684ff732eff1382f3041f",
-        "prev": null
-      },
-      {
-        "id": "4amB7RUFJpyVgObSettDHG",
-        "name": "Tiếc Làm Gì?",
-        "artists": "Parys",
-        "album": "Tiếc Làm Gì?",
-        "cover": "https://i.scdn.co/image/ab67616d00004851534a658ee211c7186d3c4625",
-        "prev": null
-      },
-      {
-        "id": "4qYfRfSxsmhJ1WMaywtLyI",
-        "name": "Từng Quen",
-        "artists": "Wren Evans, itsnk",
-        "album": "LOI CHOI: The Neo Pop Punk",
-        "cover": "https://i.scdn.co/image/ab67616d0000485171d5ffe4407f913393ecdd11",
-        "prev": null
-      },
-      {
-        "id": "06eBrjCpPiu0aUOrl6rBn6",
-        "name": "uocgicoaynoiyeutoi",
-        "artists": "Lil Liem",
-        "album": "uocgicoaynoiyeutoi",
-        "cover": "https://i.scdn.co/image/ab67616d00004851bb9c3ced807d2a4ef2058822",
-        "prev": 30
-      },
-      {
-        "id": "0HoW6vYSTE9eutD16ZpXv0",
-        "name": "If You Said So (feat. Wxrdie & 2Pillz)",
-        "artists": "Coldzy, 2Pillz, Wxrdie",
-        "album": "If You Said So (feat. Wxrdie & 2Pillz)",
-        "cover": "https://i.scdn.co/image/ab67616d0000485192ac31547ecab75700e6c336",
-        "prev": 31
-      },
-      {
-        "id": "0t0vwRx1XyFABtlnwabBcM",
-        "name": "Anh Đau Từ Lúc Em Đi (Remix)",
-        "artists": "Duzme Music, Trần Mạnh Cường",
-        "album": "Anh Đau Từ Lúc Em Đi (Remix)",
-        "cover": "https://i.scdn.co/image/ab67616d00004851b06d8ad774322e3a7de3eddf",
-        "prev": null
-      },
-      {
-        "id": "1S2CJruGeO5ZJmOFP87KMP",
-        "name": "NGÂY THER",
-        "artists": "kidsai, VSTRA, WHENITSASUNNIDAY",
-        "album": "YẾT",
-        "cover": "https://i.scdn.co/image/ab67616d000048514276dd2e7c7ab8ff56b93007",
-        "prev": 35
+        "prev": 41
       }
     ],
     "medium_term": [
@@ -414,6 +414,30 @@
         "prev": 1
       },
       {
+        "id": "09tAAWWRoH4Q4fJZdwAFNr",
+        "name": "SUPERCAR",
+        "artists": "Sơn Tùng M-TP",
+        "album": "SUPERCAR",
+        "cover": "https://i.scdn.co/image/ab67616d00004851fdecc480169adcc0fddeea54",
+        "prev": null
+      },
+      {
+        "id": "6swee7kAjUlfclXjUdqfmE",
+        "name": "Xin Đừng Rời Xa Anh - Truzg Remix",
+        "artists": "Lê Gia Bảo, Truzg",
+        "album": "Xin Đừng Rời Xa Anh (Truzg Remix)",
+        "cover": "https://i.scdn.co/image/ab67616d00004851a81eab735d1652209504dfea",
+        "prev": 3
+      },
+      {
+        "id": "4lueVOHishNERmtS3GDLfQ",
+        "name": "Mashup Hoạ Phận Ái Lưu x Chữ Vấn Chữ Vương - HPAL x CVOV Remix",
+        "artists": "Ca Sĩ Giấu Mặt, HPAL, CVOV",
+        "album": "Mashup Hoạ Phận Ái Lưu x Chữ Vấn Chữ Vương (HPAL x CVOV Remix)",
+        "cover": "https://i.scdn.co/image/ab67616d00004851bfdcefbecd4429118cb26150",
+        "prev": null
+      },
+      {
         "id": "7CoOFEoC3xg3iJ2srBsizf",
         "name": "Muốn anh đau",
         "artists": "Winno, Hustlang Robber",
@@ -422,20 +446,12 @@
         "prev": 2
       },
       {
-        "id": "6swee7kAjUlfclXjUdqfmE",
-        "name": "Xin Đừng Rời Xa Anh - Truzg Remix",
-        "artists": "Lê Gia Bảo, Truzg",
-        "album": "Xin Đừng Rời Xa Anh (Truzg Remix)",
-        "cover": "https://i.scdn.co/image/ab67616d00004851a81eab735d1652209504dfea",
-        "prev": null
-      },
-      {
         "id": "4Q9Vi3NqzpmGHImi6EWR5M",
         "name": "Xin Anh Đừng",
         "artists": "Emily, LK, JustaTee",
         "album": "Xin Anh Đừng",
         "cover": "https://i.scdn.co/image/ab67616d0000485107471c375790cc9f54fa443e",
-        "prev": 3
+        "prev": 4
       },
       {
         "id": "4hdOYl6xm8ry6hZzn9pBqw",
@@ -443,7 +459,7 @@
         "artists": "RAP VIỆT, Hustlang Robber, Ngắn",
         "album": "RAP VIỆT 2024, Tập 9",
         "cover": "https://i.scdn.co/image/ab67616d000048519089b8f7822a55f2f3ec46ca",
-        "prev": 4
+        "prev": 5
       },
       {
         "id": "5VTQEGo9gl0YmXtDrMKtAw",
@@ -451,7 +467,15 @@
         "artists": "Dab, sy",
         "album": "Lying to myself",
         "cover": "https://i.scdn.co/image/ab67616d0000485167e28082aac7d46f2f834c2d",
-        "prev": 5
+        "prev": 6
+      },
+      {
+        "id": "67RdpQIzE0o5E2FMISeZ8O",
+        "name": "d0n pku0nq ckj d3 s4u nku ck0 rack",
+        "artists": "phineas iu be, Xoliez, ferb iu em",
+        "album": "d0n pku0nq ckj d3 s4u nku ck0 rack",
+        "cover": "https://i.scdn.co/image/ab67616d00004851b3fb0ae594eac4cb361e6a61",
+        "prev": null
       },
       {
         "id": "1RNkETQqy5xosPUg4i5aiY",
@@ -459,7 +483,7 @@
         "artists": "YoungPuppy, Dangrangto",
         "album": "Wrong Times",
         "cover": "https://i.scdn.co/image/ab67616d00004851f895701ff726ef3750766572",
-        "prev": 9
+        "prev": 7
       },
       {
         "id": "0NbEWzChj7p6A6ZiyPvEot",
@@ -467,7 +491,7 @@
         "artists": "Obito",
         "album": "Soju Love",
         "cover": "https://i.scdn.co/image/ab67616d00004851cfc8b399be18d02e800435df",
-        "prev": 6
+        "prev": 8
       },
       {
         "id": "0oLdpAqSgmSyqzXJo4XHig",
@@ -475,7 +499,7 @@
         "artists": "MONO",
         "album": "Ôm Em Thật Lâu",
         "cover": "https://i.scdn.co/image/ab67616d000048514a7655026a9e80a95afba515",
-        "prev": 7
+        "prev": 9
       },
       {
         "id": "1ApIGNgp1azc0qB61x4GzG",
@@ -483,7 +507,7 @@
         "artists": "Hngle, Ari",
         "album": "Không Buông",
         "cover": "https://i.scdn.co/image/ab67616d000048518e2436033be92c06e4afee32",
-        "prev": 8
+        "prev": 10
       },
       {
         "id": "23sYWCrSmJ6LlYb1yZx6wB",
@@ -491,7 +515,7 @@
         "artists": "kidsai",
         "album": "YẾT",
         "cover": "https://i.scdn.co/image/ab67616d000048514276dd2e7c7ab8ff56b93007",
-        "prev": 24
+        "prev": 11
       },
       {
         "id": "27Z9T0mSWHYWSj9SNOGvyt",
@@ -499,7 +523,7 @@
         "artists": "JustaTee, Phương Ly",
         "album": "Thằng Điên",
         "cover": "https://i.scdn.co/image/ab67616d0000485102dc41ad81138aa3c53d2b98",
-        "prev": 10
+        "prev": 12
       },
       {
         "id": "27lfAtyr8kbML8L4woIeEH",
@@ -507,7 +531,7 @@
         "artists": "Shiki, Obito",
         "album": "Lặng",
         "cover": "https://i.scdn.co/image/ab67616d000048512b24d375b83af2cd46c6946c",
-        "prev": 11
+        "prev": 13
       },
       {
         "id": "3DLtPObflLQBodZN8qGODT",
@@ -515,7 +539,7 @@
         "artists": "JustaTee, BigDaddy",
         "album": "2AM",
         "cover": "https://i.scdn.co/image/ab67616d000048510b97a73cab024885e9819a9e",
-        "prev": 12
+        "prev": 14
       },
       {
         "id": "3J3nv18iIrOhca1ZWNeuyW",
@@ -523,7 +547,7 @@
         "artists": "JustaTee",
         "album": "Đã Lỡ Yêu Em Nhiều",
         "cover": "https://i.scdn.co/image/ab67616d00004851636bd3e9f31e1ea1e7bb389e",
-        "prev": 13
+        "prev": 15
       },
       {
         "id": "3MlvHVRytWiXpSHEeZVF0I",
@@ -531,7 +555,7 @@
         "artists": "RAP VIỆT, Hustlang Robber",
         "album": "RAP VIỆT 2024, Tập 13",
         "cover": "https://i.scdn.co/image/ab67616d0000485134b5ce56463eef0bec0955c9",
-        "prev": 14
+        "prev": 16
       },
       {
         "id": "4gaxEUZE4z9pJAVTSFwgQI",
@@ -539,7 +563,7 @@
         "artists": "14 Casper, Bon Nghiêm, buitruonglinh",
         "album": "SỐ KHÔNG",
         "cover": "https://i.scdn.co/image/ab67616d0000485170cb943c9a67b7eda3414366",
-        "prev": 15
+        "prev": 17
       },
       {
         "id": "5PqOLQsTBcupqI9BBUuKvd",
@@ -547,7 +571,7 @@
         "artists": "Hustlang Robber",
         "album": "IKIGAI",
         "cover": "https://i.scdn.co/image/ab67616d00004851e4b40e365bb80afa50bf2291",
-        "prev": 16
+        "prev": 18
       },
       {
         "id": "5SECCTlj48vpQarQBlwCZE",
@@ -555,7 +579,7 @@
         "artists": "Obito, Shiki",
         "album": "Đánh Đổi",
         "cover": "https://i.scdn.co/image/ab67616d00004851304f7051a18033cb3fd4524e",
-        "prev": 17
+        "prev": 19
       },
       {
         "id": "5U30iZBlmxkpHqzb1OSnBS",
@@ -563,7 +587,7 @@
         "artists": "Rhymastic",
         "album": "Yêu 5",
         "cover": "https://i.scdn.co/image/ab67616d00004851d085c32d050bc832a8075ce6",
-        "prev": 18
+        "prev": 20
       },
       {
         "id": "5wOpabdhyumRX782o8J4rS",
@@ -571,7 +595,7 @@
         "artists": "Phương Ly",
         "album": "Mặt Trời Của Em",
         "cover": "https://i.scdn.co/image/ab67616d00004851608d3c2ea187db30ea605596",
-        "prev": 19
+        "prev": 21
       },
       {
         "id": "6Ha8RlNwCXyQRWQeocHjqq",
@@ -579,7 +603,7 @@
         "artists": "SOOBIN, JustaTee",
         "album": "Vụt Tan",
         "cover": "https://i.scdn.co/image/ab67616d00004851b7826a757394f1632450d249",
-        "prev": 20
+        "prev": 22
       },
       {
         "id": "7FvtXQhi9UcSmHuUisbdzN",
@@ -587,7 +611,7 @@
         "artists": "SIVAN, Kai Đinh",
         "album": "OXO",
         "cover": "https://i.scdn.co/image/ab67616d00004851f5f34d0bcfd1f5f8166bb0d3",
-        "prev": 21
+        "prev": 23
       },
       {
         "id": "7J9l9ebYB3IEs5ea5J1M7a",
@@ -595,7 +619,7 @@
         "artists": "Da LAB, Tóc Tiên",
         "album": "Nước Mắt Em Lau Bằng Tình Yêu Mới",
         "cover": "https://i.scdn.co/image/ab67616d00004851a8841feab76e269590320623",
-        "prev": 22
+        "prev": 24
       },
       {
         "id": "7uUuftbcr94tzGOCJSM25u",
@@ -603,7 +627,7 @@
         "artists": "Low G, JustaTee",
         "album": "L2K",
         "cover": "https://i.scdn.co/image/ab67616d0000485123cf61113b6f831989e68725",
-        "prev": 23
+        "prev": 25
       },
       {
         "id": "3PJbFJImi0QMxDCUKFBfbU",
@@ -611,7 +635,23 @@
         "artists": "Winno, SpideyBoy",
         "album": "TO LOVE AND BE LOVED",
         "cover": "https://i.scdn.co/image/ab67616d00004851e81fed8af71a99406f8da772",
-        "prev": 25
+        "prev": 26
+      },
+      {
+        "id": "2trlDaxC44q00XbmQSaRII",
+        "name": "Chẳng Cần Ngày Mai - AnhVu Remix",
+        "artists": "Trungg I.U, Star Online, AnhVu",
+        "album": "Chẳng Cần Ngày Mai (AnhVu Remix)",
+        "cover": "https://i.scdn.co/image/ab67616d00004851fde43676104c2c985e87bde1",
+        "prev": null
+      },
+      {
+        "id": "5pZ8Kli2wnkKAxlAjtRIoa",
+        "name": "Gái Tây Gốc Việt - Air Remix",
+        "artists": "Nicole Nguyễn, Tommy Tèo, BILLY100",
+        "album": "Gái Tây Gốc Việt (Air Remix)",
+        "cover": "https://i.scdn.co/image/ab67616d00004851ce592080b580473d6c895e48",
+        "prev": null
       },
       {
         "id": "72DoSwhL22gngThjKqzoYr",
@@ -619,7 +659,15 @@
         "artists": "VSTRA, TGSN, Tyronee",
         "album": "VSTRA",
         "cover": "https://i.scdn.co/image/ab67616d00004851f112c9159814c1a3376125c8",
-        "prev": 26
+        "prev": 27
+      },
+      {
+        "id": "7gpCVj0hbPn29WHNMkW3eC",
+        "name": "Họa Phận Ái Lưu - OGry Remix",
+        "artists": "Ca Sĩ Giấu Mặt, OGry",
+        "album": "Họa Phận Ái Lưu (OGry Remix)",
+        "cover": "https://i.scdn.co/image/ab67616d000048518be0be1f04a85ac4d69d8cfb",
+        "prev": null
       },
       {
         "id": "1N1YYPQ9KBEnTKNqeRsk1N",
@@ -627,7 +675,7 @@
         "artists": "Parys, Ivy",
         "album": "PARACHUTE",
         "cover": "https://i.scdn.co/image/ab67616d00004851d96e5756a19fd8a2238078bd",
-        "prev": 34
+        "prev": 28
       },
       {
         "id": "2X1uydVgHTHSJfVZ43TZUW",
@@ -643,7 +691,7 @@
         "artists": "Winno",
         "album": "Say Đắm Trong Lần Đầu",
         "cover": "https://i.scdn.co/image/ab67616d00004851cf93f409a5a7faa694d01464",
-        "prev": 43
+        "prev": 30
       },
       {
         "id": "51xTfNH5RGQania6ZJNIXm",
@@ -651,7 +699,7 @@
         "artists": "Shayda",
         "album": "iu bạn mình",
         "cover": "https://i.scdn.co/image/ab67616d00004851a6f10c1a440ada3cae1c4199",
-        "prev": null
+        "prev": 31
       },
       {
         "id": "5ouxRyInSdRBQubu3KTd97",
@@ -659,7 +707,7 @@
         "artists": "tlinh, 2Pillz",
         "album": "ái",
         "cover": "https://i.scdn.co/image/ab67616d00004851484c56addba0e4dad8be48c9",
-        "prev": null
+        "prev": 32
       },
       {
         "id": "6CTdPSNvUYw7UjerVIkUia",
@@ -667,7 +715,7 @@
         "artists": "Dangrangto, DONAL",
         "album": "trái tim băng bó",
         "cover": "https://i.scdn.co/image/ab67616d00004851f5ccda42421dd2d34cef2480",
-        "prev": 27
+        "prev": 33
       },
       {
         "id": "6sIWcLjuMvOcxAfMOx1kbB",
@@ -675,7 +723,7 @@
         "artists": "Coldzy, Minsicko, tlinh",
         "album": "MEDICINE",
         "cover": "https://i.scdn.co/image/ab67616d0000485196614bf6a93e28886132e4ef",
-        "prev": null
+        "prev": 34
       },
       {
         "id": "6xVI30DUktRteCJev4bX7X",
@@ -683,7 +731,7 @@
         "artists": "Karik, Orange",
         "album": "Vô Thường",
         "cover": "https://i.scdn.co/image/ab67616d00004851779d339a9d687ecb4b924344",
-        "prev": 28
+        "prev": 35
       },
       {
         "id": "2D5qKyUXNK6j3UFQt7lac0",
@@ -691,7 +739,7 @@
         "artists": "Tiên Tiên, JustaTee",
         "album": "Cần Gì Hơn (The Remixes)",
         "cover": "https://i.scdn.co/image/ab67616d0000485181b4a71b8fc8974345deb125",
-        "prev": 42
+        "prev": 36
       },
       {
         "id": "2ppLwHSMgDGEQ5c8o6nAX2",
@@ -699,7 +747,23 @@
         "artists": "Low G",
         "album": "Simp Gái 808",
         "cover": "https://i.scdn.co/image/ab67616d000048511d66c4676b09e84c90333a14",
-        "prev": 47
+        "prev": 37
+      },
+      {
+        "id": "3BYHTCmFiFESQr7ln8vKmx",
+        "name": "Mở Lòng Vì Ai - Em Thua Cô Ta - Remix",
+        "artists": "Ngoc Han, Truzg, 1988s Entertainment",
+        "album": "Mở Lòng Vì Ai - Em Thua Cô Ta (Remix)",
+        "cover": "https://i.scdn.co/image/ab67616d00004851f9baa01ac6f3c0dbb21d3adf",
+        "prev": null
+      },
+      {
+        "id": "6h3zw6yLZQl8Fbykzuj6vD",
+        "name": "Nắng Dưới Chân Mây - HuyPT Remix",
+        "artists": "Nguyễn Hữu Kha",
+        "album": "Nắng Dưới Chân Mây (HuyPT Remix)",
+        "cover": "https://i.scdn.co/image/ab67616d0000485163f415beb85d53f87547ba8f",
+        "prev": null
       },
       {
         "id": "7Ap1JyVKsS8dWQgyKUCUwy",
@@ -707,6 +771,14 @@
         "artists": "SIVAN",
         "album": "Để Dành Khi Thức Giấc",
         "cover": "https://i.scdn.co/image/ab67616d000048519a0ff03474080bc4e58f2fda",
+        "prev": 38
+      },
+      {
+        "id": "7MhwiWsdunQaWuGjarvfJV",
+        "name": "Em Thua Cô Ta - ACV Remix",
+        "artists": "Min Quỳnh Anh, ACV",
+        "album": "Em Thua Cô Ta",
+        "cover": "https://i.scdn.co/image/ab67616d00004851dfc98e24e99a68aa114fc82e",
         "prev": null
       },
       {
@@ -715,7 +787,7 @@
         "artists": "Wxrdie",
         "album": "THE WXRDIES",
         "cover": "https://i.scdn.co/image/ab67616d00004851f3b9c8061be9fc0bdebad64e",
-        "prev": 32
+        "prev": 39
       },
       {
         "id": "0tGmDUHDoT8pxYhgAT3yNG",
@@ -723,7 +795,7 @@
         "artists": "Wren Evans, itsnk",
         "album": "LOI CHOI: The Neo Pop Punk",
         "cover": "https://i.scdn.co/image/ab67616d0000485171d5ffe4407f913393ecdd11",
-        "prev": 33
+        "prev": 40
       },
       {
         "id": "265hQASPY3HFmUH38zZrSK",
@@ -731,79 +803,7 @@
         "artists": "Dangrangto, DONAL",
         "album": "MOIEM",
         "cover": "https://i.scdn.co/image/ab67616d000048517e97b87560a9ec3e4168ee91",
-        "prev": 39
-      },
-      {
-        "id": "354swDEk1Zdo9y57fEqmRg",
-        "name": "ĐOÁ HOA",
-        "artists": "TeuYungBoy, BIG WIND, DONAL",
-        "album": "ĐOÁ HOA",
-        "cover": "https://i.scdn.co/image/ab67616d000048519fe6dad2fc0f6a780edd1462",
-        "prev": 48
-      },
-      {
-        "id": "3Xxv7R3kgi4ahSvmCHqhE3",
-        "name": "If You Said So - Remix",
-        "artists": "Coldzy, tlinh, 2Pillz",
-        "album": "If You Said So (Remix)",
-        "cover": "https://i.scdn.co/image/ab67616d000048510367b3273da9ee5398a3eaee",
-        "prev": null
-      },
-      {
-        "id": "3eJr9Z8KZuOTRblAeJi2zB",
-        "name": "The One For Me",
-        "artists": "KayC, VSTRA, Machiot",
-        "album": "THE ONE",
-        "cover": "https://i.scdn.co/image/ab67616d000048517e8684ff732eff1382f3041f",
-        "prev": null
-      },
-      {
-        "id": "4amB7RUFJpyVgObSettDHG",
-        "name": "Tiếc Làm Gì?",
-        "artists": "Parys",
-        "album": "Tiếc Làm Gì?",
-        "cover": "https://i.scdn.co/image/ab67616d00004851534a658ee211c7186d3c4625",
-        "prev": null
-      },
-      {
-        "id": "4qYfRfSxsmhJ1WMaywtLyI",
-        "name": "Từng Quen",
-        "artists": "Wren Evans, itsnk",
-        "album": "LOI CHOI: The Neo Pop Punk",
-        "cover": "https://i.scdn.co/image/ab67616d0000485171d5ffe4407f913393ecdd11",
-        "prev": null
-      },
-      {
-        "id": "06eBrjCpPiu0aUOrl6rBn6",
-        "name": "uocgicoaynoiyeutoi",
-        "artists": "Lil Liem",
-        "album": "uocgicoaynoiyeutoi",
-        "cover": "https://i.scdn.co/image/ab67616d00004851bb9c3ced807d2a4ef2058822",
-        "prev": 30
-      },
-      {
-        "id": "0HoW6vYSTE9eutD16ZpXv0",
-        "name": "If You Said So (feat. Wxrdie & 2Pillz)",
-        "artists": "Coldzy, 2Pillz, Wxrdie",
-        "album": "If You Said So (feat. Wxrdie & 2Pillz)",
-        "cover": "https://i.scdn.co/image/ab67616d0000485192ac31547ecab75700e6c336",
-        "prev": 31
-      },
-      {
-        "id": "0t0vwRx1XyFABtlnwabBcM",
-        "name": "Anh Đau Từ Lúc Em Đi (Remix)",
-        "artists": "Duzme Music, Trần Mạnh Cường",
-        "album": "Anh Đau Từ Lúc Em Đi (Remix)",
-        "cover": "https://i.scdn.co/image/ab67616d00004851b06d8ad774322e3a7de3eddf",
-        "prev": null
-      },
-      {
-        "id": "1S2CJruGeO5ZJmOFP87KMP",
-        "name": "NGÂY THER",
-        "artists": "kidsai, VSTRA, WHENITSASUNNIDAY",
-        "album": "YẾT",
-        "cover": "https://i.scdn.co/image/ab67616d000048514276dd2e7c7ab8ff56b93007",
-        "prev": 35
+        "prev": 41
       }
     ],
     "long_term": [
@@ -909,7 +909,7 @@
         "artists": "Pháo",
         "album": "SỰ NGHIỆP CHƯỚNG",
         "cover": "https://i.scdn.co/image/ab67616d000048517ba530da5d76ba5b4f499f71",
-        "prev": 14
+        "prev": 13
       },
       {
         "id": "6E3P4uOfKHYXJLK6Q3s0Tj",
@@ -917,7 +917,7 @@
         "artists": "JustaTee, Binz",
         "album": "Cơn Mưa Cuối",
         "cover": "https://i.scdn.co/image/ab67616d0000485122612841829252b1f3018c2e",
-        "prev": 13
+        "prev": 14
       },
       {
         "id": "2OSjnBrQQ0CNKxIUM2GQDk",
@@ -933,7 +933,7 @@
         "artists": "Obito, Shiki, VSTRA",
         "album": "Đánh Đổi",
         "cover": "https://i.scdn.co/image/ab67616d00004851504ea82d1a67479a9a453d94",
-        "prev": 17
+        "prev": 16
       },
       {
         "id": "2gaAcgDNzxHMgYO5SmsY0I",
@@ -941,7 +941,7 @@
         "artists": "JustaTee",
         "album": "Bâng Khuâng",
         "cover": "https://i.scdn.co/image/ab67616d00004851fcd538539e39030a4b00f37a",
-        "prev": 16
+        "prev": 17
       },
       {
         "id": "3vIkVVbhpMvsOJ1BKWT0nT",
@@ -952,12 +952,20 @@
         "prev": 18
       },
       {
+        "id": "09tAAWWRoH4Q4fJZdwAFNr",
+        "name": "SUPERCAR",
+        "artists": "Sơn Tùng M-TP",
+        "album": "SUPERCAR",
+        "cover": "https://i.scdn.co/image/ab67616d00004851fdecc480169adcc0fddeea54",
+        "prev": null
+      },
+      {
         "id": "4fgxryw2StsQ6BCZj5cOZk",
         "name": "Trả Cho Anh - Remix",
         "artists": "H2O Remix, Nguyễn Thạc Bảo Ngọc, QKhanh",
         "album": "Trả Cho Anh (Remix)",
         "cover": "https://i.scdn.co/image/ab67616d000048517d06f61c077bacd3ac2bb735",
-        "prev": 20
+        "prev": 19
       },
       {
         "id": "4q30531SajMH1tkJ92p0Ua",
@@ -965,7 +973,7 @@
         "artists": "Shiki",
         "album": "Lặng",
         "cover": "https://i.scdn.co/image/ab67616d000048511e83512092226ebe38fee806",
-        "prev": 21
+        "prev": 20
       },
       {
         "id": "4jXXUVMCdIkAOFOkRfaljV",
@@ -973,7 +981,7 @@
         "artists": "Shiki",
         "album": "Lặng",
         "cover": "https://i.scdn.co/image/ab67616d000048511e83512092226ebe38fee806",
-        "prev": 22
+        "prev": 21
       },
       {
         "id": "5RMEGyua7W8k0jJ9lzVnuy",
@@ -981,7 +989,7 @@
         "artists": "Noo Phước Thịnh, Làn Sóng Xanh, Châu Đăng Khoa",
         "album": "Yêu Phải Như Vậy",
         "cover": "https://i.scdn.co/image/ab67616d0000485131683c114044dae9e1302adf",
-        "prev": 23
+        "prev": 22
       },
       {
         "id": "5crFSet0WflVyzRs8P0J4I",
@@ -989,7 +997,7 @@
         "artists": "Shiki",
         "album": "Lặng",
         "cover": "https://i.scdn.co/image/ab67616d000048511e83512092226ebe38fee806",
-        "prev": 24
+        "prev": 23
       },
       {
         "id": "3xJZJWzWtG6z3tSh1kIvYR",
@@ -997,7 +1005,7 @@
         "artists": "Shiki, Obito",
         "album": "Lặng",
         "cover": "https://i.scdn.co/image/ab67616d000048511e83512092226ebe38fee806",
-        "prev": 25
+        "prev": 24
       },
       {
         "id": "5ZFkQ67FtnmtWLVh2AkAhi",
@@ -1005,7 +1013,7 @@
         "artists": "ANH TRAI \"SAY HI\", Anh Tú",
         "album": "ANH TRAI \"SAY HI\", Chung Kết 1",
         "cover": "https://i.scdn.co/image/ab67616d00004851b39ab04435a853e95c45504f",
-        "prev": 26
+        "prev": 25
       },
       {
         "id": "0NyrI1tMvqcK3vU5z9DMdI",
@@ -1013,7 +1021,7 @@
         "artists": "JustaTee",
         "album": "She Neva Knows",
         "cover": "https://i.scdn.co/image/ab67616d000048513ecc6ca902daf3617c75d336",
-        "prev": 19
+        "prev": 26
       },
       {
         "id": "2jxiixcy9zRfyqUs4OL72j",
@@ -1040,6 +1048,38 @@
         "prev": 29
       },
       {
+        "id": "136jDOrhFYuEzm1MPnX9C3",
+        "name": "người và ta",
+        "artists": "rinn",
+        "album": "người và ta",
+        "cover": "https://i.scdn.co/image/ab67616d0000485194a5ba8fa5a670c671702381",
+        "prev": 32
+      },
+      {
+        "id": "5U30iZBlmxkpHqzb1OSnBS",
+        "name": "Yêu 5",
+        "artists": "Rhymastic",
+        "album": "Yêu 5",
+        "cover": "https://i.scdn.co/image/ab67616d00004851d085c32d050bc832a8075ce6",
+        "prev": 31
+      },
+      {
+        "id": "5wOpabdhyumRX782o8J4rS",
+        "name": "Mặt Trời Của Em",
+        "artists": "Phương Ly",
+        "album": "Mặt Trời Của Em",
+        "cover": "https://i.scdn.co/image/ab67616d00004851608d3c2ea187db30ea605596",
+        "prev": 34
+      },
+      {
+        "id": "4Q9Vi3NqzpmGHImi6EWR5M",
+        "name": "Xin Anh Đừng",
+        "artists": "Emily, LK, JustaTee",
+        "album": "Xin Anh Đừng",
+        "cover": "https://i.scdn.co/image/ab67616d0000485107471c375790cc9f54fa443e",
+        "prev": 35
+      },
+      {
         "id": "27Z9T0mSWHYWSj9SNOGvyt",
         "name": "Thằng Điên",
         "artists": "JustaTee, Phương Ly",
@@ -1048,20 +1088,12 @@
         "prev": 30
       },
       {
-        "id": "5U30iZBlmxkpHqzb1OSnBS",
-        "name": "Yêu 5",
-        "artists": "Rhymastic",
-        "album": "Yêu 5",
-        "cover": "https://i.scdn.co/image/ab67616d00004851d085c32d050bc832a8075ce6",
-        "prev": 32
-      },
-      {
-        "id": "136jDOrhFYuEzm1MPnX9C3",
-        "name": "người và ta",
-        "artists": "rinn",
-        "album": "người và ta",
-        "cover": "https://i.scdn.co/image/ab67616d0000485194a5ba8fa5a670c671702381",
-        "prev": 34
+        "id": "11OxuU5y7ebAJyKaY8dOl0",
+        "name": "Lý Do Nào Để Quay Lại Với Nhau",
+        "artists": "PAR SG, New$oulZ",
+        "album": "Lý Do Nào Để Quay Lại Với Nhau",
+        "cover": "https://i.scdn.co/image/ab67616d00004851f853457e15118e61f652f698",
+        "prev": 36
       },
       {
         "id": "3CmacJj7VC4W6daC8BWd0h",
@@ -1069,31 +1101,7 @@
         "artists": "Dương Domic",
         "album": "Dữ Liệu Quý",
         "cover": "https://i.scdn.co/image/ab67616d00004851aa8b2071efbaa7ec3f41b60b",
-        "prev": 37
-      },
-      {
-        "id": "5wOpabdhyumRX782o8J4rS",
-        "name": "Mặt Trời Của Em",
-        "artists": "Phương Ly",
-        "album": "Mặt Trời Của Em",
-        "cover": "https://i.scdn.co/image/ab67616d00004851608d3c2ea187db30ea605596",
-        "prev": 31
-      },
-      {
-        "id": "4Q9Vi3NqzpmGHImi6EWR5M",
-        "name": "Xin Anh Đừng",
-        "artists": "Emily, LK, JustaTee",
-        "album": "Xin Anh Đừng",
-        "cover": "https://i.scdn.co/image/ab67616d0000485107471c375790cc9f54fa443e",
         "prev": 33
-      },
-      {
-        "id": "11OxuU5y7ebAJyKaY8dOl0",
-        "name": "Lý Do Nào Để Quay Lại Với Nhau",
-        "artists": "PAR SG, New$oulZ",
-        "album": "Lý Do Nào Để Quay Lại Với Nhau",
-        "cover": "https://i.scdn.co/image/ab67616d00004851f853457e15118e61f652f698",
-        "prev": 40
       },
       {
         "id": "2GxPAMGvsITmJJiIwHG8yS",
@@ -1101,7 +1109,7 @@
         "artists": "JustaTee",
         "album": "Người Nào Đó",
         "cover": "https://i.scdn.co/image/ab67616d000048516ade77370dee5a3ed1de677e",
-        "prev": 35
+        "prev": 37
       },
       {
         "id": "3J3nv18iIrOhca1ZWNeuyW",
@@ -1109,14 +1117,6 @@
         "artists": "JustaTee",
         "album": "Đã Lỡ Yêu Em Nhiều",
         "cover": "https://i.scdn.co/image/ab67616d00004851636bd3e9f31e1ea1e7bb389e",
-        "prev": 36
-      },
-      {
-        "id": "4Qq7GYOGFWYev1hcnRF1lG",
-        "name": "Em không lẻ loi",
-        "artists": "JustaTee",
-        "album": "Em không lẻ loi",
-        "cover": "https://i.scdn.co/image/ab67616d000048518dcd3ef3f9155d4f58ba19e0",
         "prev": 38
       },
       {
@@ -1125,15 +1125,7 @@
         "artists": "Djo",
         "album": "DECIDE",
         "cover": "https://i.scdn.co/image/ab67616d00004851987466cc3363ea26094ca3c4",
-        "prev": 44
-      },
-      {
-        "id": "6Ha8RlNwCXyQRWQeocHjqq",
-        "name": "Vụt Tan",
-        "artists": "SOOBIN, JustaTee",
-        "album": "Vụt Tan",
-        "cover": "https://i.scdn.co/image/ab67616d00004851b7826a757394f1632450d249",
-        "prev": 39
+        "prev": 40
       },
       {
         "id": "1mKXFLRA179hdOWQBwUk9e",
@@ -1141,7 +1133,15 @@
         "artists": "P!nk, Nate Ruess",
         "album": "The Truth About Love",
         "cover": "https://i.scdn.co/image/ab67616d0000485124a1ac503b55e6eef9a7bb8c",
-        "prev": 46
+        "prev": 42
+      },
+      {
+        "id": "4Qq7GYOGFWYev1hcnRF1lG",
+        "name": "Em không lẻ loi",
+        "artists": "JustaTee",
+        "album": "Em không lẻ loi",
+        "cover": "https://i.scdn.co/image/ab67616d000048518dcd3ef3f9155d4f58ba19e0",
+        "prev": 39
       },
       {
         "id": "7cD6wNs045H2DDhAr2HZGO",
@@ -1149,6 +1149,14 @@
         "artists": "JustaTee, Tiên Cookie, BigDaddy",
         "album": "Thời Gian Sẽ Trả Lời",
         "cover": "https://i.scdn.co/image/ab67616d00004851f897bc130ec954d17cd99a7a",
+        "prev": 43
+      },
+      {
+        "id": "6Ha8RlNwCXyQRWQeocHjqq",
+        "name": "Vụt Tan",
+        "artists": "SOOBIN, JustaTee",
+        "album": "Vụt Tan",
+        "cover": "https://i.scdn.co/image/ab67616d00004851b7826a757394f1632450d249",
         "prev": 41
       },
       {
@@ -1157,7 +1165,7 @@
         "artists": "Low G, tlinh",
         "album": "Love Game",
         "cover": "https://i.scdn.co/image/ab67616d00004851408de2819925aaed9f799a9f",
-        "prev": 47
+        "prev": 44
       },
       {
         "id": "3mAEEsw6zUJlpmjZOHdHPp",
@@ -1165,7 +1173,7 @@
         "artists": "JustaTee, Mr.A, Kimmese",
         "album": "Hoa sữa",
         "cover": "https://i.scdn.co/image/ab67616d00004851aef9ac918be5bad902be56df",
-        "prev": 42
+        "prev": 45
       },
       {
         "id": "6gmvd9Lld9MiNR9r6I9eFE",
@@ -1173,15 +1181,7 @@
         "artists": "Richie D. ICY, Obito",
         "album": "Panorama",
         "cover": "https://i.scdn.co/image/ab67616d000048510e747700666b6a2e871c5e14",
-        "prev": 48
-      },
-      {
-        "id": "4hdOYl6xm8ry6hZzn9pBqw",
-        "name": "QUA TỪNG KHUNG HÌNH (feat. Hustlang Robber & Ngắn)",
-        "artists": "RAP VIỆT, Hustlang Robber, Ngắn",
-        "album": "RAP VIỆT 2024, Tập 9",
-        "cover": "https://i.scdn.co/image/ab67616d000048519089b8f7822a55f2f3ec46ca",
-        "prev": 43
+        "prev": 46
       },
       {
         "id": "5rEvuW4YhwobKwGL1HPrXA",
@@ -1189,15 +1189,7 @@
         "artists": "Passenger",
         "album": "All the Little Lights (Deluxe Version)",
         "cover": "https://i.scdn.co/image/ab67616d000048513e94984ffd2929be2df61582",
-        "prev": 49
-      },
-      {
-        "id": "1rVgLLghR11ahY4wX9x9pF",
-        "name": "Ngọn Nến Trước Gió",
-        "artists": "JustaTee, LK, Emily",
-        "album": "Ngọn Nến Trước Gió",
-        "cover": "https://i.scdn.co/image/ab67616d000048517b0f670c59b2ae207b08e10d",
-        "prev": 50
+        "prev": 48
       },
       {
         "id": "4y1nvncvBhdoelqPMyXxis",
@@ -1205,7 +1197,15 @@
         "artists": "Lost Sky, Chris Linton",
         "album": "Fearless Pt. II",
         "cover": "https://i.scdn.co/image/ab67616d00004851df7c14e866cf14a259563ca1",
-        "prev": null
+        "prev": 50
+      },
+      {
+        "id": "1rVgLLghR11ahY4wX9x9pF",
+        "name": "Ngọn Nến Trước Gió",
+        "artists": "JustaTee, LK, Emily",
+        "album": "Ngọn Nến Trước Gió",
+        "cover": "https://i.scdn.co/image/ab67616d000048517b0f670c59b2ae207b08e10d",
+        "prev": 49
       }
     ]
   },
@@ -1219,7 +1219,7 @@
           "vietnamese",
           "hip-hop"
         ],
-        "prev": 5
+        "prev": 1
       },
       {
         "id": "6TITnFVRcl0AcZ4syE7Toe",
@@ -1241,7 +1241,18 @@
           "lounge",
           "downtempo"
         ],
-        "prev": 1
+        "prev": 3
+      },
+      {
+        "id": "4Kxlr1PRlDKEB0ekOCyHgX",
+        "name": "BIGBANG",
+        "image": "https://i.scdn.co/image/ab6761610000517441f3b91c5c5bf6651da98956",
+        "genres": [
+          "k-pop",
+          "big bang",
+          "korean"
+        ],
+        "prev": 12
       },
       {
         "id": "6kkA6laUMR0hzML9YY98CQ",
@@ -1250,7 +1261,7 @@
         "genres": [
           "vietnamese"
         ],
-        "prev": 3
+        "prev": 4
       },
       {
         "id": "5q2rlQqfPpVnWnjPfXM4QD",
@@ -1261,7 +1272,7 @@
           "hip-hop",
           "chill trap"
         ],
-        "prev": 8
+        "prev": 5
       },
       {
         "id": "1Jmkhzve9TuXHUUWGmpANw",
@@ -1272,7 +1283,16 @@
           "hip-hop",
           "drill"
         ],
-        "prev": 4
+        "prev": 6
+      },
+      {
+        "id": "5xY6E5PMZNtz9jDvxTRiGI",
+        "name": "Dangrangto",
+        "image": "https://i.scdn.co/image/ab67616100005174c8896f8c830d7f1d55ac3195",
+        "genres": [
+          "vietnamese"
+        ],
+        "prev": 11
       },
       {
         "id": "401ikVSob52311M6Fwnunt",
@@ -1290,7 +1310,7 @@
           "instrumental",
           "ambient"
         ],
-        "prev": null
+        "prev": 8
       },
       {
         "id": "2aMo0CYbTieTisS0BlWc59",
@@ -1300,36 +1320,27 @@
           "vietnamese",
           "pop"
         ],
+        "prev": 9
+      },
+      {
+        "id": "4k5fFEYgkWYrYvtOK3zVBl",
+        "name": "BOL4",
+        "image": "https://i.scdn.co/image/ab676161000051748ad3f129a252a418cbaf60cd",
+        "genres": [
+          "korean",
+          "indie",
+          "k-indie"
+        ],
         "prev": null
       },
       {
         "id": "3diftVOq7aEIebXKkC34oR",
         "name": "tlinh",
-        "image": "https://i.scdn.co/image/ab676161000051743f3659a64575e284a149d226",
+        "image": "https://i.scdn.co/image/ab67616100005174a6bab674853060caa936e998",
         "genres": [
           "r&b",
           "rap",
           "hip-hop"
-        ],
-        "prev": 6
-      },
-      {
-        "id": "5xY6E5PMZNtz9jDvxTRiGI",
-        "name": "Dangrangto",
-        "image": "https://i.scdn.co/image/ab67616100005174c8896f8c830d7f1d55ac3195",
-        "genres": [
-          "vietnamese"
-        ],
-        "prev": 9
-      },
-      {
-        "id": "4Kxlr1PRlDKEB0ekOCyHgX",
-        "name": "BIGBANG",
-        "image": "https://i.scdn.co/image/ab6761610000517441f3b91c5c5bf6651da98956",
-        "genres": [
-          "k-pop",
-          "big bang",
-          "korean"
         ],
         "prev": 10
       }
@@ -1343,7 +1354,7 @@
           "vietnamese",
           "hip-hop"
         ],
-        "prev": 5
+        "prev": 1
       },
       {
         "id": "6TITnFVRcl0AcZ4syE7Toe",
@@ -1365,7 +1376,18 @@
           "lounge",
           "downtempo"
         ],
-        "prev": 1
+        "prev": 3
+      },
+      {
+        "id": "4Kxlr1PRlDKEB0ekOCyHgX",
+        "name": "BIGBANG",
+        "image": "https://i.scdn.co/image/ab6761610000517441f3b91c5c5bf6651da98956",
+        "genres": [
+          "k-pop",
+          "big bang",
+          "korean"
+        ],
+        "prev": 12
       },
       {
         "id": "6kkA6laUMR0hzML9YY98CQ",
@@ -1374,7 +1396,7 @@
         "genres": [
           "vietnamese"
         ],
-        "prev": 3
+        "prev": 4
       },
       {
         "id": "5q2rlQqfPpVnWnjPfXM4QD",
@@ -1385,7 +1407,7 @@
           "hip-hop",
           "chill trap"
         ],
-        "prev": 8
+        "prev": 5
       },
       {
         "id": "1Jmkhzve9TuXHUUWGmpANw",
@@ -1396,7 +1418,7 @@
           "hip-hop",
           "drill"
         ],
-        "prev": 4
+        "prev": 6
       },
       {
         "id": "401ikVSob52311M6Fwnunt",
@@ -1414,7 +1436,7 @@
           "instrumental",
           "ambient"
         ],
-        "prev": null
+        "prev": 8
       },
       {
         "id": "2aMo0CYbTieTisS0BlWc59",
@@ -1424,18 +1446,29 @@
           "vietnamese",
           "pop"
         ],
+        "prev": 9
+      },
+      {
+        "id": "4k5fFEYgkWYrYvtOK3zVBl",
+        "name": "BOL4",
+        "image": "https://i.scdn.co/image/ab676161000051748ad3f129a252a418cbaf60cd",
+        "genres": [
+          "korean",
+          "indie",
+          "k-indie"
+        ],
         "prev": null
       },
       {
         "id": "3diftVOq7aEIebXKkC34oR",
         "name": "tlinh",
-        "image": "https://i.scdn.co/image/ab676161000051743f3659a64575e284a149d226",
+        "image": "https://i.scdn.co/image/ab67616100005174a6bab674853060caa936e998",
         "genres": [
           "r&b",
           "rap",
           "hip-hop"
         ],
-        "prev": 6
+        "prev": 10
       },
       {
         "id": "5xY6E5PMZNtz9jDvxTRiGI",
@@ -1444,18 +1477,7 @@
         "genres": [
           "vietnamese"
         ],
-        "prev": 9
-      },
-      {
-        "id": "4Kxlr1PRlDKEB0ekOCyHgX",
-        "name": "BIGBANG",
-        "image": "https://i.scdn.co/image/ab6761610000517441f3b91c5c5bf6651da98956",
-        "genres": [
-          "k-pop",
-          "big bang",
-          "korean"
-        ],
-        "prev": 10
+        "prev": 11
       }
     ],
     "long_term": [
@@ -1491,6 +1513,17 @@
           "electronic"
         ],
         "prev": 3
+      },
+      {
+        "id": "5dfZ5uSmzR7VQK0udbAVpf",
+        "name": "Sơn Tùng M-TP",
+        "image": "https://i.scdn.co/image/ab67616100005174dae4da8a5d09a5704ed5cf50",
+        "genres": [
+          "vietnamese",
+          "pop",
+          "v-pop"
+        ],
+        "prev": 14
       },
       {
         "id": "2Bwp23pD4UVsSkchHDZw4F",
@@ -1568,17 +1601,6 @@
         "prev": 11
       },
       {
-        "id": "6TITnFVRcl0AcZ4syE7Toe",
-        "name": "Low G",
-        "image": "https://i.scdn.co/image/ab67616100005174458922055cf6250e3b6df382",
-        "genres": [
-          "rap",
-          "vietnamese",
-          "chicano rap"
-        ],
-        "prev": 12
-      },
-      {
         "id": "0aNyWetkjBvIdZvJY00yEa",
         "name": "Phan Mạnh Quỳnh",
         "image": "https://i.scdn.co/image/ab6761610000517490e8f2fa6b253ae181e8daf4",
@@ -1589,15 +1611,15 @@
         "prev": 13
       },
       {
-        "id": "5dfZ5uSmzR7VQK0udbAVpf",
-        "name": "Sơn Tùng M-TP",
-        "image": "https://i.scdn.co/image/ab67616100005174dae4da8a5d09a5704ed5cf50",
+        "id": "6TITnFVRcl0AcZ4syE7Toe",
+        "name": "Low G",
+        "image": "https://i.scdn.co/image/ab67616100005174458922055cf6250e3b6df382",
         "genres": [
+          "rap",
           "vietnamese",
-          "pop",
-          "v-pop"
+          "chicano rap"
         ],
-        "prev": 14
+        "prev": 12
       },
       {
         "id": "57g2v7gJZepcwsuwssIfZs",
@@ -1748,16 +1770,6 @@
         "prev": 28
       },
       {
-        "id": "1LEtM3AleYg1xabW6CRkpi",
-        "name": "Đen",
-        "image": "https://i.scdn.co/image/ab6761610000517491d2d39877c13427a2651af5",
-        "genres": [
-          "rap",
-          "vietnamese"
-        ],
-        "prev": 30
-      },
-      {
         "id": "0KYOBAf6Zky4CFQne2JPTX",
         "name": "Hiko",
         "image": "https://i.scdn.co/image/ab67616100005174c2810f2ef87db01aca5375eb",
@@ -1766,7 +1778,7 @@
           "r&b",
           "k-pop"
         ],
-        "prev": 31
+        "prev": 30
       },
       {
         "id": "1Jmkhzve9TuXHUUWGmpANw",
@@ -1777,25 +1789,35 @@
           "hip-hop",
           "drill"
         ],
-        "prev": 32
+        "prev": 31
       },
       {
-        "id": "3diftVOq7aEIebXKkC34oR",
-        "name": "tlinh",
-        "image": "https://i.scdn.co/image/ab676161000051743f3659a64575e284a149d226",
+        "id": "1LEtM3AleYg1xabW6CRkpi",
+        "name": "Đen",
+        "image": "https://i.scdn.co/image/ab6761610000517491d2d39877c13427a2651af5",
         "genres": [
-          "r&b",
           "rap",
-          "hip-hop"
+          "vietnamese"
         ],
-        "prev": 33
+        "prev": 29
       },
       {
         "id": "0zo8kCJVktn7oPnzpkbC2p",
         "name": "14 Casper",
         "image": "https://i.scdn.co/image/ab67616100005174b10b054b00f811b74f02c41d",
         "genres": [],
-        "prev": 34
+        "prev": 33
+      },
+      {
+        "id": "3diftVOq7aEIebXKkC34oR",
+        "name": "tlinh",
+        "image": "https://i.scdn.co/image/ab67616100005174a6bab674853060caa936e998",
+        "genres": [
+          "r&b",
+          "rap",
+          "hip-hop"
+        ],
+        "prev": 32
       },
       {
         "id": "64tJ2EAv1R6UaZqc4iOCyj",
@@ -1805,7 +1827,7 @@
           "j-pop",
           "japanese"
         ],
-        "prev": 35
+        "prev": 34
       },
       {
         "id": "3E6LGptA8lBEXPHAQCE3vr",
@@ -1815,7 +1837,7 @@
           "pop",
           "vietnamese"
         ],
-        "prev": 37
+        "prev": 35
       },
       {
         "id": "3JWIaDWHJq11w1xPqJStEv",
@@ -1826,47 +1848,14 @@
           "hip-hop",
           "trap"
         ],
-        "prev": 38
+        "prev": 36
       },
       {
         "id": "6NF9Oa4ThQWCj6mogFSrVD",
         "name": "W/N",
         "image": "https://i.scdn.co/image/ab67616100005174316c0f0bc6cf3a29c203ab1e",
         "genres": [],
-        "prev": 36
-      },
-      {
-        "id": "5jTFNkoZebPnX90CbB3F2A",
-        "name": "MONO",
-        "image": "https://i.scdn.co/image/ab67616100005174a0936954c350fe8e9aaf1add",
-        "genres": [
-          "post-rock",
-          "instrumental",
-          "ambient"
-        ],
-        "prev": 39
-      },
-      {
-        "id": "4Kxlr1PRlDKEB0ekOCyHgX",
-        "name": "BIGBANG",
-        "image": "https://i.scdn.co/image/ab6761610000517441f3b91c5c5bf6651da98956",
-        "genres": [
-          "k-pop",
-          "big bang",
-          "korean"
-        ],
-        "prev": 40
-      },
-      {
-        "id": "2aQnC3DbZB9GbauvhAw7ve",
-        "name": "AMEE",
-        "image": "https://i.scdn.co/image/ab67616100005174fd70279a04a9b3796e7dcd4d",
-        "genres": [
-          "female vocalist",
-          "pop",
-          "vietnamese"
-        ],
-        "prev": 41
+        "prev": 37
       },
       {
         "id": "1McMsnEElThX1knmY4oliG",
@@ -1877,7 +1866,40 @@
           "pop rock",
           "rock"
         ],
-        "prev": 42
+        "prev": 41
+      },
+      {
+        "id": "5jTFNkoZebPnX90CbB3F2A",
+        "name": "MONO",
+        "image": "https://i.scdn.co/image/ab67616100005174a0936954c350fe8e9aaf1add",
+        "genres": [
+          "post-rock",
+          "instrumental",
+          "ambient"
+        ],
+        "prev": 38
+      },
+      {
+        "id": "4Kxlr1PRlDKEB0ekOCyHgX",
+        "name": "BIGBANG",
+        "image": "https://i.scdn.co/image/ab6761610000517441f3b91c5c5bf6651da98956",
+        "genres": [
+          "k-pop",
+          "big bang",
+          "korean"
+        ],
+        "prev": 39
+      },
+      {
+        "id": "2aQnC3DbZB9GbauvhAw7ve",
+        "name": "AMEE",
+        "image": "https://i.scdn.co/image/ab67616100005174fd70279a04a9b3796e7dcd4d",
+        "genres": [
+          "female vocalist",
+          "pop",
+          "vietnamese"
+        ],
+        "prev": 40
       },
       {
         "id": "3z97WMRi731dCvKklIf2X6",
@@ -1888,23 +1910,12 @@
           "rap",
           "hip-hop"
         ],
-        "prev": 43
-      },
-      {
-        "id": "5M3ffmRiOX9Q8Y4jNeR5wu",
-        "name": "Wren Evans",
-        "image": "https://i.scdn.co/image/ab676161000051741b4acb7ae624c86677a7ca44",
-        "genres": [
-          "vietnamese",
-          "r&b",
-          "pop"
-        ],
-        "prev": 29
+        "prev": 42
       },
       {
         "id": "6jJ0s89eD6GaHleKKya26X",
         "name": "Katy Perry",
-        "image": "https://i.scdn.co/image/ab67616100005174cd50e745cf782f905769f482",
+        "image": "https://i.scdn.co/image/ab67616100005174b2fc60388e7581b878a2a4a8",
         "genres": [
           "pop",
           "pop rock",
@@ -1930,7 +1941,7 @@
           "vietnamese",
           "rap"
         ],
-        "prev": 48
+        "prev": 46
       },
       {
         "id": "6CGGvCBHWqQ4HXtn5aLhbh",
@@ -1941,7 +1952,7 @@
           "pop",
           "k-pop"
         ],
-        "prev": 50
+        "prev": 47
       },
       {
         "id": "6zUWZmyi5MLOEynQ5wCI5f",
@@ -1952,7 +1963,7 @@
           "rap",
           "vietnamese"
         ],
-        "prev": 47
+        "prev": 48
       },
       {
         "id": "7dFC6SVFS2YkIcRfE2SyfV",
@@ -1973,7 +1984,18 @@
           "vietnamese",
           "indie"
         ],
-        "prev": 46
+        "prev": 50
+      },
+      {
+        "id": "7n2wHs1TKAczGzO7Dd2rGr",
+        "name": "Shawn Mendes",
+        "image": "https://i.scdn.co/image/ab6761610000517458b4b9419486550f6fda0535",
+        "genres": [
+          "pop",
+          "canadian",
+          "folk"
+        ],
+        "prev": null
       }
     ]
   }

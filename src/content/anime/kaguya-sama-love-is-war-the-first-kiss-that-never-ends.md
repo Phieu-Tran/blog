@@ -12,7 +12,7 @@ date: 2026-03-30
 mal_score: 8.7
 episodes_watched: 1
 episodes_total: 1
-updated_at: 2023-07-15
+updated_at: 2026-06-27
 original_title: "Kaguya-sama wa Kokurasetai: First Kiss wa Owaranai"
 ---
 

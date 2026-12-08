@@ -12,5 +12,6 @@ episodes_total: 12
 cover: "https://cdn.myanimelist.net/images/anime/1120/109232.jpg"
 date: 2026-07-28
 original_title: "Jaku-Chara Tomozaki-kun"
+updated_at: 2026-11-30
 ---
 

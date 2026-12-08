@@ -17,6 +17,6 @@ igdb_slug: hollow-knight
 igdb_url: "https://www.igdb.com/games/hollow-knight"
 steam_url: "https://store.steampowered.com/app/367520"
 igdb_score: 9.2
-igdb_updated_at: 2026-12-01
+igdb_updated_at: 2026-12-08
 ---
 

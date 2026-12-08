@@ -19,6 +19,6 @@ igdb_slug: shadowverse-worlds-beyond
 igdb_url: "https://www.igdb.com/games/shadowverse-worlds-beyond"
 publisher: Cygames
 igdb_score: 6.6
-igdb_updated_at: 2026-12-01
+igdb_updated_at: 2026-12-08
 ---
 

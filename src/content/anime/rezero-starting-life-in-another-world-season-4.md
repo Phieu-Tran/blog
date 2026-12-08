@@ -12,5 +12,6 @@ episodes_total: 19
 cover: "https://cdn.myanimelist.net/images/anime/1540/155824.jpg"
 date: 2026-06-23
 original_title: "Re:Zero kara Hajimeru Isekai Seikatsu 4th Season"
+updated_at: 2026-11-19
 ---
 

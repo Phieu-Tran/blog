@@ -13,7 +13,7 @@ cover: "https://images.igdb.com/igdb/image/upload/t_cover_big/codh2d.jpg"
 date: 2026-03-30
 igdb_id: 37022
 igdb_score: 4
-igdb_updated_at: 2026-12-01
+igdb_updated_at: 2026-12-08
 steam_url: "https://store.steampowered.com/app/646100"
 igdb_slug: woodlands
 igdb_url: "https://www.igdb.com/games/woodlands"

@@ -17,6 +17,6 @@ igdb_slug: dispatch--3
 igdb_url: "https://www.igdb.com/games/dispatch--3"
 steam_url: "https://store.steampowered.com/app/2592160"
 igdb_score: 8.6
-igdb_updated_at: 2026-12-01
+igdb_updated_at: 2026-12-08
 ---
 

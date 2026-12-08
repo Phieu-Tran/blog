@@ -12,5 +12,6 @@ episodes_watched: 10
 episodes_total: 10
 cover: "https://cdn.myanimelist.net/images/anime/9/86826.jpg"
 date: 2026-12-01
+updated_at: 2026-11-29
 ---
 
